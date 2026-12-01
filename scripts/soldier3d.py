@@ -440,9 +440,9 @@ def render(scene: Scene, yaw: float, px_per_m: float = 160.0, half_w: float = 1.
 
 # flat colours for previews and the GIF (RGB 0..1)
 ALBEDO = {
-    UNIFORM: (0.44, 0.47, 0.27), GEAR: (0.25, 0.29, 0.16), HELMET: (0.29, 0.33, 0.20),
-    MASK: (0.07, 0.075, 0.085), SKIN: (0.78, 0.56, 0.43), BOOT: (0.22, 0.15, 0.10),
-    GUN: (0.10, 0.11, 0.13), GLOVE: (0.09, 0.095, 0.10),
+    UNIFORM: (0.62, 0.56, 0.37), GEAR: (0.40, 0.37, 0.21), HELMET: (0.50, 0.46, 0.31),
+    MASK: (0.08, 0.08, 0.085), SKIN: (0.78, 0.56, 0.43), BOOT: (0.44, 0.34, 0.22),
+    GUN: (0.10, 0.11, 0.13), GLOVE: (0.16, 0.15, 0.11),
 }
 
 

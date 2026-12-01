@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Bake the 3D spinbot (scripts/soldier3d.py) into frames for generate.py.
 
-    python3 scripts/bake3d.py --style lines -o scripts/spinbot_frames.txt
+    python3 scripts/bake3d.py --style outline -o scripts/spinbot_frames.txt
     python3 scripts/bake3d.py --gif assets/spinbot.gif
 
 The model is rendered once per frame at twice the widget's resolution; every
@@ -13,6 +13,11 @@ style then turns those renders into a grid of characters:
            shading inside (the look of the old outline, but real 3D)
   braille  2x4 dots per character, dithered
   pixels   no characters: the render itself, embedded as WebP images
+
+--glitch (0..1) breaks the character art up: the fill thins out in drifting
+streaks, the odd character is swapped, the outline flickers and now and then a
+row tears sideways. The model spins several times per loop (--turns) with a
+different glitch each turn, so the pattern doesn't visibly repeat.
 
 Needs numpy and Pillow. The output is plain text, so generate.py (and the
 workflow) still run on the standard library alone.
@@ -43,8 +48,8 @@ HALF_W = 0.70            # metres either side of the spin axis
 Y_HI, Y_LO = 0.78, -1.02  # metres above / below the camera target
 PITCH = 9.0              # the camera looks slightly down
 SS = 2                   # render at SS x the widget resolution
-N_FRAMES = 30
-FRAME_MS = 1000 / 30
+N_FRAMES = 18            # frames per turn
+FRAME_MS = 1000 / 30     # 18 x 33.3ms = 0.6s per turn
 YAW0 = 270.0 - 360.0 / N_FRAMES   # frame 1: seen from the right-hand side, rifle towards the
                                   # kill feed (generate.py fires across frames 0-2)
 SPIN = 1                 # +1 / -1: which way round
@@ -57,16 +62,18 @@ FONTS = [
 
 # colours on the widget's dark background, three tones per material: shade, mid, lit
 TONES = {
-    s3.UNIFORM: ("#737d4b", "#a3b068", "#d2dc96"),
-    s3.GEAR: ("#51663a", "#74904a", "#9bb966"),
-    s3.HELMET: ("#5b6a4f", "#80936c", "#aabd93"),
-    s3.MASK: ("#434d5c", "#5d6a7d", "#7e8ca0"),
-    s3.GLOVE: ("#434d5c", "#5d6a7d", "#7e8ca0"),
-    s3.SKIN: ("#a67c5f", "#d3a37f", "#f0c6a2"),
-    s3.BOOT: ("#735745", "#99755b", "#bf9576"),
-    s3.GUN: ("#8693a1", "#b3c0ce", "#e8edf2"),
+    # sandy desert kit: tan uniform, khaki webbing, suede boots
+    s3.UNIFORM: ("#a2966c", "#cdc091", "#efe5bc"),
+    s3.GEAR: ("#857b50", "#b0a570", "#d6cb93"),
+    s3.HELMET: ("#91886a", "#bab18a", "#ddd4ab"),
+    s3.MASK: ("#63605a", "#86827a", "#aaa69c"),
+    s3.GLOVE: ("#6b6753", "#8f8a70", "#b2ad8f"),
+    s3.SKIN: ("#b48866", "#dcad88", "#f5cfae"),
+    s3.BOOT: ("#93795a", "#bfa27c", "#e2c8a1"),
+    s3.GUN: ("#8f959d", "#bcc2ca", "#e8edf2"),
 }
 EDGE = "#e8edf2"
+TEAR = "#8cb8ff"          # rows knocked sideways by a glitch pick up the HUD's blue
 
 
 # ---------------------------------------------------------------- rendering
@@ -251,15 +258,60 @@ def rifle_strokes(g: Grid, buf: dict, blur: float):
     return share, match_lines(g, g.blurred(g.sample(gun), blur), g.templates(BARREL, blur), 0.0)
 
 
+GLITCH_CHARS = "/\\|-_=+<>!?%$*01"
+
+
+def glitch_pass(chars, keys, kind, mean, t: int, amount: float, burst: bool, seed: int, tear_key: str) -> None:
+    """Corrupt one frame in place without losing the figure.
+
+    kind marks each cell: "f" fill, "o" outline, "g" rifle. The fill drops out
+    in short horizontal streaks (dark cells first, a weak band rolls down the
+    frame), a few characters are nudged or swapped, the outline loses the odd
+    stroke, and sometimes a row or two tears sideways. `burst` frames get a
+    heavier dose."""
+    rows, cols = mean.shape
+    rng = np.random.default_rng([seed, t])
+    slow = np.random.default_rng([seed, 7919, t // 2])       # the streaks hold for two frames
+    n = slow.random((rows, cols + 2))
+    n = n[:, :-2] + n[:, 1:-1] + n[:, 2:]                    # runs along the row, not salt and pepper
+    rank = n.ravel().argsort().argsort().reshape(rows, cols) / n.size
+    p = amount * (1.05 - 0.6 * mean) + (0.35 if burst else 0.0)
+    roll = (t * 2) % (rows + 12) - 4
+    p[max(0, roll - 1):max(0, roll + 2)] += 0.45
+    for r in range(rows):
+        for c in range(cols):
+            k = kind[r][c]
+            if k == "f":
+                if rank[r, c] < p[r, c]:
+                    chars[r][c], keys[r][c] = " ", " "
+                elif rng.random() < 0.09 * amount:
+                    chars[r][c] = GLITCH_CHARS[rng.integers(len(GLITCH_CHARS))]
+                elif rng.random() < 0.5 * amount:
+                    i = RAMP.index(chars[r][c]) + (1 if rng.random() < 0.5 else -1)
+                    chars[r][c] = RAMP[min(max(i, 0), len(RAMP) - 1)]
+            elif k == "o" and rng.random() < (0.16 if burst else 0.07) * amount:
+                chars[r][c], keys[r][c] = " ", " "
+    tears = int(rng.integers(2, 4)) if burst else int(rng.random() < 0.55 * amount)
+    for _ in range(tears):
+        h = 1 + int(rng.random() < 0.4) + int(burst and rng.random() < 0.5)
+        r0 = int(rng.integers(1, rows - h))
+        dx = int(rng.choice([-3, -2, 2, 3] if burst else [-1, 1]))
+        for r in range(r0, r0 + h):
+            for row, blank in ((chars[r], " "), (keys[r], " ")):
+                row[:] = ([blank] * dx + row[:-dx]) if dx > 0 else (row[-dx:] + [blank] * -dx)
+            keys[r][:] = [tear_key if k != " " else " " for k in keys[r]]
+
+
 def style_shaded(g: Grid, frames: list[dict], pal: Palette, floor: float = 0.24, blur: float = 1.6,
-                 outline: str | None = None):
+                 outline: str | None = None, glitch: float = 0.0, turns: int = 1, seed: int = 1337):
     """Brightness ramp inside, shape-matched characters along the silhouette.
 
     With `outline` (a colour) the silhouette is instead traced with line
-    characters in that colour, and the inside is kept a tone darker."""
+    characters in that colour. Returns `turns` x len(frames) frames; with
+    `glitch` every turn is corrupted differently."""
     st = g.templates(SHAPE, blur)
     lt = g.templates(LINES, blur)
-    out = []
+    clean = []
     for buf in frames:
         lum = light(buf)
         cov, mean, mat = cell_stats(g, buf, lum)
@@ -273,22 +325,35 @@ def style_shaded(g: Grid, frames: list[dict], pal: Palette, floor: float = 0.24,
             trace = match_lines(g, g.blurred(g.sample(edge), blur), lt, floor=1.3)
         chars = [[" " for _ in range(g.cols)] for _ in range(g.rows)]
         keys = [[" " for _ in range(g.cols)] for _ in range(g.rows)]
+        kind = [[" " for _ in range(g.cols)] for _ in range(g.rows)]
         for r in range(g.rows):
             for c in range(g.cols):
                 m, t = int(mat[r, c]), int(tone[r, c])
                 if 0.2 < gun_share[r, c] < 0.8:
-                    ch, col = BARREL[gun_pick[r, c]], outline or TONES[s3.GUN][max(t, 1)]
+                    ch, col, kd = BARREL[gun_pick[r, c]], outline or TONES[s3.GUN][max(t, 1)], "g"
                 elif outline and trace[r, c] >= 0:
-                    ch, col = LINES[trace[r, c]], outline
+                    ch, col, kd = LINES[trace[r, c]], outline, "o"
                 elif cov[r, c] >= (0.6 if outline else 0.93):
-                    ch, col = RAMP[inside[r, c]], TONES[m][min(t, 1) if outline else t]
+                    ch, col, kd = RAMP[inside[r, c]], TONES[m][t], "f"
                 elif not outline and cov[r, c] > 0.04 and rim[r, c] >= 0:
                     k = rim[r, c]
                     # a nearly full edge cell still follows the shading
-                    ch, col = (RAMP[min(k, inside[r, c])] if k < len(RAMP) else SHAPE[k]), TONES[m][t]
+                    ch, col, kd = (RAMP[min(k, inside[r, c])] if k < len(RAMP) else SHAPE[k]), TONES[m][t], "o"
                 else:
                     continue
-                chars[r][c], keys[r][c] = ch, pal.key(col)
+                chars[r][c], keys[r][c], kind[r][c] = ch, pal.key(col), kd
+        clean.append((chars, keys, kind, mean))
+
+    total = turns * len(frames)
+    # a handful of two-frame bursts per loop, never on the frames the shot is fired from
+    starts = np.random.default_rng([seed, 99]).choice(total, size=max(1, round(total / 13)), replace=False)
+    bursts = {int(b) + d for b in starts for d in (0, 1)} - {i for i in range(total) if i % len(frames) < 3}
+    out = []
+    for t in range(total):
+        chars, keys, kind, mean = clean[t % len(frames)]
+        chars, keys = [row[:] for row in chars], [row[:] for row in keys]
+        if glitch:
+            glitch_pass(chars, keys, kind, mean, t, glitch, t in bursts, seed, pal.key(TEAR))
         out.append((chars, keys))
     return out
 
@@ -345,13 +410,15 @@ def frame_image(buf: dict, px: float = 2.0, quality: int = 82) -> tuple[str, byt
 
 # ---------------------------------------------------------------- output
 def write_frames(path: Path, style: str, g: Grid, frames: list[dict], art, pal: Palette, images=None) -> None:
-    lines = [f"# spinbot frames v2: {len(frames)} frames of the 3D model, style '{style}', baked by scripts/bake3d.py"]
+    n = len(images if images is not None else art)        # a whole number of turns
+    lines = [f"# spinbot frames v2: {n} frames of the 3D model, style '{style}', baked by scripts/bake3d.py"]
     ground = g.cell_of(*frames[0]["a_ground"][:2])
     lines.append(f"@meta cols={g.cols} rows={g.rows} font={g.fs:g} lh={g.lh:.3f} base={g.base:.3f} ms={FRAME_MS:.4f} "
-                 f"ground={ground[1]:.2f} cw={g.cw:.3f}")
+                 f"ground={ground[1]:.2f} cw={g.cw:.3f} turn={len(frames)}")
     if pal.keys:
         lines.append("@palette " + " ".join(f"{k}={c}" for c, k in pal.keys.items()))
-    for i, buf in enumerate(frames):
+    for i in range(n):
+        buf = frames[i % len(frames)]
         mz = g.cell_of(*buf["a_muzzle"][:2])
         hd = g.cell_of(*buf["a_head"][:2])
         lines.append(f"@frame yaw={float(buf['yaw']):.0f} muzzle={mz[0]:.2f},{mz[1]:.2f} head={hd[0]:.2f},{hd[1]:.2f}")
@@ -363,7 +430,7 @@ def write_frames(path: Path, style: str, g: Grid, frames: list[dict], art, pal: 
             lines.append("C|" + "".join(crow).rstrip())
             lines.append("K|" + "".join(krow).rstrip())
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(f"wrote {path} ({path.stat().st_size / 1024:.0f} KB): {len(frames)} frames, {g.cols}x{g.rows}")
+    print(f"wrote {path} ({path.stat().st_size / 1024:.0f} KB): {n} frames, {g.cols}x{g.rows}")
 
 
 def write_gif(path: Path, frames: list[dict], px: float = 1.0) -> None:
@@ -385,8 +452,8 @@ def write_gif(path: Path, frames: list[dict], px: float = 1.0) -> None:
 
 STYLES = {
     "shaded": (style_shaded, 9.0),
-    "outline": (lambda g, fr, pal: style_shaded(g, fr, pal, outline=EDGE), 9.0),
-    "braille": (style_braille, 9.0),
+    "outline": (lambda g, fr, pal, **kw: style_shaded(g, fr, pal, outline=EDGE, **kw), 9.0),
+    "braille": (lambda g, fr, pal, **kw: style_braille(g, fr, pal), 9.0),
 }
 
 
@@ -395,6 +462,9 @@ def main() -> None:
     ap.add_argument("--style", choices=list(STYLES) + ["pixels"])
     ap.add_argument("-o", "--out", type=Path)
     ap.add_argument("--font", type=float, help="font size of the art, in widget pixels")
+    ap.add_argument("--glitch", type=float, default=0.0, help="0 = clean .. 1 = badly corrupted (shaded/outline)")
+    ap.add_argument("--turns", type=int, help="turns per loop, each glitched differently (default 3 with --glitch)")
+    ap.add_argument("--seed", type=int, default=1337, help="which glitches you get")
     ap.add_argument("--gif", type=Path, help="also write the plain render as a GIF")
     ap.add_argument("--cache", type=Path, default=ROOT / ".cache", help="where the rendered frames are kept")
     args = ap.parse_args()
@@ -414,7 +484,8 @@ def main() -> None:
         return
     fn, font = STYLES[args.style]
     g = Grid(args.font or font)
-    write_frames(args.out, args.style, g, frames, fn(g, frames, pal), pal)
+    turns = args.turns or (3 if args.glitch else 1)
+    write_frames(args.out, args.style, g, frames, fn(g, frames, pal, glitch=args.glitch, turns=turns, seed=args.seed), pal)
 
 
 if __name__ == "__main__":
