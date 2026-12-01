@@ -368,7 +368,7 @@ def kill_table(repos: list[dict]) -> str:
     ]
     for i, r in enumerate(repos, 1):
         url = r.get("url") or f"https://github.com/{USERNAME}/{r['name']}"
-        lines.append(f"| `{i}` | [**{r['name']}**]({url}) | {r['lang']} | `{GUN}` SSG 08 | 100 | 1 |")
+        lines.append(f"| `{i}` | [**{r['name']}**]({url}) | {r['lang']} | `{GUN}` SSG 08 | 299 | 1 |")
     return "\n".join(lines)
 
 
