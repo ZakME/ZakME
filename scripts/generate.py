@@ -309,7 +309,7 @@ def build_svg(repos: list[dict]) -> str:
         hud.append(f'<g class="{name}">' + text(96, by - 30, f"+${KILL_REWARD}", size=13, fill=C["money"]) + "</g>")
 
     # ---- round end banner -------------------------------------------------
-    streak = "ACE" if len(repos) >= 5 else f"{len(repos)}K"
+    n_kills = len(repos)
     css.append(window("bn", banner_on, banner_off, total, fade=0.2,
                       extra_in=";transform:scale(.96)", extra_out=";transform:scale(1)"))
     bw, bh = 400, 92
@@ -324,7 +324,7 @@ def build_svg(repos: list[dict]) -> str:
              extra=' font-weight="800" letter-spacing="1"'),
         text(bx + bw / 2, byy + 60, f"★ ROUND MVP: {USERNAME}", size=13, fill=C["hud"], anchor="middle",
              extra=' font-weight="700"'),
-        text(bx + bw / 2, byy + 79, f"{streak} · all no-scope · 100% HS · SSG 08", size=11,
+        text(bx + bw / 2, byy + 79, f"{USERNAME} killed {n_kills} opponent{'' if n_kills == 1 else 's'}", size=12,
              fill=C["dim"], anchor="middle"),
     ]
     body.append(f'<g class="bn">{"".join(banner)}</g>')
@@ -361,13 +361,14 @@ text{{font-family:{MONO};white-space:pre}}
 
 # ---------------------------------------------------------------- readme
 def kill_table(repos: list[dict]) -> str:
+    # same numbers the game's damage report gives for a one-tap: 100 in 1 hit
     lines = [
-        "| | victim | lang | killed with |",
-        "|:-:|:--|:--|:--|",
+        "| | victim | lang | weapon | damage given | hits |",
+        "|:-:|:--|:--|:--|:-:|:-:|",
     ]
     for i, r in enumerate(repos, 1):
         url = r.get("url") or f"https://github.com/{USERNAME}/{r['name']}"
-        lines.append(f"| `{i}` | [**{r['name']}**]({url}) | {r['lang']} | `{GUN}` SSG 08 · `{NOSCOPE}` no-scope · `{HEADSHOT}` headshot |")
+        lines.append(f"| `{i}` | [**{r['name']}**]({url}) | {r['lang']} | `{GUN}` SSG 08 | 100 | 1 |")
     return "\n".join(lines)
 
 

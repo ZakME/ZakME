@@ -7,11 +7,9 @@
 ### `> round summary`
 
 <!-- killfeed:start -->
-| | victim | lang | killed with |
-|:-:|:--|:--|:--|
-| `1` | [**GDPredictiveInputModGeode**](https://github.com/ZakME/GDPredictiveInputModGeode) | C++ | `▄▬▬═╦═══─` SSG 08 · `⊘` no-scope · `☠` headshot |
-| `2` | [**forza-painter-geometrize-gpu**](https://github.com/ZakME/forza-painter-geometrize-gpu) | Go | `▄▬▬═╦═══─` SSG 08 · `⊘` no-scope · `☠` headshot |
-| `3` | [**Easy-Wheel-Replace**](https://github.com/ZakME/Easy-Wheel-Replace) | C# | `▄▬▬═╦═══─` SSG 08 · `⊘` no-scope · `☠` headshot |
+| | victim | lang | weapon | damage given | hits |
+|:-:|:--|:--|:--|:-:|:-:|
+| `1` | [**GDPredictiveInputModGeode**](https://github.com/ZakME/GDPredictiveInputModGeode) | C++ | `▄▬▬═╦═══─` SSG 08 | 100 | 1 |
+| `2` | [**forza-painter-geometrize-gpu**](https://github.com/ZakME/forza-painter-geometrize-gpu) | Go | `▄▬▬═╦═══─` SSG 08 | 100 | 1 |
+| `3` | [**Easy-Wheel-Replace**](https://github.com/ZakME/Easy-Wheel-Replace) | C# | `▄▬▬═╦═══─` SSG 08 | 100 | 1 |
 <!-- killfeed:end -->
-
-<sub>the kill feed reloads itself every day from whatever's pinned · <a href="scripts/generate.py">scripts/generate.py</a></sub>
