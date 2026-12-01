@@ -51,10 +51,12 @@ C = {
     "feed_bg": "#000000",
 }
 
-# kill-feed icons: scout, no-scope, headshot
-GUN = "\u2584\u25ac\u25ac\u2550\u2566\u2550\u2550\u2550\u2500"  # scout
-NOSCOPE = "\u2298"  # no-scope
-HEADSHOT = "\u2620"  # headshot
+# kill-feed icons, in the order the game shows them: weapon, no-scope, headshot.
+# The files in assets/icons share one scale, so their relative sizes are the game's.
+ICON_DIR = ROOT / "assets" / "icons"
+FEED_ICONS = ("ssg08", "noscope", "headshot")
+ICON_H = 17           # height of the tallest icon in the feed, in px
+TABLE_ICON_H = 13     # height of the weapon icon in the README table
 
 SPIN_FRAME_MS = None  # None = use the GIF's own timing
 FIRST_KILL = 1.0      # seconds into the loop
@@ -144,8 +146,11 @@ def short(name: str, limit: int = 30) -> str:
     return name if len(name) <= limit else name[:limit - 1] + "\u2026"
 
 
-def spans(parts: list[tuple[str, str]]) -> str:
-    return "".join(f'<tspan fill="{c}">{escape(s)}</tspan>' for s, c in parts)
+def load_icon(name: str) -> dict:
+    """An icon from assets/icons: its size in the file's units and its <path>."""
+    src = (ICON_DIR / f"{name}.svg").read_text(encoding="utf-8")
+    w, h = (float(v) for v in re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', src).groups())
+    return {"w": w, "h": h, "path": re.search(r"<path[^>]*/>", src).group(0)}
 
 
 # ---------------------------------------------------------------- build
@@ -211,13 +216,29 @@ def build_svg(repos: list[dict]) -> str:
     # ---- shots ------------------------------------------------------------
     fs = 13
     feed_right, feed_top, feed_h = W - 18, 58, 27
+    icons = {name: load_icon(name) for name in FEED_ICONS}
+    icon_px = ICON_H / max(i["h"] for i in icons.values())      # px per icon-file unit
+    symbols = [f'<symbol id="i-{name}" viewBox="0 0 {i["w"]:g} {i["h"]:g}">{i["path"]}</symbol>'
+               for name, i in icons.items()]
     feed = []
     for k, repo in enumerate(repos):
-        parts = [(USERNAME, C["ct"]), ("  ", C["hud"]), (GUN, C["hud"]), (" ", C["hud"]),
-                 (NOSCOPE, C["hud"]), (" ", C["hud"]), (HEADSHOT, C["hud"]), ("  ", C["hud"]),
-                 (short(repo["name"]), C["t"])]
-        tw = sum(len(s) for s, _ in parts) * fs * CW
-        feed.append((parts, tw, feed_right - tw - 20, feed_top + k * feed_h))
+        # attacker, weapon, no-scope, headshot, victim; the numbers are gaps in px
+        row = [(USERNAME, C["ct"]), 12, "ssg08", 8, "noscope", 7, "headshot", 12, (short(repo["name"]), C["t"])]
+        widths = [item if isinstance(item, int) else icons[item]["w"] * icon_px if isinstance(item, str)
+                  else len(item[0]) * fs * CW for item in row]
+        tw = sum(widths)
+        x, y = feed_right - tw - 10, feed_top + k * feed_h
+        parts = []
+        for item, w in zip(row, widths):
+            if isinstance(item, str):
+                h = icons[item]["h"] * icon_px
+                parts.append(f'<use href="#i-{item}" x="{x:.1f}" y="{y + (22 - h) / 2:.1f}" width="{w:.1f}" '
+                             f'height="{h:.1f}" fill="{C["hud"]}"/>')
+            elif isinstance(item, tuple):
+                parts.append(f'<text x="{x:.1f}" y="{y + 15.5:.1f}" font-size="{fs}" fill="{item[1]}" '
+                             f'textLength="{w:.1f}" lengthAdjust="spacingAndGlyphs">{escape(item[0])}</text>')
+            x += w
+        feed.append(("".join(parts), tw, feed_right - tw - 20, y))
 
     muzzle = (cx + 18, art_y + 118)
     for k, t in enumerate(kills):
@@ -245,8 +266,7 @@ def build_svg(repos: list[dict]) -> str:
             f'<g class="kf{k}">'
             f'<rect x="{x0:.1f}" y="{y:.1f}" width="{tw + 20:.1f}" height="22" rx="3" fill="{C["feed_bg"]}" '
             f'fill-opacity=".62" stroke="{C["red"]}" stroke-width="1.5"/>'
-            f'<text x="{x0 + 10:.1f}" y="{y + 15.5:.1f}" font-size="{fs}" textLength="{tw:.1f}" '
-            f'lengthAdjust="spacingAndGlyphs">{spans(parts)}</text></g>'
+            + parts + "</g>"
         )
 
     # ---- HUD ------------------------------------------------------------
@@ -347,6 +367,7 @@ text{{font-family:{MONO};white-space:pre}}
 <defs>
 <radialGradient id="glow" cx="30%" cy="55%" r="70%"><stop offset="0" stop-color="{C['bg2']}"/><stop offset="1" stop-color="{C['bg']}"/></radialGradient>
 <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#fff" fill-opacity=".025"/></pattern>
+{chr(10).join(symbols)}
 </defs>
 <rect width="{W}" height="{H}" rx="10" fill="url(#glow)"/>
 <rect width="{W}" height="{H}" rx="10" fill="url(#scan)"/>
@@ -366,9 +387,10 @@ def kill_table(repos: list[dict]) -> str:
         "| | victim | lang | weapon | damage given | hits |",
         "|:-:|:--|:--|:--|:-:|:-:|",
     ]
+    gun = f'<img src="./assets/icons/ssg08.svg" height="{TABLE_ICON_H}" alt="">'
     for i, r in enumerate(repos, 1):
         url = r.get("url") or f"https://github.com/{USERNAME}/{r['name']}"
-        lines.append(f"| `{i}` | [**{r['name']}**]({url}) | {r['lang']} | `{GUN}` SSG 08 | 299 | 1 |")
+        lines.append(f"| `{i}` | [**{r['name']}**]({url}) | {r['lang']} | {gun} SSG 08 | 299 | 1 |")
     return "\n".join(lines)
 
 
