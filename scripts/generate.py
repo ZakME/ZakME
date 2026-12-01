@@ -255,7 +255,7 @@ def build_svg(repos: list[dict]) -> str:
     wm_w = (wm_len + 5 + 10) * 11 * CW + 16
     hud.append(f'<rect x="14" y="16" width="{wm_w:.1f}" height="22" rx="3" fill="#000" fill-opacity=".55"/>'
                f'<rect x="14" y="16" width="{wm_w:.1f}" height="2" fill="{C["ct"]}"/>')
-    wm = f"{USERNAME.lower()}.cc │ tapbaimers.cfg │ yaw "
+    wm = f"{USERNAME.lower()}.cc │ 1taps.cfg │ yaw "
     hud.append(text(22, 31, wm, size=11, fill=C["hud"]))
     hud.extend(yaw_parts)
     hud.append(text(22 + (len(wm) + 5) * 11 * CW, 31, "│ 999 fps", size=11, fill=C["dim"]))
