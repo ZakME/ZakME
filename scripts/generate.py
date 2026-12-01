@@ -2,12 +2,17 @@
 """Build assets/spinbot.svg and the kill-feed table in README.md.
 
     python3 scripts/generate.py
+    python3 scripts/generate.py --frames other_frames.txt --out preview.svg --no-readme
 
 If GITHUB_TOKEN is set (the workflow sets it), the pinned repos are read from
 GitHub. Otherwise the FALLBACK_PINNED list below is used. Standard library only.
+
+The spinning character comes from a frames file (see scripts/bake3d.py, which
+bakes the 3D model into one).
 """
 from __future__ import annotations
 
+import argparse
 import json
 import math
 import os
@@ -56,9 +61,11 @@ GUN = "\u2584\u25ac\u25ac\u2550\u2566\u2550\u2550\u2550\u2500"  # scout
 NOSCOPE = "\u2298"  # no-scope
 HEADSHOT = "\u2620"  # headshot
 
-SPIN_FRAME_MS = None  # None = use the GIF's own timing
+SPIN_FRAME_MS = None  # None = use the frames file's own timing
 FIRST_KILL = 1.0      # seconds into the loop
-KILL_GAP = 1.5
+KILL_GAP = 1.5        # with a 3D model both snap to whole turns, so every shot
+                      # leaves the barrel as it swings past the kill feed
+SHOT_FRAMES = 3       # how many frames the tracer stays on
 BANNER_AFTER = 1.1
 BANNER_LEN = 3.2
 END_PAD = 0.6
@@ -92,17 +99,78 @@ def pinned_repos() -> list[dict]:
     return repos or FALLBACK_PINNED
 
 
-def load_frames() -> list[dict]:
-    frames, cur = [], None
-    for line in FRAMES_FILE.read_text(encoding="utf-8").split("\n"):
-        if line.startswith("@frame"):
-            cur = {"ms": int(line.split()[1]), "E": [], "F": []}
+def load_art(path: Path) -> dict:
+    """Read a frames file.
+
+    v2 (bake3d.py): `@meta`, `@palette`, then per frame `@frame key=value ...`
+    followed by a `C|` row of characters and a `K|` row of palette keys for
+    every row of the grid (or one `I|` line holding the frame as a data: URI).
+    v1 (gif2ascii.py): `@frame <ms>` followed by `E|` outline / `F|` fill rows.
+    """
+    meta, palette, frames, cur = {}, {}, [], None
+    for line in path.read_text(encoding="utf-8").split("\n"):
+        tag = line[:2]
+        if line.startswith("@meta"):
+            meta.update(kv.split("=", 1) for kv in line.split()[1:])
+        elif line.startswith("@palette"):
+            palette.update(kv.split("=", 1) for kv in line.split()[1:])
+        elif line.startswith("@frame"):
+            cur = {"C": [], "K": [], "E": [], "F": [], "img": None}
+            for kv in line.split()[1:]:
+                if "=" in kv:
+                    k, val = kv.split("=", 1)
+                    cur[k] = val
+                else:
+                    cur["ms"] = kv
             frames.append(cur)
-        elif line[:2] in ("E|", "F|") and cur is not None:
-            cur[line[0]].append(line[2:])
+        elif cur is not None and tag in ("C|", "K|", "E|", "F|"):
+            cur[tag[0]].append(line[2:])
+        elif cur is not None and tag == "I|":
+            cur["img"] = line[2:]
     if not frames:
-        sys.exit(f"no frames in {FRAMES_FILE}; run scripts/gif2ascii.py first")
-    return frames
+        sys.exit(f"no frames in {path}; run scripts/bake3d.py first")
+    if frames[0]["E"]:  # v1: merge the outline and fill layers into one coloured grid
+        palette = {"a": C["edge"], "b": C["fill"]}
+        for fr in frames:
+            for e, f in zip(fr["E"], fr["F"]):
+                fr["C"].append("".join(ec if ec != " " else fc for ec, fc in zip(e, f)))
+                fr["K"].append("".join("a" if ec != " " else ("b" if fc != " " else " ") for ec, fc in zip(e, f)))
+        rows, cols = len(frames[0]["C"]), len(frames[0]["C"][0])
+        meta = {"cols": cols, "rows": rows, "font": 12.5, "lh": 13.2, "base": 13.2, "cw": 7.5,
+                "ms": frames[0]["ms"], "ground": rows, "flat": 1}
+    art = {k: float(meta[k]) for k in ("font", "lh", "base", "cw", "ms", "ground")}
+    art.update(cols=int(meta["cols"]), rows=int(meta["rows"]), flat="flat" in meta, palette=palette, frames=frames)
+    for fr in frames:
+        for k in ("muzzle", "head"):
+            fr[k] = tuple(float(x) for x in fr[k].split(",")) if k in fr else None
+    return art
+
+
+def art_rows(fr: dict, art: dict, x0: float, y0: float) -> str:
+    """One frame of character art as <text> rows; runs of one colour share a <tspan>."""
+    cw, lh, base = art["cw"], art["lh"], art["base"]
+    out = []
+    for r, (crow, krow) in enumerate(zip(fr["C"], fr["K"])):
+        body_ = crow.rstrip(" ")
+        lead = len(body_) - len(body_.lstrip(" "))
+        body_ = body_[lead:]
+        if not body_:
+            continue
+        keys = krow.ljust(lead + len(body_))[lead:]
+        runs: list[list[str]] = []
+        for ch, k in zip(body_, keys):
+            if runs and (k == " " or k == runs[-1][0]):
+                runs[-1][1] += ch
+            else:
+                runs.append([k, ch])
+        attrs = (f'x="{x0 + lead * cw:.1f}" y="{y0 + r * lh + base:.1f}" '
+                 f'textLength="{len(body_) * cw:.1f}" lengthAdjust="spacingAndGlyphs"')
+        if len(runs) == 1:
+            out.append(f'<text class="k{runs[0][0]}" {attrs}>{escape(runs[0][1])}</text>')
+        else:
+            out.append(f"<text {attrs}>" + "".join(f'<tspan class="k{k}">{escape(t)}</tspan>' for k, t in runs)
+                       + "</text>")
+    return "".join(out)
 
 
 # ---------------------------------------------------------------- svg helpers
@@ -149,64 +217,78 @@ def spans(parts: list[tuple[str, str]]) -> str:
 
 
 # ---------------------------------------------------------------- build
-def build_svg(repos: list[dict]) -> str:
-    frames = load_frames()
+def build_svg(repos: list[dict], frames_file: Path = FRAMES_FILE) -> str:
+    art = load_art(frames_file)
+    frames = art["frames"]
     n_frames = len(frames)
-    frame_ms = SPIN_FRAME_MS or frames[0]["ms"]
+    frame_ms = SPIN_FRAME_MS or art["ms"]
     spin = n_frames * frame_ms / 1000
+    tracked = frames[0]["muzzle"] is not None      # a 3D bake knows where the muzzle is
 
-    kills = [FIRST_KILL + i * KILL_GAP for i in range(len(repos))]
+    if tracked:
+        first = spin * max(1, round(FIRST_KILL / spin))
+        gap = spin * max(1, math.floor(KILL_GAP / spin))
+    else:
+        first, gap = FIRST_KILL, KILL_GAP
+    kills = [first + i * gap for i in range(len(repos))]
     banner_on = kills[-1] + BANNER_AFTER
     banner_off = banner_on + BANNER_LEN
     total = banner_off + END_PAD
+    if tracked:  # a whole number of turns, so the model is in the same pose at every shot
+        total = math.ceil(total / spin - 1e-9) * spin
 
     css: list[str] = []
     body: list[str] = []
 
     # ---- character ------------------------------------------------------
-    rows, cols = len(frames[0]["E"]), len(frames[0]["E"][0])
-    art_size, art_lh = 12.5, 13.2
-    art_w = cols * art_size * CW
+    rows, cols = art["rows"], art["cols"]
+    cw, lh = art["cw"], art["lh"]
+    art_w = cols * cw
     cx = 290
     art_x = cx - art_w / 2
-    art_y = 96
-    feet_y = art_y + rows * art_lh
+    feet_y = 412.8 if art["flat"] else 403.0
+    art_y = feet_y - art["ground"] * lh
+    top_row = min((r for fr in frames for r, row in enumerate(fr["C"]) if row.strip()), default=1)
+    head_y = art_y + (10 if art["flat"] else top_row * lh)
+
+    def at(cell: tuple[float, float]) -> tuple[float, float]:
+        return art_x + cell[0] * cw, art_y + cell[1] * lh
 
     # ground: shadow + spin ring
-    body.append(f'<ellipse cx="{cx:.1f}" cy="{feet_y - 6:.1f}" rx="{art_w * 0.55:.1f}" ry="9" fill="#000" opacity=".55"/>')
+    shadow_rx = art_w * 0.55 if art["flat"] else 96
+    body.append(f'<ellipse cx="{cx:.1f}" cy="{feet_y - (6 if art["flat"] else 1):.1f}" rx="{shadow_rx:.1f}" '
+                f'ry="{9 if art["flat"] else 13}" fill="#000" opacity=".55"/>')
     ring = "~-._.-~'~-._.-~'~-._.-~"
+    ring_y = feet_y + (4 if art["flat"] else 14)
     for i in range(4):
         r = ring[i * 2:] + ring[:i * 2]
-        body.append(text(cx, feet_y + 4, r[:21], cls=f"ring rg{i}", size=11, fill=C["dim"], anchor="middle"))
+        body.append(text(cx, ring_y, r[:21], cls=f"ring rg{i}", size=11, fill=C["dim"], anchor="middle"))
     css.append("@keyframes rg{0%,24.99%{opacity:1}25%,100%{opacity:0}}")
     css.append(f".ring{{opacity:0;animation:rg {spin:.3f}s linear infinite}}")
     for i in range(4):
         css.append(f".rg{i}{{animation-delay:-{(4 - i) % 4 * spin / 4:.3f}s}}")
 
     # frames: each one is visible for 1/n of the spin
-    css.append(f"@keyframes fr{{0%,{100 / n_frames - 0.01:.3f}%{{opacity:1}}"
-               f"{100 / n_frames:.3f}%,100%{{opacity:0}}}}")
-    css.append(f".f{{opacity:0;animation:fr {spin:.3f}s linear infinite}}")
+    css.extend(f".k{k}{{fill:{col}}}" for k, col in art["palette"].items())
+    css.append(f"@keyframes fr{{0%{{opacity:1}}{100 / n_frames:.4f}%,100%{{opacity:0}}}}")
+    css.append(f".f{{opacity:0;animation:fr {spin:.4f}s step-end infinite}}")
     for i, fr in enumerate(frames):
         delay = ((n_frames - i) % n_frames) * frame_ms / 1000
-        css.append(f".f{i}{{animation-delay:-{delay:.3f}s}}")
-        g = [f'<g class="f f{i}">']
-        for r in range(rows):
-            y = art_y + (r + 1) * art_lh
-            if fr["F"][r].strip():
-                g.append(text(art_x, y, fr["F"][r], size=art_size, fill=C["fill"]))
-            if fr["E"][r].strip():
-                g.append(text(art_x, y, fr["E"][r], size=art_size, fill=C["edge"]))
-        g.append("</g>")
-        body.append("".join(g))
+        css.append(f".f{i}{{animation-delay:-{delay:.5f}s}}")
+        if fr["img"]:
+            body.append(f'<image class="f f{i}" x="{art_x:.1f}" y="{art_y:.1f}" width="{art_w:.1f}" '
+                        f'height="{rows * lh:.1f}" href="{fr["img"]}"/>')
+        else:
+            body.append(f'<g class="f f{i}" font-size="{art["font"]:g}">{art_rows(fr, art, art_x, art_y)}</g>')
     # yaw readout in the cheat watermark follows the frames
-    wm_len = len(f"{USERNAME.lower()}.cc │ brutality │ yaw ")
+    wm = f"{USERNAME.lower()}.cc │ tapbaimers.cfg │ yaw "
+    wm_len = len(wm)
     yaw_parts = [f'<g class="f f{i}">' + text(22 + wm_len * 11 * CW, 31, f"{round(i * 360 / n_frames):03d}°", size=11,
                                               fill=C["hud"]) + "</g>" for i in range(n_frames)]
 
     # nametag
-    body.append(text(cx, art_y - 6, USERNAME, size=12, fill=C["ct"], anchor="middle", extra=' font-weight="700"'))
-    body.append(text(cx, art_y + 6, "▼", size=8, fill=C["ct"], anchor="middle", fit=False))
+    body.append(text(cx, head_y - 16, USERNAME, size=12, fill=C["ct"], anchor="middle", extra=' font-weight="700"'))
+    body.append(text(cx, head_y - 4, "▼", size=8, fill=C["ct"], anchor="middle", fit=False))
 
     # ---- shots ------------------------------------------------------------
     fs = 13
@@ -219,21 +301,28 @@ def build_svg(repos: list[dict]) -> str:
         tw = sum(len(s) for s, _ in parts) * fs * CW
         feed.append((parts, tw, feed_right - tw - 20, feed_top + k * feed_h))
 
-    muzzle = (cx + 18, art_y + 118)
+    # the tracer leaves the muzzle; a 3D bake follows it from frame to frame
+    if tracked:
+        shots = [(j * frame_ms / 1000, (j + 1) * frame_ms / 1000, at(frames[j % n_frames]["muzzle"]))
+                 for j in range(SHOT_FRAMES)]
+    else:
+        shots = [(0.0, 0.14, (cx + 18, art_y + 118))]
     for k, t in enumerate(kills):
         _, _, fx, fy = feed[k]
-        css.append(window(f"tr{k}", t, t + 0.14, total))
-        css.append(f".tr{k}{{opacity:0;animation:tr{k} {total:.3f}s linear infinite}}")
-        body.append(f'<line class="tr{k}" x1="{muzzle[0]:.1f}" y1="{muzzle[1]:.1f}" x2="{fx:.1f}" '
-                    f'y2="{fy + 11:.1f}" stroke="{C["tracer"]}" stroke-width="1.6" stroke-dasharray="10 6" stroke-linecap="round"/>')
-        css.append(window(f"mz{k}", t, t + 0.1, total))
-        css.append(f".mz{k}{{opacity:0;animation:mz{k} {total:.3f}s linear infinite}}")
-        body.append(text(muzzle[0], muzzle[1] + 5, "*", cls=f"mz{k}", size=22, fill=C["tracer"], anchor="middle", fit=False))
+        for j, (on, off, muzzle) in enumerate(shots):
+            name = f"tr{k}_{j}"
+            css.append(window(name, t + on, t + off, total))
+            css.append(f".{name}{{opacity:0;animation:{name} {total:.3f}s linear infinite}}")
+            body.append(f'<g class="{name}"><line x1="{muzzle[0]:.1f}" y1="{muzzle[1]:.1f}" x2="{fx:.1f}" '
+                        f'y2="{fy + 11:.1f}" stroke="{C["tracer"]}" stroke-width="1.6" stroke-dasharray="10 6" '
+                        f'stroke-linecap="round"/>'
+                        + (text(muzzle[0], muzzle[1] + 7, "*", size=22, fill=C["tracer"], anchor="middle", fit=False)
+                           if j < 2 else "") + "</g>")
         # "HEADSHOT" pop above the nametag
         css.append(window(f"hs{k}", t, t + 1.0, total, fade=0.15,
                           extra_in=";transform:translateY(6px)", extra_out=";transform:translateY(-4px)"))
         css.append(f".hs{k}{{opacity:0;animation:hs{k} {total:.3f}s ease-out infinite}}")
-        body.append(f'<g class="hs{k}">' + text(cx, art_y - 24, "HEADSHOT", size=12, fill=C["red"], anchor="middle",
+        body.append(f'<g class="hs{k}">' + text(cx, head_y - 34, "HEADSHOT", size=12, fill=C["red"], anchor="middle",
                                                 extra=' font-weight="700" letter-spacing="2"') + "</g>")
 
     # ---- kill feed ------------------------------------------------------
@@ -255,7 +344,6 @@ def build_svg(repos: list[dict]) -> str:
     wm_w = (wm_len + 5 + 10) * 11 * CW + 16
     hud.append(f'<rect x="14" y="16" width="{wm_w:.1f}" height="22" rx="3" fill="#000" fill-opacity=".55"/>'
                f'<rect x="14" y="16" width="{wm_w:.1f}" height="2" fill="{C["ct"]}"/>')
-    wm = f"{USERNAME.lower()}.cc │ tapbaimers.cfg │ yaw "
     hud.append(text(22, 31, wm, size=11, fill=C["hud"]))
     hud.extend(yaw_parts)
     hud.append(text(22 + (len(wm) + 5) * 11 * CW, 31, "│ 999 fps", size=11, fill=C["dim"]))
@@ -331,7 +419,8 @@ def build_svg(repos: list[dict]) -> str:
 
     # ---- reduced motion: hold a single readable still ----------------------
     css.append("@media (prefers-reduced-motion:reduce){*{animation:none!important}"
-               ".f0,.rg0,.bn,.am%d,.tm0,.sc1,[class^=kf]{opacity:1!important;transform:none!important}}" % len(kills))
+               ".f%d,.rg0,.bn,.am%d,.tm0,.sc1,[class^=kf]{opacity:1!important;transform:none!important}}"
+               % (n_frames // 8, len(kills)))
 
     title = f"{USERNAME} spinbotting"
     desc = (f"ASCII art of a counter-terrorist spinning in place while the kill feed shows {USERNAME} "
@@ -383,10 +472,18 @@ def update_readme(repos: list[dict]) -> None:
 
 
 def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--frames", type=Path, default=FRAMES_FILE, help="frames file for the spinning character")
+    ap.add_argument("--out", type=Path, default=SVG_OUT, help="where to write the SVG")
+    ap.add_argument("--no-readme", action="store_true", help="leave the README table alone")
+    args = ap.parse_args()
+
     repos = pinned_repos()
-    SVG_OUT.write_text(build_svg(repos), encoding="utf-8")
-    update_readme(repos)
-    print(f"wrote {SVG_OUT.relative_to(ROOT)} with {len(repos)} kills: {', '.join(r['name'] for r in repos)}")
+    args.out.write_text(build_svg(repos, args.frames), encoding="utf-8")
+    if not args.no_readme:
+        update_readme(repos)
+    print(f"wrote {args.out} ({args.out.stat().st_size / 1024:.0f} KB) with {len(repos)} kills: "
+          f"{', '.join(r['name'] for r in repos)}")
 
 
 if __name__ == "__main__":
