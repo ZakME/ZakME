@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
 """Bake the 3D spinbot (scripts/soldier3d.py) into frames for generate.py.
 
-    python3 scripts/bake3d.py --style outline -o scripts/spinbot_frames.txt
+    python3 scripts/bake3d.py --style outline --glitch 0.22 -o scripts/spinbot_frames.txt
     python3 scripts/bake3d.py --gif assets/spinbot.gif
+
+Those two commands made the frames file and GIF in the repo; run generate.py
+afterwards to rebuild the widget from the new frames.
 
 The model is rendered once per frame at twice the widget's resolution; every
 style then turns those renders into a grid of characters:
@@ -275,9 +278,9 @@ def glitch_pass(chars, keys, kind, mean, t: int, amount: float, burst: bool, see
     n = slow.random((rows, cols + 2))
     n = n[:, :-2] + n[:, 1:-1] + n[:, 2:]                    # runs along the row, not salt and pepper
     rank = n.ravel().argsort().argsort().reshape(rows, cols) / n.size
-    p = amount * (1.05 - 0.6 * mean) + (0.35 if burst else 0.0)
+    p = amount * (1.05 - 0.6 * mean) + (1.15 * amount if burst else 0.0)
     roll = (t * 2) % (rows + 12) - 4
-    p[max(0, roll - 1):max(0, roll + 2)] += 0.45
+    p[max(0, roll - 1):max(0, roll + 2)] += 1.5 * amount
     for r in range(rows):
         for c in range(cols):
             k = kind[r][c]
@@ -295,7 +298,7 @@ def glitch_pass(chars, keys, kind, mean, t: int, amount: float, burst: bool, see
     for _ in range(tears):
         h = 1 + int(rng.random() < 0.4) + int(burst and rng.random() < 0.5)
         r0 = int(rng.integers(1, rows - h))
-        dx = int(rng.choice([-3, -2, 2, 3] if burst else [-1, 1]))
+        dx = int(rng.choice(([-3, -2, 2, 3] if amount >= 0.3 else [-2, 2]) if burst else [-1, 1]))
         for r in range(r0, r0 + h):
             for row, blank in ((chars[r], " "), (keys[r], " ")):
                 row[:] = ([blank] * dx + row[:-dx]) if dx > 0 else (row[-dx:] + [blank] * -dx)
@@ -345,8 +348,10 @@ def style_shaded(g: Grid, frames: list[dict], pal: Palette, floor: float = 0.24,
         clean.append((chars, keys, kind, mean))
 
     total = turns * len(frames)
-    # a handful of two-frame bursts per loop, never on the frames the shot is fired from
-    starts = np.random.default_rng([seed, 99]).choice(total, size=max(1, round(total / 13)), replace=False)
+    # a few two-frame bursts per loop (fewer when the glitch is turned down), never on
+    # the frames the shot is fired from
+    count = max(1, round(total / 13 * min(1.0, glitch / 0.3)))
+    starts = np.random.default_rng([seed, 99]).choice(total, size=count, replace=False)
     bursts = {int(b) + d for b in starts for d in (0, 1)} - {i for i in range(total) if i % len(frames) < 3}
     out = []
     for t in range(total):

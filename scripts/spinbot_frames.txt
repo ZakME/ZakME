@@ -1,442 +1,3621 @@
-# 9 frames, 28x24, from spinbot.gif
-@frame 60
-E|                            
-F|                            
-E|          .__               
-F|                            
-E|        _/   ----------\    
-F|           ::               
-E|      _/               |    
-F|         ::::::::::::::     
-E|    /-'              /--    
-F|       ::::::::::::::       
-E|    \_               |      
-F|      ::::::::::::::        
-E|     --_             |      
-F|         :::::::::::        
-E|        |            '\     
-F|         ::::::::::::       
-E|      /-              ).    
-F|        ::::::::::::::      
-E|     '\_.              |    
-F|         :::::::::::::      
-E|        \(       \__  )(    
-F|          ::::::     :      
-E|         \        \ -\/\    
-F|           ::::::           
-E|          \.       \_/-\    
-F|            ::::::          
-E|           \\        /-/    
-F|             :::::::        
-E|            |        | |    
-F|              ::::::        
-E|            /       )( |    
-F|              ::::::        
-E|          //        |   \   
-F|             :::::::        
-E|         //    __   /   '   
-F|           :::    :         
-E|        ./   // |   |       
-F|          :::     :         
-E|        /    /  |   \--\    
-F|          ::      ::        
-E|       )/   )\   \-----/    
-F|         :::                
-E|       )_.   \\             
-F|          :::               
-E|         '\\. .|            
-F|             :              
-E|             -              
-F|                            
-@frame 60
-E|                            
-F|                            
-E|       ._-------__          
-F|                            
-E|      /-          \(        
-F|        ::::::::::          
-E|     |             \        
-F|       ::::::::::::         
-E|    /-              |       
-F|       ::::::::::::         
-E|    |               )(      
-F|     :::::::::::::::        
-E|    \_               |      
-F|      ::::::::::::::        
-E|      \            /-       
-F|        ::::::::::          
-E|      /           /         
-F|        ::::::::::          
-E|     |_           |         
-F|       :::::::::::          
-E|      --\         |         
-F|         :::::::::          
-E|         \_       |         
-F|           ::::::           
-E|          --.     \         
-F|             :::::          
-E|            -\     \(       
-F|              :::::         
-E|             |      |       
-F|               ::::         
-E|           ./      /(       
-F|              :::::         
-E|           /       |        
-F|             ::::::         
-E|          /        |        
-F|            :::  ::         
-E|         /    /-\. |        
-F|           ::     :         
-E|        /'   /   |  --_.    
-F|          ::                
-E|        /   /    \_____(    
-F|         ::                 
-E|        |   '\_             
-F|         :::                
-E|        \.    |             
-F|          :::               
-E|         -----'             
-F|                            
-@frame 60
-E|                            
-F|                            
-E|        -----\              
-F|                            
-E|       |      \\            
-F|         :::::              
-E|       |        -\.         
-F|         :::::::            
-E|      _/          \\        
-F|        ::::::::::          
-E|     |              \.      
-F|       :::::::::::::        
-E|     ).              \      
-F|       ::::::::::::::       
-E|      |            /-/      
-F|       ::::::::::::         
-E|     /(           /'        
-F|       ::::::::::           
-E|     \           /          
-F|       :::::::::            
-E|      --(        \          
-F|         :::::::            
-E|        \        |          
-F|          :::::::           
-E|         \_      \          
-F|           ::::::           
-E|           \\     \         
-F|             ::::           
-E|            -\    \(        
-F|              ::::          
-E|             /     |        
-F|               ::::         
-E|           _/      |        
-F|              ::::          
-E|          /-      /'        
-F|            ::::::          
-E|         /        |         
-F|           :::::::          
-E|        /     __  '-\       
-F|          :::    :          
-E|        /    | |    /       
-F|         :::     ::         
-E|       |     '-|---'        
-F|         ::::               
-E|        \_ ___-/            
-F|          :                 
-E|          '                 
-F|                            
-@frame 60
-E|     ___                    
-F|                            
-E|    /   '----\_             
-F|      ::                    
-E|   )(         -\_           
-F|     :::::::::              
-E|    --\         '(          
-F|       :::::::::            
-E|     ./          \\         
-F|        :::::::::           
-E|     |            |         
-F|       :::::::::::          
-E|     \(            |        
-F|       :::::::::::          
-E|      |            |        
-F|       ::::::::::::         
-E|      |          .-(        
-F|       ::::::::::           
-E|      \.         |          
-F|        :::::::::           
-E|       |         |          
-F|         ::::::::           
-E|      )/         \_         
-F|        :::::::::           
-E|       \-\         |        
-F|           :::::::          
-E|       /_/\       /         
-F|            ::::::          
-E|      '\- |       |         
-F|            ::::::          
-E|       /  |       |         
-F|            :::::           
-E|         )(      /'         
-F|           :::::            
-E|         |    .-/           
-F|           :::              
-E|         |     \            
-F|          ::::              
-E|         |   __/            
-F|          ::                
-E|        )'   \_             
-F|          :::               
-E|        |_ ____|            
-F|          :                 
-E|          '                 
-F|                            
-E|                            
-F|                            
-@frame 60
-E|   .___.                    
-F|                            
-E| //     -\_____             
-F|    ::::                    
-E| |             '\.          
-F|   ::::::::::::             
-E| \__.            -\         
-F|     ::::::::::::           
-E|    --\            \.       
-F|        :::::::::::         
-E|      /             \\      
-F|        ::::::::::::        
-E|     //              _|     
-F|       ::::::::::::::       
-E|    /               /-      
-F|      ::::::::::::::        
-E|   ).              //       
-F|     :::::::::::::          
-E|    |              -\       
-F|     :::::::::::::          
-E|    |              .|       
-F|     :  :::::::::::         
-E|    \/-\           |        
-F|        :::::::::::         
-E|    /  |           |        
-F|         ::::::::::         
-E|    |  |          _(        
-F|         ::  :::::          
-E|    |  \   |-|   )/         
-F|         ::   :::           
-E|   /    \  '/-   |          
-F|          :   :::           
-E|   |    |   |   //          
-F|          :  :::            
-E|   (    |   |   |           
-F|          :  ::             
-E|      ._/   |  /'           
-F|          :  ::             
-E|      )\   |   /            
-F|         ::  :              
-E|        \--/   -(           
-F|             :              
-E|           |    |           
-F|             ::             
-E|            \_-/            
-F|                            
-E|                            
-F|                            
-@frame 60
-E|      ____                  
-F|                            
-E|    //   '\_______.         
-F|       ::                   
-E|    |             \\        
-F|     :::::::::::::          
-E|    \_              \       
-F|      :::::::::::::         
-E|      '|             \\     
-F|         ::::::::::::       
-E|       /              '\    
-F|         :::::::::::::      
-E|       |                |   
-F|        :::::::::::::::     
-E|      /                /    
-F|        ::::::::::::::      
-E|      |              /-     
-F|       :::::::::::::        
-E|     |               --(    
-F|       :::::::::::::        
-E|     |                 |    
-F|       :::::::::::::::      
-E|     |              /--     
-F|       ::::::::::::         
-E|     |             /        
-F|       ::::::::::::         
-E|    _/           //         
-F|       ::::::::::           
-E|    |            |          
-F|     :::::::::::            
-E|    |           /           
-F|      ::::::::::            
-E|    |           |           
-F|      ::::::  ::            
-E|    |       /_  \(          
-F|      :::::   ::            
-E|    |      / |   \          
-F|      :::::   ::            
-E|    |      | -|   \         
-F|      :::::    ::           
-E|   )/      |  |   |         
-F|     ::::::    :::          
-E|    -------/ )___.|         
-F|                            
-E|                            
-F|                            
-E|                            
-F|                            
-@frame 60
-E|                            
-F|                            
-E|            __----_         
-F|                            
-E|         /--       '(       
-F|            :::::::         
-E|        /           |       
-F|          :::::::::         
-E|      /'            \       
-F|        ::::::::::::        
-E|      \              \\     
-F|        ::::::::::::        
-E|       \.             /     
-F|         ::::::::::::       
-E|        \\           |      
-F|          :::::::::::       
-E|         \.          |      
-F|           ::::::::::       
-E|          |          ).     
-F|           ::::::::::       
-E|         )'         _-(     
-F|           ::::::::         
-E|         |        ./        
-F|          ::::::::          
-E|         /        /         
-F|          :::::::           
-E|        /        /          
-F|          :::::::           
-E|       |     /---|          
-F|         ::::               
-E|       |     '\             
-F|         ::::               
-E|        |      \            
-F|         :::::              
-E|        \       \           
-F|         ::::::             
-E|        |       \.          
-F|         :::::::            
-E|       _/        \          
-F|         :::::::            
-E|      ./         )(         
-F|        :::::::::           
-E|    /--    |----_-(         
-F|        :::                 
-E|   '_____---                
-F|                            
-E|                            
-F|                            
-@frame 60
-E|                            
-F|                            
-E|              _-----__      
-F|                            
-E|           _--        \\    
-F|              ::::::::      
-E|         //            |    
-F|           ::::::::::::     
-E|       //-            ._|   
-F|          ::::::::::::      
-E|       |              |     
-F|        :::::::::::::       
-E|       \\             |     
-F|         ::::::::::::       
-E|        '\           /'     
-F|          :::::::::::       
-E|         '\          /      
-F|            ::::::::        
-E|         ./          |      
-F|            ::::::::        
-E|        /-          /(      
-F|          ::::::::::        
-E|       |           )/       
-F|         ::::::::::         
-E|       |            |       
-F|         ::::::::::         
-E|       /          _ |       
-F|         ::::::::           
-E|       |         / |        
-F|        ::::::::            
-E|       \        /  |        
-F|         :::::::            
-E|        \\      |   |       
-F|          ::::::            
-E|          \     |   \       
-F|            ::::            
-E|           \    |   |       
-F|             :::            
-E|          _/    |   |       
-F|             :::            
-E|         |      |           
-F|           :::::            
-E|         \-(   -/           
-F|             :              
-E|           |  /             
-F|                            
-E|           \_/'             
-F|                            
-@frame 60
-E|                            
-F|                            
-E|             /--_           
-F|                            
-E|           _/    \-------\  
-F|              :::           
-E|         )/               \ 
-F|            :::::::::::::   
-E|         |              __/ 
-F|           :::::::::::::    
-E|        //            _/    
-F|          :::::::::::       
-E|       /-            \      
-F|         ::::::::::::       
-E|       \             |      
-F|         ::::::::::::       
-E|        \\            \\    
-F|           :::::::::::      
-E|         |             |    
-F|           ::::::::::::     
-E|        _/             |    
-F|           ::::::::::::     
-E|       .(              |    
-F|         ::::::::::  ::     
-E|       /            |  '\   
-F|         ::::::::::   :     
-E|       /           )-\. \   
-F|         ::::::::::    :    
-E|      |            |  \ /(  
-F|        :::::::::::    :    
-E|      )(           |  | |   
-F|        :::::::::::         
-E|       \_          /  | '\  
-F|         ::::::::::         
-E|         -\        |  |  \  
-F|           ::::::::     :   
-E|          |        |  ). |  
-F|            :::::::     :   
-E|          |        |   \_/  
-F|            ::::::          
-E|         //       /         
-F|           :::::::          
-E|         |  _/\   )\        
-F|           :    ::          
-E|         '--' )(   \        
-F|                :::         
-E|               '----        
-F|                            
+# spinbot frames v2: 54 frames of the 3D model, style 'outline', baked by scripts/bake3d.py
+@meta cols=47 rows=33 font=9 lh=9.900 base=7.650 ms=33.3333 ground=31.56 cw=5.400 turn=18
+@palette a=#e8edf2 b=#d6cb93 c=#b0a570 d=#857b50 e=#ddd4ab f=#bab18a g=#cdc091 h=#efe5bc i=#aaa69c j=#86827a k=#63605a l=#bcc2ca m=#a2966c n=#8f959d o=#e2c8a1 p=#bfa27c q=#93795a r=#91886a s=#6b6753 t=#8cb8ff
+@frame yaw=250 muzzle=37.83,27.20 head=38.51,6.46
+C|
+K|
+C|                         _____
+K|                         aaaaa
+C|                       _/```>`',
+K|                       aaaaabaaa
+C|                   _-.(`8##o#oo/,   _----_
+K|                   aaaaabbbbbbcaa   aaaaaa
+C|                _,'` 88#  oox +_(   \88##`\
+K|                aaaa bbb  bbc daa   aeeeeaa
+C|                |##88       __xx`\-'`###oo/(
+K|                abbbb       aaccaaaaaeeeefaa
+C|               _'88  #oxxx++``xo8o### oo   |
+K|               aabb  bbcccddaaghhbcii jf   a
+C|               /_ #  ox+++#8#8 8#o++xx-+xx_`
+K|               aa b  ccdddbbbh hhhgkjjjkffaa
+C|                '_xx+++   ##o#@#o x)---'`-`
+K|                aacccdd   bbbhhhh gaaaaaaaa
+C|                 /\,,/ #o#oo##@#xxx/_
+K|                 aaaaa bbbbchhhhgggaa
+C|                    /+##ooooo8#ox__ \
+K|                    agbbccccbhhhgaa a
+C|                  ,-`#ooo xxo##ox|\+_/
+K|                  aaahbbc cchhhggalgaa
+C|                 _`88##x+ +xx_xxx\ _)\
+K|                 aabbhhgm dccaggga aaa
+C|                 )#####x   _/`(+++x+)_
+K|                 ahbbbbc   aaaamgglnaa
+C|                 )_#o##oox_/  /__x| /_
+K|                 aahhhhhggaa  aaaga aa
+C|                  \_###ox+_    `_x+_/_
+K|                  aahhhhgga    aannaaa
+C|                   \###o#x/,   /\/x__|
+K|                   ahhhhhgaa   aaagaaa
+C|                   )###ooxx)_   \___`)_
+K|                   ahhhbccgaa   aaaaaaa
+C|                   )#8#o+xxx\_   `| + _
+K|                   ahhhbcccgaa   aa n a
+C|                   )  xoxx  /\_   \x_/\
+K|                   a  hgcc  aaa   alaaa
+C|                   )#o<o  =+x/\_  `\|
+K|                   ahhgg  gggaaa  aaa
+C|                   )##!oxxxx+ x(   /|
+K|                   ahhhggcggm ca   aa
+C|                   (8      x  _`   //_
+K|                   ah      g  aa   aaa
+C|                  _\o#  _o#ox_\     \_
+K|                  aahh  aghggaa     aa
+C|                 _(8#ox) # ox)      /|
+K|                 aahhhga h gga      aa
+C|                 /8#ox_\( #ox)      /|_
+K|                 ahhhgaaa hgga      aaa
+C|              __/\8#o_`/(#oo_/      /__
+K|              aaaahhgaaaahggaa      aaa
+C|              /\#    )  (oxx/\       /`
+K|              aao    a  aoppaa       aa
+C|              |#ox__)` _(##x(____
+K|              aoppaaaa aaoppaaaaa
+C|              |#oo|`  _`8#oxx````,
+K|              aoppaa  aaoopppaaaaa
+C|            _,`#oo).___________,/\
+K|            aaaoopaaaaaaaaaaaaaaaa
+C|            \_# oo####``````
+K|            aao ooooooaaaaaa
+C|            /\---....../\
+K|            aaaaaaaaaaaaa
+@frame yaw=270 muzzle=37.12,27.62 head=37.57,6.89
+C|
+K|
+C|                          ____
+K|                          aaaa
+C|                       _-'````\,
+K|                       aaaaaaaaa
+C|                   _.-'`##8#oox/,   ____
+K|                   aaaaabbbbbccaa   aaaa
+C|                _,'` ##o  #ox o_( _/`8#`\_
+K|                aaaa bbb  bcc caa aaaeeaaa
+C|               \`#88#   8    \/ `--\88##o`
+K|               aabbbb   b    aa aaaaeeeefa
+C|               ,`8#  oxox++/'o`'#@####oo  |
+K|               aabb  ccccddaabaaiiiieeef  a
+C|              /_# o  ++;o88@8#  x+oooooxx_(
+K|              aab b  dddcbbhhh  cjjijffffaa
+C|                (x!+++o8  88#oxx+ +  ____/\
+K|                acddddbb  hhhhggd k  aaaaaa
+C|                /\.-/####o88#x +xx++// ``
+K|                aaaaabbbbbhhhg dcgdmaa aa
+C|                  _,\#oo#88#o+\++o+  \
+K|                  aaabcbbhhhggcdccm  a
+C|                  /\#oxx###ox\_+\/x++/
+K|                  aabbcchhhggaalaammga
+C|                 )\#o+++x xx+x\++_ +x)\
+K|                 aabcmmdc gggganla mgaa
+C|                 )##8ox+   ++x \+\/_)`
+K|                 abbbccd   mmg anaaaaa
+C|                 /_###oox+_/\_   |+_
+K|                 aahhhhggcaaaa   ana
+C|                  (###ox!/ \_|__ +//_
+K|                  ahhhhggg aaaaa naaa
+C|                  ( ##xxx++x\__/\//_/
+K|                  a hhhggmggaaaaaaaaa
+C|                 _\#oooxx*+x/\)_xx)_|_
+K|                 aahbbcggmmgaaaaggaaaa
+C|                 _\ #oox++++x/\`\_/|+_
+K|                 aa bbbcmmmggaaaaaaana
+C|                 )##  x_\_   x/(//x/ |
+K|                 ahh  caaa   gaaaala a
+C|                 ) #oxx)/\_++  /\/\\``
+K|                 a hhggaaaamm  aaaaaaa
+C|                 /#8oxo\  \_+ + x|/_
+K|                 ahhhgca  aam m caaa
+C|                _\##o  )  //  ++_//|_
+K|                aahhh  a  aa  mmaaaaa
+C|               _(8# xx_`  _\+++_/` |_
+K|               aahh gcaa  aammmaaa aa
+C|              _/8#ox_'`   _\+++_\  /|
+K|              aahhhgaaa   aammgaa  aa
+C|             _/\#o _`     /;+;+/_  /|_
+K|             aaahh aa     ammmgaa  aaa
+C|           ,-'8##x_'      (+  x_\  \(_
+K|           aaahhhgaa      am  gaa  aaa
+C|          \\      /       )x+ )`    /\
+K|          aa      a       apq aa    aa
+C|          \_ox__,/`       )x++)_
+K|          aaopaaaaa       apqpaa
+C|          _/ox)_        _/`++x/` `'\_
+K|          aaopaa        aaaqqqaa aaaa
+C|         _'###/- ,__    /___________`
+K|         aaoooaa aaa    aaaaaaaaaaaaa
+C|         \_oo#8 ##/\      ``````````
+K|         aaoooo ooaa      aaaaaaaaaa
+C|          `''\-----`
+K|          aaaaaaaaaa
+@frame yaw=290 muzzle=34.76,27.99 head=34.93,7.28
+C|
+K|
+C|
+K|
+C|                     _.--/'``'-_
+K|                     aaaaaaaaaaa
+C|                  _,-`8#8# #oox`_
+K|                  aaaabbbb bbccaa
+C|                _/`8## ##oox  x__-'''\_
+K|                aaabbb bbccc  caaaaaaaa
+C|                (  #o#=oxox++_-_`88##o`,
+K|                a  bbbbccccddaaaaeeeeeaa
+C|              _/`o#ox#o+++oo/\''8###oox)
+K|              aaabbbcbcdddcbaaaaeeeeeffa
+C|              /_oox+;  888oooox###x  xx)\
+K|              aabccdd  hhhhgccjieee  ffaa
+C|               ', ++o888o ox++  xxxo+x_/
+K|               aa ddcbhhh ggmd  jfffffaa
+C|                /\-_##8#8xx0++++x;+x-/`
+K|                aaaabbhhhggmdcmmgdmmfaa
+C|                _/`*#8 #xx+++x   +++/(
+K|                aaabbh hggdddc   dmmaa
+C|                /,   #oxx+__   __+++x(
+K|                aa   hhggdaa   aammmga
+C|                 /x xxx+  /+++_`/ +xx)
+K|                 ac gggg  annnaaa mgga
+C|                /(# oox++ x/x+|__x+_/`
+K|                aab ccgmm gannaaamgaaa
+C|                 (### x+++0++ |\o+_`
+K|                 ahhh gmdmmgm aalmaa
+C|                _(####xxx++ _\x_o_`
+K|                aahhhggggmm aalalaa
+C|                _\##oox +++x1/\/\'/
+K|                aahhggg mmmllaaaaaa
+C|                )###xxx__++x##x|_/_
+K|                abbbcggaammghhgaaaa
+C|               _(%##x+_\\ ++x+///\\_
+K|               aabbbcgaaa mmggaaaaaa
+C|               )##oox+/  \   +\o|(/_
+K|               ahhcccga  a   malaaaa
+C|               )  |x _\   '_++xo|//\
+K|               a  hg aa   aammglaaaa
+C|               /##ooo(     `_   |x)_
+K|               ahhhbca     aa   acaa
+C|              _\####x)      | xx\+_\
+K|              aahhhbca      a ggacaa
+C|             _'#ox _)`      )+++/|`
+K|             aahhg aaa      ammgaaa
+C|            _( #ox_`        |+++x/_
+K|            aa hggaa        ammggaa
+C|          __'##ox_`        _(+  x\_
+K|          aaahhggaa        aam  gaa
+C|        )'``8#ox_`         /_ x  /\_
+K|        aaaahhhgaa         aa g  aaa
+C|        | oo+<x_`           (  +/`__
+K|        a oggggaa           a  maaaa
+C|        )#0<)--`            |++o( ``
+K|        aoopaaaa            aqqpa aa
+C|        )##x|             _/`+++`\---_
+K|        aoopa             aaaqqqaaaaaa
+C|       )` 8@/\-_          /_+++x#o##o_/
+K|       aa ooaaaa          aaqqqppooooaa
+C|       /.___##o)/          `'''''''\/`
+K|       aaaaaoooaa          aaaaaaaaaaa
+C|         ```' /`
+K|         aaaa aa
+@frame yaw=310 muzzle=31.05,28.27 head=30.91,7.56
+C|
+K|
+C|
+K|
+C|                      ,---/'' \._
+K|                      ttttttt ttt
+C|                     /\         `_
+K|                     tt         tt
+C|                 _(##    oo   /\._
+K|                 aabb    cc   aaaa
+C|               _/`  8o    +x@  ##`\_
+K|               aaa  bc    dce  eeaaa
+C|              _`##xoxxx o++#  #*oox\_
+K|              aabbcbccd bdce  eeeffaa
+C|              /_ox #    xxx#  #ooox \
+K|              aacc h    ccge  eefff a
+C|               `\_ 8o#ox   xox   xxx/
+K|               aaa hhhgg   gff   ffga
+C|                _/8#   ++++  x>x+ox_
+K|                aahh   mddm  ffrrfga
+C|               )`8#ox   ++++++    x)
+K|               aahhhg   dcdmgc    ga
+C|               (#     0__o_      +x
+K|               ah     daala      mg
+C|               '_x  xx+;     ;    x)
+K|               aag  ggdn     d    ga
+C|                )      x\  __/8#o_,`
+K|                a      ga  aaahhgaaa
+C|                |##   x+x\o/ | x_'`
+K|                ahh   gggala a gaaa
+C|                ( o#ox+x+x |\|_/`
+K|                a hhggggsl aaaaaa
+C|              _/\#xox!_/#/\|\x__
+K|              aaabghggaaaaaaalaa
+C|              //#oxox_//(#o|_o/`_
+K|              aabbcggaaaahhaaaaaa
+C|              )`  +xx)\ ',\#xoxx(
+K|              aa  cggaa aaaalalga
+C|                  x+_(   //  |o_/_
+K|                  cmaa   aa  aaaaa
+C|              (#  ++)\    /_o//\x)_
+K|              ah  ggaa    aalaaagaa
+C|             _`###o_`      /|    x`_
+K|             aahhbbaa      aa    caa
+C|             /#    _\       //  +xx(
+K|             ah    aa       aa  dcca
+C|            )`#o+ ,'        /_oox+/\
+K|            aahgg aa        aahgcdaa
+C|           _`  %_/`          |oox (
+K|           aa  gaaa          ahgg a
+C|        _ /`##x_/\          _/_ x//
+K|        a aahhgaaa          aaa gaa
+C|        `o##  x)\           )_    (
+K|        aohh  gaa           aa    a
+C|       )_ o  _,`            /( _+)\
+K|       aa g  aaa            aa agaa
+C|       \_o )'``              (/
+K|       aao aaaa              aa
+C|       )\#o)_              _/`#oo\,__
+K|       aaooaa              aaaoopaaaa
+C|       |   /\_             /_# ##\88`)_
+K|       a   aaa             aao oooooaaa
+C|       /\.___\              `\---..,,/\
+K|       aaaaaaa              aaaaaaaaaaa
+C|          ```
+K|          aaa
+@frame yaw=330 muzzle=26.43,28.43 head=26.00,7.71
+C|
+K|
+C|
+K|
+C|                  _.---'''--(_
+K|                  aaaaaaaaaaaa
+C|                  /88    ###/\
+K|                  abb    bbbaa
+C|                 _\  ###     |
+K|                 aa  bbb     a
+C|               _/`    %88   o`_
+K|               aaa    cee   eaa
+C|               )###x#x888###ox\--_
+K|               abbbcbceeeeeeefaaaa
+C|               /@8#  o####ooxoxxo/(
+K|               ahhh  ceeeeeffffggaa
+C|              )\##oo+xoooo  xx+++x|
+K|              aahhgggcfeef  ffmmgga
+C|            _)`##x+++xxxx  ++    )\
+K|            aaahgggmccgff  ff    aa
+C|           _/`#oxxx+oxo    +++++_(
+K|           aaahggmddccc    ddmmmaa
+C|           )###xx-;__o\x+;xx++  _\
+K|           ahhgggadaaaacddcdmm  aa
+C|           /\__ooox\o#o++++xx++x)
+K|           aaaaghhgaaalddddcgmmga
+C|              `\_ooo\#o_x+o #x+_(
+K|              aaaghhaaaaddh hgmaa
+C|               _\oxoo\ox _##x\/`
+K|               aaggghall ahhgaaa
+C|               _\o+x_xo/o_+xoo\
+K|               aagmmalaaaagggga
+C|             \/'   +#/\/o\ x+x/_
+K|             aaa   maaaaaa mmgaa
+C|             /_ xoo o   /o   +x/(
+K|             aa chg g   al   ggaa
+C|             _\#ox o_-\#)/_+++xx)
+K|             aabcg gaaaaaaammmgga
+C|             \_ ++xx)\/#+#|     )_
+K|             aa gmggaaaalaa     aa
+C|             _\  xo_` /_____++ +/(
+K|             aa  ggaa aaaaaamm gaa
+C|             /###o )   `/_ )_++++/,
+K|             ahbbc a   aaa aammdcaa
+C|            _(#o+x_(    |_  (x+++x|
+K|            aahbccaa    aa  amddcca
+C|            /#ox+_(     //  )xx  _`
+K|            ahggdaa     aa  agm  aa
+C|           ,\   _(      /|  )_+x+)\
+K|           aa   aa      aa  aagmmaa
+C|        _/'`#ox_/       //_ )\   )_
+K|        aaaahggaa       aaa aa   aa
+C|        )88#1xx_\        |_ |##xx//
+K|        aohhhggaa        aa ahhggaa
+C|        )_  __)`         \| )_xxx)\
+K|        aa  aaaa         aa aagggaa
+C|        )_ox)            /\\ (ox+(
+K|        aaopa            aaa apppa
+C|        )8!o)_              _(  /(
+K|        aoopaa              aa  aa
+C|        )8#o)\              (  88`'\,
+K|        aoopaa              a  ooaaaa
+C|        /\./`               `-.___x_/
+K|        aaaaa               aaaaaapaa
+C|                                ````
+K|                                aaaa
+@frame yaw=350 muzzle=21.45,28.45 head=20.78,7.71
+C|
+K|
+C|
+K|
+C|                 _---'''---._
+K|                 aaaaaaaaaaaa
+C|                 /888888##o/(
+K|                 abbbbbbbbbaa
+C|                /(#######o  )_
+K|                aabbbbbbbc  aa
+C|                )`    #o+   x`\
+K|                aa    efd   caa
+C|            __--/ 88  #oo#x xx//
+K|            aaaaa ee  effbc ccaa
+C|           _/`8###    oxx++o##/,
+K|           aaahhee    fffdmghhaa
+C|           ,\#xoxooooxxxx   xox|
+K|           aahhgfeeefffff   ggga
+C|         _/`ox+;;oxox++;+  ++ \_
+K|         aaahggmmcfffrffm  mm aa
+C|         /\#x+__oo!ox++    x+x+\
+K|         aahgmaabbccgmm    mggda
+C|         (oooo'\\#o+x++++++;x_ |
+K|         ahhhgaaaaaccddddmmmga a
+C|         /\._ #/\##/+x++++++x)'`
+K|         aaaa haaaaaddddmmmggaaa
+C|            `(_#1\#_++x#oxx x/_
+K|            aaahhaaaddchggg gaa
+C|              `.__o#xo## ;+++x(
+K|              aaaaaalghh gmdmga
+C|              __\_#oxxox+++++x)
+K|              aaaaallgggmmmmgga
+C|             _``  \/#+,'_+ oox/_
+K|             aaa  aaamaaam gggaa
+C|             /_ o#_ #/` \+  ox+`_
+K|             aa gha aaa am  gggaa
+C|             _/oxo|o#\  /_++++x+(
+K|             aabggaaaa  aammmggga
+C|              ( xo/o#/_  \+     (
+K|              a ggaaaaa  am     a
+C|              (  o/o__(  /_+xox/_
+K|              a  gaaaaa  aamgggaa
+C|             \\##o //     \+o##o\
+K|             aabbc aa     amgbbca
+C|             )ooox_/|     /_o##=)
+K|             ahcccaaa     aacbbca
+C|            _(ox++ \/_    /(+ox )
+K|            aahgdg aaa    aadcc a
+C|            _\   _\ |_     |++++|
+K|            aa   aa aa     ammmga
+C|           /`#ox+|  |_     |    |
+K|           aahggga  aa     a    a
+C|           (o#xx_(  /|     (+xx )_
+K|           ahgggaa  aa     aggg aa
+C|           (ox1-'   /`_    \_1xx
+K|           aogmaa   aaa    aaggg
+C|           (  o_    /\\    /(+xx(
+K|           a  pa    aaa    aaqppa
+C|         ,/\oox)            (   (
+K|         aaaoppa            a   a
+C|         (ox__.            \`  #\_
+K|         appaaa            aa  oaa
+C|         `''`              /\__#!)
+K|         aaaa              aaaaopa
+C|                             ``\/`
+K|                             aaaaa
+@frame yaw=10 muzzle=16.72,28.31 head=15.90,7.55
+C|
+K|
+C|
+K|
+C|                _-/'''---._
+K|                aaaaaaaaaaa
+C|               )`#88888#oo/\_
+K|               aabbbbbbbbbaaa
+C|             _//o####o#oxxx/\_
+K|             aaabbbbbbbccccaaa
+C|           _/`8@##o  +;x+  ++'\_
+K|           aaaeeeef  dccd  cdaaa
+C|          _(888##oo+xxo++++++x \
+K|          aaeeeeeeffccbddcdddc a
+C|         _( ##8#oo+x+x 88#ox   )
+K|         aa eeeeefffmd hhhhc   a
+C|         _\o# o xxx++   #x x _/`
+K|         aaee f fffmm   hh g aaa
+C|        _`ox   +++++        \_
+K|        aahg   rrrmm        aa
+C|       _`#<x   _+++x      x++/\_
+K|       aahgg   addmm      cddaaa
+C|        \_ # )|o++++xxxox+x++x_\
+K|        aa h aaadddddghgggcddcaa
+C|         `\_##|#_+ +o##oxxx++\'
+K|         aaahhaaad dhhhggdcmdaa
+C|           )_#\o_\x#ooxx+_ ++/(
+K|           aahaaaachhgggdd ddaa
+C|            `__ x##    /x++++x)
+K|            aaa lgh    ddddmmga
+C|             `_#xoxx++++;x xxx|
+K|             aaalhggmmmmmm mgga
+C|             _/8x+++++_\_+++x |
+K|             aaalmmmmmaaammmg a
+C|             /_# xx+; )/_+++  '_
+K|             aaa gmmm aaammm  aa
+C|              \_ _ox+ (//0++\+x(
+K|              aa aggm aaammmmmga
+C|              //#|oox)\ (o##o
+K|              aaaagggaa aghhg
+C|              /\ \xxx(  | 8#ox_\
+K|              aa aggga  a hhhgaa
+C|              _\|oxx_\  ) 8   (
+K|              aaabcgaa  a b   a
+C|              /(| ++)\  |8##ox)
+K|              aaa cgaa  abbbbca
+C|              _(|+++(   /_ooxx(
+K|              aaammga   aabccga
+C|              _\ x+_\    (#x++(
+K|              aa gmaa    agggga
+C|               #o  //    |   x(
+K|               ha  aa    a   ga
+C|              )_ox+,\    |o#ox)_
+K|              aaaggaa    ahhggaa
+C|              __ /_`     ( oox_\
+K|              aa aaa     a hggaa
+C|             __\/x/(     /|xx |
+K|             aaaapaa     aagg a
+C|           /``ooxxo_\     )#ox|
+K|           aaaoppppaa     aoppa
+C|          / ___,.--'      (8#o)
+K|          a aaaaaaaa      aoopa
+C|            `             |##_/
+K|            a             aooaa
+C|                          `-./
+K|                          aaaa
+@frame yaw=30 muzzle=12.81,28.05 head=11.93,7.26
+C|
+K|
+C|
+K|
+C|               _-'``'\--._
+K|               aaaaaaaaaaa
+C|              _`8@888#o#o`-._
+K|              aabbbbbbcbbaaaa
+C|        _-'''\/_o###oxxoxxxx`\_
+K|        aaaaaaaabbbbbcccccccaaa
+C|       )`888##`_-_+ x+x+x  oox(
+K|       aaeeeeeaaaad cdccc  bcca
+C|      _`88###ox`'/ #x+++++ooox/\
+K|      aaeeeeeffaaa ccdddddcbccaa
+C|      /_   ooxx++ox88##x+++xx  _\
+K|      aa   efffkkcchhhhgdddcc  aa
+C|       \_oxxxx++++#8#o xxx+++x)`
+K|       aafffffjmmdhhhh gccddddaa
+C|        )(x+   +1x##       \- `
+K|        aafm   mmghh       aa a
+C|        )#o  _  x##        /\_
+K|        ahh  a  dhh        aaa
+C|        /\_ \ __o8#o ++   xxx)
+K|        aaa a aachhg cc   dcca
+C|          \__x\)88oxx++++++++\
+K|          aaalaahhhggdddcdmdda
+C|          /\/ /`o+oo+;++++ ++/,
+K|          aaa aaggggdddddd ddaa
+C|           -,*# x++    ++++;+x)
+K|           aalh gmm    dddmmgga
+C|            ||xx+-++++++++ +xx
+K|            aaggmammmmmmmm ggg
+C|           _||+__++;;+++++?+x_\
+K|           aaamaammmmmmmmmmggaa
+C|           /|_,\\++++  +x+xx |
+K|           aaaaaammmm  mmmgg a
+C|           _`\\)._++++x####>+)_
+K|           aaaaaaammmmgghhhhgaa
+C|           _\\_ /_/;;+ 88#8o )\
+K|           aaaa aagmmm hhhhg aa
+C|           /\/\ _\|+;+ 88 ox_/
+K|           aaaa aagmmg hh hgaa
+C|            _/   #x+;x#@# o_`
+K|            aa   bcdmghbb gaa
+C|            \/  /,x++x8 #ox_\
+K|            aa  aacdmgb bcgaa
+C|            \/   )xx++#ooxx
+K|            aa   agmmgbbccg
+C|            \\   //x +xx xx)
+K|            aa   aag ggc gga
+C|            |/   _ xxx+#o  )_
+K|            aa   a gggghh  aa
+C|            __   /\_x x #oo/(
+K|            aa   aaag g hhgaa
+C|            (/     |x+ ##o  (
+K|            aa     aqq hhh  a
+C|            `` __..`#    xx_\
+K|            aa aaaaao    ggaa
+C|              /`#ooooxx #oo_/
+K|              aaooopppp oopaa
+C|              '...-----)\ o/\
+K|              aaaaaaaaaaa paa
+C|                     _(#oxx_/
+K|                     aaooppaa
+C|                      \..-'`
+K|                      aaaaaa
+@frame yaw=50 muzzle=10.19,27.69 head=9.35,6.88
+C|
+K|
+C|                 ____
+K|                 aaaa
+C|               , ````'-_
+K|               a aaaaaaa
+C|       ____   ) 888#o##/'-._
+K|       aaaa   a bbbbcbbaaaaa
+C|     _/`8#`\_ )_#ooxo#xx+ o/'._
+K|     aaaeeaaa aabbccbbccc caaaa
+C|    _`888#o/-/`/_/xx xxxx   x )
+K|    aaeeeeeaaaaaaacc cccc   c a
+C|    |#8##oox++/'`o'\++xxoooo  `(
+K|    aeeeeeffkkaaagaaddcccbbb  aa
+C|    \oo oox + o#88#oo#x+xoxxx+x_\
+K|    aee fff k chhhhgbbcdcccccccaa
+C|    /\_____++;  #oo x+x x++++_)`
+K|    aaaaaaakkm  hhg gcc cddddaaa
+C|      ````)x+_##o++x+++xx )--/`
+K|      aaaaagdmhhggggmcccc aaaaa
+C|          )_     xx+++++ox)_
+K|          aa     ggdddddbcaa
+C|          /_x##      x+xxxx`(
+K|          aalhh      ddccccaa
+C|           \\#ox__+ ++;++x++/,
+K|           aahhgaad ddddmccdaa
+C|          |`oxx_/`\       +  )_
+K|          aagggaaaa       d  aa
+C|          ||#++)\ )_+;+x+xoxx_/
+K|          aagmmaa aadddddggggaa
+C|          || +_`  /++      ox)\
+K|          aa maa  amm      ggaa
+C|         //|++/  _\+++o8#oox_`
+K|         aaamma  aammmghhhggaa
+C|         _\ \/\  )+++o8@8  _/
+K|         aa aaa  admgghhh  aa
+C|         \#+|    '-_+88##ox)\
+K|         aala    aaamhhhhhgaa
+C|         |_+|      (x@8##xx_\
+K|         aala      aghhhhggaa
+C|         `\|`     )`  ##ox_/
+K|         aaaa     aa  hhggaa
+C|          _|      |o88#ox)`
+K|          aa      abbhhhgaa
+C|          \\      )\ #xxx\
+K|          aa      aa bhgga
+C|          |\      )_o xxx/_
+K|          aa      aab gggaa
+C|          |\      /\xxxxox\,
+K|          aa      aaggggggaa
+C|         _\\       /_oox  o//
+K|         aaa       aahgg  gaa
+C|         )\_       _\#o    _\
+K|         aaa       aahh    aa
+C|         /\\       /_#oo+  __
+K|         aaa       aahhgg  aa
+C|                  _,)/xx+x++',
+K|                  aaaaggppqpaa
+C|                  |`#  oxx+++)
+K|                  aao  pppqqpa
+C|                  _\-##oxx(-/`
+K|                  aaaoooppaaaa
+C|                 )`#oxx+ _/
+K|                 aaopppp aa
+C|                 /-.--/''`
+K|                 aaaaaaaaa
+@frame yaw=70 muzzle=9.17,27.27 head=8.49,6.44
+C|
+K|
+C|                ______
+K|                aaaaaa
+C|               ,'`8```\_
+K|               aaabaaaaa
+C|     _----_   )`8#o8o#x/) -_
+K|     aaaaaa   aabbbbbbbaa aa
+C|    /`88#o)_  )_xx##ooooooo/'._
+K|    aaeeeeaa  aaccbbbbbbbbbaaaa
+C|   )\8###o/'-/`oo,_x xo##   o |
+K|   aaeeeefaaaaabcaac bbbb   c a
+C|   |o#8o ++x#8#o ``++oo#8##x  `_
+K|   aeeee kkjbbhh aadccbbbbbb  aa
+C|   /_ox ;=+ 8 ##ox##x+xoxoooxx_\
+K|   aaff kkk h hhggbbccccccccccaa
+C|    `-/'---\#o  xx+ xoo +x+x+_'
+K|    aaaaaaaahh  ggd bbc ccccdaa
+C|           /#xx++x+xoooox\,,/`
+K|           ahggmmmmcbbbbcaaaaa
+C|          _\     ++xx##ox/\
+K|          aa     ddcbbbccaa
+C|         _/#*xx++   1oooox/-(
+K|         aahgggdd   bbbbcgaaa
+C|         /_ooxx+__x+++xx+++\/,
+K|         aahgggmaacccdccmmdcaa
+C|         __x+xx_``\_      x  (
+K|         aagmggaaaaa      d  a
+C|         _|x+ )`   )_      x (
+K|         aagm aa   aa      g a
+C|         ___  /\    (      x)\
+K|         aaa  aa    a      gaa
+C|         |\_++)     /88#oxx_`
+K|         aaamma     ahhhhggaa
+C|        _(- _/`    )\88#o  (
+K|        aaa aaa    aahhhg  a
+C|        _#x+|     _ 88#oxxx(
+K|        aanna     a hhhhggga
+C|        /\,_\    _/88#ooxxx(
+K|        aaaaa    aahhhhgggga
+C|          |\     )\8  ox++x(
+K|          aa     aah  ggggga
+C|          |\    /`8#?x++x+x)_
+K|          aa    aahhhggggggaa
+C|         _|    )\|#o o__x++/\
+K|         aa    aabhh gaagmgaa
+C|         _/    )_xxxx `\_xxx/,
+K|         aa    aacggg aaagggaa
+C|         |\     `_oox///\xxxx`.__
+K|         aa     aahggaaaaggggaaaa
+C|        _|\      (#oo+( /(xxxx+/\
+K|        aaa      ahhgga aagggggaa
+C|        __\      (##ox)  '_oxxx+|
+K|        aaa      ahhhga  aaggggpa
+C|        '\       (# ox_\  `'\+++|
+K|        aa       ah ggaa  aaaqqpa
+C|                 /\xxx)_..--(oxx',
+K|                 aagppaaaaaaapppaa
+C|                  )#o )`+xo###ooo//
+K|                  aoo aaqpoooooopaa
+C|             _,.--'o#o/\------.../\
+K|             aaaaaaoopaaaaaaaaaaaaa
+C|             )\oo  oxx+_\
+K|             aaop  ppppaa
+C|             /\ -/''''``
+K|             aa aaaaaaaa
+@frame yaw=90 muzzle=9.88,26.85 head=9.43,6.00
+C|
+K|
+C|                __,.____
+K|                aaaaaaaa
+C|       ____    ,'`##``o`\_
+K|       aaaa    aaabbaabaaa
+C|     _/````\_ )` #8###ooo`-._
+K|     aaaaaaaa aa bbbbbbccaaaa
+C|    _`88##x/_ /_o###!## 8#8*`\_
+K|    aaeeeefaa aabbbbbbb bbbbaaa
+C|    |###o+xo`''`xxo###### o##o_/
+K|    aeeeekjiaaaaccbbbbbbb bbbcaa
+C|    )   ++o88#ox o xo#####o#xx/\_
+K|    a   kjihhhgg c cbbbbbbbbccaaa
+C|     \____####ox##ooxooo##  oxx,\
+K|     aaaaahhhhggbbbcccbbbb  cccaa
+C|      ````/ooxxxo####oxxxxx  _/`
+K|      aaaaaggggmcbbbbcccccc  aaa
+C|         _\ x+++ ### #o+ ++\/`
+K|         aa gmmm bbb bcd ddaaa
+C|         )## ++x8### o ++++,\
+K|         ahg mccbbbb c dmmmaa
+C|        _`oxx__oooo ##xx x/\(
+K|        aahggmacbbb bbcg gaaa
+C|        /_=xxx\/ooxx1++++oox/,
+K|        aagggglabccccdmmgcccaa
+C|         `\+ x//__._  xooxoxx(
+K|         aam gaaaaaa  ccbhggga
+C|          __   \_/ )_###o#xx)\
+K|          aa   aaa aahhhhhggaa
+C|          \_(+ \\\ )\8##oxxo)
+K|          aaam aaa aahhhgggga
+C|          |)/_ _( _`8##o    /_
+K|          aaaa aa aahhhg    aa
+C|         _`|\_\` _(  #ox o+ /_
+K|         aaaaaaa aa  hgg gm aa
+C|         |o\x_\ _/8   ++x+ xx(
+K|         aaalaa aah   gggm gga
+C|         `///\  /8## o_,x ++x(
+K|         aaaaa  ahhh gaag mgga
+C|           _\ _/\#oox_//o+++x\
+K|           aa aaahhggaaagmmgga
+C|          _|\_'`8 ox_' (o+++ /_
+K|          aaaaaah ggaa ahmmm aa
+C|          _| |o##ox_(  /(_+*  `_
+K|          aa abhhhgaa  aaamm  aa
+C|          _\ \_ooxx \    `_+++ )_
+K|          aa aagggg a    aammg aa
+C|          |\  )_o x/_     `,  +x)__
+K|          aa  aah gaa     aa  ggaaa
+C|         _\_  /_#  /_      /, ++o``'_
+K|         aaa  aah  aa      aa mmgaaaa
+C|         //   _\o$ox\       )_ ++++_/
+K|         aa   aahhhga       aa mggqaa
+C|              /_ooxx|        `--/  _\
+K|              aahggga        aaaa  aa
+C|               `(oox(      __,,,\++/,
+K|               aapppa      aaaaaaqqaa
+C|                (#oo(      |`o++  ++/(
+K|                aoppa      aapqq  qqaa
+C|          _-/''``#oo/\_    `-..._____(
+K|          aaaaaaaoopaaa    aaaaaaaaaaa
+C|          )_   xxxx__,\            `
+K|          aa   ppppaaaa            a
+C|           ``````````
+K|           aaaaaaaaaa
+@frame yaw=110 muzzle=12.24,26.48 head=12.07,5.62
+C|
+K|
+C|                 _,--. __
+K|                 aaaaa aa
+C|         _.--__,'`8#o#`` \_
+K|         aaaaaaaaabbbbaa aa
+C|       _/` ##/)` 8####oooo`(_
+K|       aaa eeaaa bbbbbbbbbaaa
+C|       /88#xxo\\####### #8##`,
+K|       aeeefjjaabbbbbbb bbbbaa
+C|      _(#o+o##oooo##8@$o###oo/\_
+K|      aaefkiibcccbbbbbbbbbbbcaaa
+C|       \o+#88#oo o #8@####oo+++)_
+K|       afkhhhhgg b bbbbbbbccddcaa
+C|       /\,##oox#8##x####o#  xxx_\
+K|       aaahhhggbbbbcbbbbcb  cccaa
+C|         /_xx+x###8#oxxo+x0  x,`
+K|         aaggmghbbbbbcccdcc  caa
+C|         )_ ++o####$ x++ +xx+(_
+K|         aa mmgbbbbb cdd dccdaa
+C|         )\x x#o###o   x++x++_\
+K|         aag gbbbbbb   gmmgddaa
+C|         (0oo+\_8##  xoo xx)/_
+K|         ahggmaabbb  ghg ggaaa
+C|         '_x+x/\,ox+++o#oooxx\_
+K|         aagmmaaaccdmmghbccccaa
+C|          /\_x+/\___o ##oox+x)
+K|          aaammaaaaab bbbcggga
+C|            _(  x/`\##8#ooxx+)
+K|            aa  gaaahhhhhgggga
+C|            '//_   8#ooxxxxxx/_
+K|            aaaa   hhhhggggggaa
+C|            _\\\__8##oxxx?++
+K|            aaaaaahhhhgggmmm
+C|           _\_\o/`   xx__x+   \_
+K|           aaaaaaa   ggaamm   aa
+C|           \_/|/  #   _(\    x+(
+K|           aaaaa  h   aaa    gga
+C|            ``/ ##o  _` /_+++ox(
+K|            aaa hhh  aa aammmgga
+C|             _\o oxx `   |++++x(
+K|             aah ggg a   ammmgga
+C|            /`8#o +/`    (++  x/_
+K|            aahhg maa    amm  gaa
+C|           _\##xxx)\     `_+    \_
+K|           aahhhggaa     aam    aa
+C|            \oooxx(       /\_+   \_
+K|            ahhggga       aaam   aa
+C|            _/##o |         )_+ x \_
+K|            aahhg a         aam g aa
+C|           _`(##o |          '_+oo `'\_
+K|           aaahhh a          aamgh aaaa
+C|           /\|##8o/_          )_xooxoo|
+K|           aaahhhgaa          aaggggopa
+C|             \_oxx)\           \._, ox(
+K|             aagggaa           aaaa ppa
+C|              )#ox)             __|#ox(
+K|              aoopa             aaaoopa
+C|          ____) #x)_           /```88%)_
+K|          aaaaa opaa           aaaaoooaa
+C|         /````#####`/          \___ooo_(
+K|         aaaaaoooooaa          aaaaoopaa
+C|         \_________,\            ```'''
+K|         aaaaaaaaaaaa            aaaaaa
+C|                ```
+K|                aaa
+@frame yaw=130 muzzle=15.95,26.20 head=16.09,5.33
+C|
+K|
+C|                 __.---.___
+K|                 aaaaaaaaaa
+C|            _,/''`88####8``,
+K|            aaaaaabbbbbbbaaa
+C|           _'88o##88o###o##`,
+K|           aaeeebbbbbbbbbbbaa
+C|           (#oxo###   8#### )_
+K|           aefjibbb   bbbbb aa
+C|           (#o#xx##888#o   # `\
+K|           aeghccbbbbbbb   b aa
+C|          )`8ooo8#88##8#ox+   x)_
+K|          aahhhgbbbbbbbbccc   caa
+C|          |8oo  88   #$#ooooxox_\
+K|          ahhg  bb   bbbbccccccaa
+C|           _x+x #8# xxxox+++++ (
+K|           agmg bbb cccccccccc a
+C|           ,xxo####8xxx+<<+++++)
+K|           aggcbbbbbccddddddcdca
+C|           ( xx#  xxoxx++;+   ;/
+K|           a ggb  cccggmmmm   da
+C|           (o +o#   ##8oo;+x|-/\
+K|           ag mcb   hhhgggggaaaa
+C|           /\_+x x++- ##%o   /_
+K|           aaamg cdmh bbbb   aa
+C|             /\_xx  ####oxx+x+(
+K|             aaagg  bhbbcggggga
+C|               `_x# ### xxxxxx|
+K|               aagh hhh gggggga
+C|                _\   oxx x ++x/_
+K|                aa   ggg g mmgaa
+C|               _/##xox1_,++++ x_\
+K|               aahhhgggaammmm gaa
+C|               /   ox+_()_ x+xx/_
+K|               a   gggaaaa mmggaa
+C|              _\##xx__'  \++*+xx)
+K|              aahhgggaa  ammmggga
+C|             _`#    _`   /_+ +
+K|             aah    aa   aam m
+C|            _(#oxx+,`     \+*   )
+K|            aahgggmaa     amm   a
+C|           _`##o  )`      /_x#o /,
+K|           aahhg  aa      aaghg aa
+C|           )_#oo+_`       /\_o*oo\_
+K|           aahhggaa       aaahhggaa
+C|           /\#oox)         /\_o#oo\
+K|           aahhgga         aaahhhga
+C|            )#8xx)           )_o8o/(
+K|            ahhhga           aahhhaa
+C|            _\##o/_           \_#o#/\.
+K|            aahhgaa           aahhhaaa
+C|            )###o/(            \###o##//
+K|            ahhhgaa            ahhhhooaa
+C|            /,xox\\            /(_xx|o_
+K|            aaggpaa            aaagpopa
+C|             )##x)               ``/8o_/
+K|             aoopa               aaaopaa
+C|         _.--/## )_              _/\##/_
+K|         aaaaaoo aa              aaaooaa
+C|        \_#####8##//             )_# #o|
+K|        aaooooooooaa             aao opa
+C|         `----.,,_/\              `\.,.`
+K|         aaaaaaaaaaa              aaaaaa
+C|
+K|
+@frame yaw=150 muzzle=20.57,26.04 head=21.00,5.18
+C|
+K|
+C|                  __.----._
+K|                  aaaaaaaaa
+C|                 )`8888888``(
+K|                 aabbbbbbbaaa
+C|                _`+8########)
+K|                aabbbbbbbbbba
+C|                (o#   8888# /_
+K|                abb   bbbbb aa
+C|            _/''`#@8888#     `\_
+K|            aaaaabbbbbbb     aaa
+C|            /8###88#80xxxxx   #`_
+K|            ahhhhbbbbbccccc   baa
+C|            )_  ##   ##8##o#oxxx)_
+K|            aa  bb   bbbbbbbbccgaa
+C|            /\o ##o xxo;++++|x++x`_
+K|            aag bbc cccccccdccdmgaa
+C|             /_o###+x+++++x+++++++/(
+K|             aahbbbcddddddddcddmmmaa
+C|              (o  xoo++++++   +x +_`
+K|              ab  ccgmmmmmm   dc maa
+C|              \_x   8##oxx+++++_-'`
+K|              aac   hhhgggggmddaaaa
+C|               '\_x## #8##   x/`
+K|               aaacbb bbbb   caa
+C|                  8 ###o#oxxo+|
+K|                  h hbbhhggggga
+C|                _(# #oo xxxxxx/_
+K|                aah hhg ggggggaa
+C|                )\   xx+ x ++x/\_
+K|                aa   ggm m mmgaaa
+C|               _`#xxx++__++xo xx`/
+K|               aahhggmgaammgg ggaa
+C|              )`   x++_o\, ooo+x\\
+K|              aa   gmgaaaa ghgggaa
+C|              (o#xx++)__\)_ooxxx/_
+K|              ahhggmgaaaaaahhgggaa
+C|             _\#o1 +)\\` /(ooxoo_/
+K|             aahgm gaaaa aahhgggaa
+C|            _/#x+++)\_|   /_oo x/_
+K|            aahgmmmaaaa   aahh gaa
+C|            )o#o  _` _\    (##o  \
+K|            ahhg  aa aa    ahhh  a
+C|            )_x#xx| _|\    )_##o )_
+K|            aahggga aaa    aahhh aa
+C|            /_#oo_( _|      \_    (
+K|            aahhgaa aa      aa    a
+C|            _(##o_( _|       \_##o/_
+K|            aahhgaa aa       aahhhaa
+C|            _\##ox(_\\       /\8###'_
+K|            aahhhgaaaa       aahhhhaa
+C|            /_##xx| ``        /_##!8`\
+K|            aahhgga aa        aahhhoaa
+C|            /\#o+)`            \_oo#ox(
+K|            aaoopaa            aagooppa
+C|             )#ox)              `\(#o_(
+K|             aoopa              aaaopaa
+C|          _'''## /_               (# _(
+K|          aaaaoo aa               ao aa
+C|          \_#####o)              _\8 x(
+K|          aaooooopa              aao pa
+C|           ``'\---`              /(_x_`
+K|           aaaaaaaa              aaapaa
+C|                                  /```
+K|                                  aaaa
+@frame yaw=170 muzzle=25.55,26.02 head=26.22,5.19
+C|
+K|
+C|                    _,- ---__
+K|                    aaa aaaaa
+C|                  _'`@8@+ 8 `\
+K|                  aaabbbb b aa
+C|                  |@8#@#888##/,
+K|                  abbbbbbbbbcaa
+C|                 _(888888#o# x)
+K|                 aabbbbbbbbb ca
+C|               _/`` 0888%ooooo/''\_
+K|               aaaa bbbbbbcbbcaaaaa
+C|               |8#8#o#o ox#o#o++++ _
+K|               abbbbccc ccbbbcdmmg a
+C|               '_########o xoxx+  /(
+K|               aabbbbbbbbb cbccm  aa
+C|                \ xxx+xxxx  +xx+  +/(
+K|                a cccccccc  cccm  maa
+C|               )'`x++  ++;++   (, ++/\
+K|               aaacdd  ddddd   aa mmaa
+C|               (>+xo+++++++++  /`+  +_\
+K|               abdcggmmmmmmdd  aam  gaa
+C|               |_)_####oooo++   ++_,/`
+K|               aaaahhhhhhggmm   mmaaaa
+C|               /`/`888## ooox++ _/`
+K|               aaaabbbbb bbccdm aaa
+C|                _\8#o#  ooxxo _/`
+K|                aahbhh  hgccc aaa
+C|                )#   ooxxx xxx)_
+K|                ah   ggggg gggaa
+C|                (oox+x++++x#ox/__
+K|                ahggggmmmmggggaaa
+C|               _\oxx++_'(o#ooxx``_
+K|               aahggmmaaaghhhggaaa
+C|              _`#?x++_/ //## oox_/
+K|              aahgggmaa aahh gggaa
+C|              )#oxx++)\ /.##o oo\_
+K|              ahgggmgaa aahhh ghaa
+C|              )_+x++_`   /_#oo  )
+K|              aaggmmaa   aahhh  a
+C|              /o+++;      _##oox)
+K|              aggmmg      ahhhgga
+C|              (#o +_(    _|_ #oo/_
+K|              ahg maa    aaa hhgaa
+C|              (#o+x)\    _|(   o/(
+K|              ahhggaa    aaa   haa
+C|              | # x|     _/`_ ##o(
+K|              a h ga     aaaa hhga
+C|              |##o |     |_ \###o)_
+K|              ahhg a     aa ahhhhaa
+C|              (   x|    __\ /_#o#/(
+K|              a   ga    aaa aahhhaa
+C|             /_#oo )    /`\  | 88#'_
+K|             aahhg a    aaa  a hhoaa
+C|              )#ox)`         )_o##o)
+K|              aoopaa         aahoopa
+C|              ) ox)          /\.#o+)
+K|              a opa          aaaoopa
+C|             /`    _           )#ox)_
+K|             aa    a           aoopaa
+C|             \__ o_\           )8#o``\
+K|             aaa paa           aoopaaa
+C|               `'/`           /_#xx__/
+K|               aaaa           aaoppaaa
+C|                               `--/``
+K|                               aaaaaa
+@frame yaw=190 muzzle=30.28,26.16 head=31.10,5.34
+C|
+K|
+C|                    _ _,--- __
+K|                    a aaaaa aa
+C|                   _'``8888 #`''\\_
+K|                   aaaabbbb baaaaaa
+C|                  _(8888888#oxxxox`_
+K|                  aabbbbbbbbcccfeeaa
+C|                 _/88888o##o +    x)_
+K|                 aabbbbbcbbc c    faa
+C|               _/`= 888o1##o x +;  \_
+K|               aaab bbbcbbbb c dd  aa
+C|               /8#ooooo ###ox++++o#/\
+K|               abbbbbbc bbbbcddmmhhaa
+C|               (#####88# # x +++ o#o/_
+K|               abbbbbbbb b c dcd ghhaa
+C|               ` _+xxxxx+x  ++x+  ##o\
+K|               a acccccccc  dccc  hhha
+C|                ,\+++  ++-++     _x##/(
+K|                aaddd  ddddd     aghhaa
+C|               \`x+xxxx++++++  x_)+##o/_
+K|               aacdgggggmmddd  caamhhgaa
+C|               /\__@88@##oxxx  _/`++__/
+K|               aaaahhhhhhhgmc  aaammaaa
+C|                 /`8888# #oxx++ *+_,'
+K|                 aabbbbb bbcgdd mmaaa
+C|                )`####  oooxx   _,'`
+K|                aahhhh  bcccc   aaaa
+C|                (#   ooooooxxx++/`
+K|                ah   gggggggggmnaa
+C|                |oxxxxxx+ooxox \\_
+K|                aggggmmggghhgg aaa
+C|                (ox+++_\_###oxoo_\
+K|                agggmmaaahhhggccaa
+C|               _\ox;x+_\,##o +o_(
+K|               aaggmmmaaahhh gcca
+C|               )oxx+++) \###o xx|
+K|               ahggmmga ahhhh gca
+C|               /_xx++x| /_#### ,`
+K|               aaggmmga aahhhh aa
+C|                )xx++x(  (##ox+)
+K|                aggmmga  ahhhgga
+C|                ( xx+o(  )_# ox)_
+K|                a ggmga  aah hgaa
+C|                )#oox_`  /_    _\
+K|                ahhggaa  aa    aa
+C|                )##ox)    \8 #o)
+K|                ahhgga    ah hga
+C|                |o#o |    )88#o)
+K|                ahhg a    ahhhha
+C|               _` #oo)    /_  o\_
+K|               aa hhga    aa  haa
+C|               /,    /    _\   /,
+K|               aa    a    aa   aa
+C|                |#ox|\    /_    |
+K|                aoppaa    aa    a
+C|                |# x(      \_#o_`
+K|                ao pa      aaopaa
+C|                (  o)      /_#o__
+K|                a  pa      aaopaa
+C|                \_x_/      _\#o/---,
+K|                aapaa      aaopaaaaa
+C|                 `'`      _`oo  xxx_\
+K|                 aaa      aaoo  pppaa
+C|                          /\...--''`
+K|                          aaaaaaaaaa
+@frame yaw=210 muzzle=34.19,26.42 head=35.07,5.63
+C|
+K|
+C|                      ___,--._
+K|                      aaaaaaaa
+C|                    _/`` 888#`',__--._
+K|                    aaaa bbbbaaaaaaaaa
+C|                  _,`8#8888#xxx/(`/# /\
+K|                  aaabbbbbbbcccaaaee aa
+C|                 _(` @#o88oxxx+.+xoo ox\_
+K|                 aaa bbbbbbccccakjjj efaa
+C|               _/`8 8o#8##oxxx +++xxx x__
+K|               aaab bcbbbbcccc dddjjj faa
+C|               /8##    8#ox  ++xo88  ++)
+K|               abbb    bbbc  dcmhhh  kra
+C|              /_#o# 8###oox+++      x,/`
+K|              aabbb bbbbcccddd      gaaa
+C|               `(xxxxx+ x;+++    # #o|
+K|               aacccccc cdddd    h hga
+C|                /\/++++++;+=xx + =#@#)_
+K|                aaadddddddddcc d hhhhaa
+C|                /(xxox   +xo x+++o8##/(
+K|                aaccgg   dcb ccddghhhaa
+C|                 ___888#ox x x;_/\ox _(
+K|                 aaahhhhhg c ccaaagg aa
+C|                 /88888##oxx++;// ++)`
+K|                 abbbbbbbhggdddaa gmaa
+C|                )`#######   +_++++__\
+K|                aahhhhbbb   dammmmaaa
+C|                (>#o ooooo xx)_ ++/`
+K|                ahhh hhhhh ggaa mnaa
+C|                )_x +xoo##oox|`_ +\_
+K|                aag ggghhhhggaaa naa
+C|                /(xx;  ###   '\`_+_/
+K|                aaggm  hhh   aaaasaa
+C|                _(+x; xo##ooox/_`___
+K|                aaggm ghhhhgbcaaaaaa
+C|                //o   +  ###xxx,_/_/
+K|                aag   m  hhhgccaaaaa
+C|                 \  x++ ###  _-`/\\
+K|                 a  gmm hhh  aaaaaa
+C|                  `_1++x8##xx_\  \/
+K|                  aagmmghhhggaa  aa
+C|                  /(oxx+#8#ox/,  \/
+K|                  aagggghhhhgaa  aa
+C|                   (#ox ####ox)  \/
+K|                   ahgg hhhhgga  aa
+C|                   (#oox#8#o ,`  //
+K|                   ahhgghhhh aa  aa
+C|                  _\#ox__8#ox(   \/
+K|                  aahhgaahhhga   aa
+C|                  )\##ox8##o_\   \|
+K|                  aahhgghhhhaa   aa
+C|                  )_oxx_88#o\_   /\
+K|                  aagggahhhhaa   aa
+C|                  \_  _(8#ox_\
+K|                  aa  aaooogaa
+C|                  __  )) oo_/
+K|                  aa  aa opaa
+C|                  /88o+o   )
+K|                  aooppp   a
+C|                  \____/#o?)...,_
+K|                  aaaaaaoopaaaaaa
+C|                   `` (###xx+ooo)
+K|                   aa aoopppppppa
+C|                      \,_,,. ---`
+K|                      aaaaaa aaaa
+@frame yaw=230 muzzle=36.81,26.78 head=37.65,6.02
+C|
+K|
+C|                       ____,,__
+K|                       aaaaaaaa
+C|                     _,````8#/',    ____
+K|                     aaaaaabbaaa    aaaa
+C|                  _,.'8888#oxoo/( _/````\_
+K|                  aaaabbbbbbcbbaa aaaaaaaa
+C|                _/`  ##8#ooxxox_( _/ ###o`_
+K|                aaa  bbbbbcccccaa aa eeefaa
+C|               \(88 o88#oxxxx+ `''`;#o# ox|
+K|               aabb bbbbbccccc aaaakiif ffa
+C|               /`##    #o    ++xo##  x++xx|
+K|               aabb    bc    cgghhh  jjkffa
+C|               (### ##oxx+++##      x_ __,
+K|               abbb bbccccddbb      ga aaa
+C|               /\_x+xxx +;+o#o /8# x)````
+K|               aaaccccc dddcbc hhh gaaaaa
+C|                 `'\/;+;+xooxx o88#o(
+K|                 aaaaddddccccc ghhhga
+C|                   \ox   #xx xx>#+#o(
+K|                   agg   bbc ccchhhga
+C|                 __/\8##ox x x;x#oxo(
+K|                 aaaahhhbc c ccchhgga
+C|                 )\88@###x++x___  +/_
+K|                 aabbbbhhgmddaaa  gaa
+C|                _`######o   ,'/,x+ ||
+K|                aahhhbbbb   aaaagm aa
+C|                /_oo #8#oo x(  )\/_ |
+K|                aahh hhhhh ga  aaaa a
+C|                 \_ x####ox_(  /(+x\)\
+K|                 aa ghhhhhgaa  aanlaaa
+C|                 /\oxo ##o /\   )/+ /_
+K|                 aagmh hhg aa   aam aa
+C|                  //xo####o</_  /\__//
+K|                  aaghhhhhccaa  aaaaaa
+C|                  /_  #  oox/(    |+x|
+K|                  aa  h  hccaa    alna
+C|                   )_o# #o _,(    /_/\
+K|                   aagh hg aaa    aaaa
+C|                    /\o#oxx/_      |_
+K|                    aahhgggaa      aa
+C|                     _\#ooxx|      \_
+K|                     aahhggga      aa
+C|                     )  #oxx|      /|
+K|                     a  hhgga      aa
+C|                     )8##ox,`      /|
+K|                     ahhhggaa      aa
+C|                    _(8*ox_\       //_
+K|                    aahhhgaa       aaa
+C|                    _\8#xx/_       _//
+K|                    aahhggaa       aaa
+C|                   _'8##xx)\       /\\
+K|                   aahhhggaa       aaa
+C|                  _`#  ox)`
+K|                  aao  ggaa
+C|                  )_o  +x|,,_
+K|                  aao  mgaaaa
+C|                  \_x+x#    /(
+K|                  aaoppp    aa
+C|                 _/\oxxxx_,_/
+K|                 aaaoppppaaaa
+C|                 (##ooo###o`\
+K|                 aoooppooooaa
+C|                 ).,,,,.....`
+K|                 aaaaaaaaaaaa
+@frame yaw=250 muzzle=37.83,27.20 head=38.51,6.46
+C|
+K|
+C|                         _____
+K|                         aaaaa
+C|                       _/``` `',
+K|                       aaaaa aaa
+C|                   _-.(`8##o8#x/,   _----_
+K|                   aaaaabbbbbbcaa   aaaaaa
+C|                _,'`#88#oo%oo  _(   \8  o`\
+K|                aaaabbbbbbbbc  aa   ae  eaa
+C|                |##888#ooo x__+x`\-'`## oo/(
+K|                abbbbbbccb caaccaaaaaee efaa
+C|               _'888#ooxxx++``xo*o##8#ooox |
+K|               aabbbbbbcccddaaghhbciiijfff a
+C|               /_###  x+x+88##88#o$+   ++x_`
+K|               aabbb  cdddbbbhhhhhgk   kffaa
+C|                '_xx   ;x###o#8#oxx)---'`-`
+K|                aacc   dcbbbbhhhhggaaaaaaaa
+C|                 /\,,/  #oooo@@ooxx/_
+K|                 aaaaa  bbbchhhhgggaa
+C|                    /x#8ooo#o88  __ \
+K|                    agbbccccbhh  aa a
+C|                  ,-`#ooo+xo   o |x+_/
+K|                  aaahbbcccc   g algaa
+C|                 _`88##x+x+x+_x+x\ _)\
+K|                 aabbhhgmddccaggga aaa
+C|                 )o#####x+;_/`(+xxx+)_
+K|                 ahbbbbccddaaaamgglnaa
+C|                 )_>####ox_/  /__x|+/_
+K|                 aahhhhhggaa  aaaganaa
+C|                  \_###oo-_\   `_+x_/_
+K|                  aahhhhggaa   aannaaa
+C|                  \#  xox/,   /\/x__|
+K|                  tt  ttttt   ttttttt
+C|                   )8##   x _   \___`)_
+K|                   ahhh   g a   aaaaaaa
+C|                   )#88oxx+o\_   `| +;_
+K|                   ahhhbcccgaa   aa nna
+C|                   )##o_xxxx/\_   \x_/\
+K|                   ahhhgcccgaaa   alaaa
+C|                   )   xoxx+ /\_  `\|
+K|                   a   ggggg aaa  aaa
+C|                   )##ooxx x+x+(   /|
+K|                   ahhhggc gmgca   aa
+C|                   (8##oxxox+x_`   //_
+K|                   ahhhggcggggaa   aaa
+C|                  _\#   _o#ox_\     \_
+K|                  aah   aghggaa     aa
+C|                 _(8#xx))o   )      /|
+K|                 aahhhgaah   a      aa
+C|                 / #ox_\(##ox)      /|_
+K|                 a hhgaaahhgga      aaa
+C|              __/\8#x_`/(oox_/      /__
+K|              aaaahhgaaaahggaa      aaa
+C|              /\#o#ox)  (oxx/\       /`
+K|              aaophgga  aoppaa       aa
+C|              | ox__)` _(#ox(____
+K|              a ppaaaa aaoppaaaaa
+C|              |o x `  _`8#oxx````,
+K|              ao p a  aaoopppaaaaa
+C|            _,`8ox).___________ /\
+K|            aaaoopaaaaaaaaaaaaa aa
+C|            \_   o#o  ``````
+K|            aa   ooo  aaaaaa
+C|            /\---....../\
+K|            aaaaaaaaaaaaa
+@frame yaw=270 muzzle=37.12,27.62 head=37.57,6.89
+C|
+K|
+C|                          ____
+K|                          aaaa
+C|                       _-'````\,
+K|                       aaaaaaaaa
+C|                   _.-'`##8#oox/,   ____
+K|                   aaaaabbbbbccaa   aaaa
+C|                _,'`8####8#ox  _( _/`8 `\_
+K|                aaaabbbbbbbcc  aa aaae aaa
+C|               \`#88##o##o oo\/.`--\88# o`_
+K|               aabbbbbbbbc ccaaaaaaaeee faa
+C|               ,`8###xxoo;+/'o`'#88###ooxx|
+K|               aabbbbccccddaabaaiiiieeefffa
+C|              /_##oo  ++o8888##xx+oo   xx_(
+K|              aabbbc  ddcbbhhhhgcjji   ffaa
+C|               `(x++   8##88# xx+++x+____/\
+K|               aacdd   bbbhhh ggdmkjjaaaaaa
+C|                /\.-/   #888#x++xo++// ``
+K|                aaaaa   bbhhhggdcgdmaa aa
+C|                  _, #oo#@8#ox;   + x\
+K|                  aa bcbbhhhggc   m ga
+C|                  /\#oxx###x \_ \/+++/_
+K|                  aabbcchhhg aa aammgaa
+C|                 )\#o+++xxxxxx\=+_   )\
+K|                 aabcmmdcggggganla   aa
+C|                 )###oo;ox;+;xx\+\/_)`
+K|                 abbbccdccdmmgganaaaaa
+C|                 /_###xox+_/\_x++|+_`
+K|                 aahhhhggcaaaamgnanaa
+C|                  (8##o+xo+\_|__++//_
+K|                  ahhhhggggaaaaannaaa
+C|                  (##  xx+++\__/\//_/
+K|                  ahh  ggmggaaaaaaaaa
+C|                 _\ oo    +x/\)_xx)_|_
+K|                 aa bb    mgaaaaggaaaa
+C|                 _\#ooox++;+x/\ \_/|+_
+K|                 aahbbbcmmmggaa aaaana
+C|                 ) #oox_\_+++x/(//x/x|
+K|                 a hbccaaammggaaaalala
+C|                 )##   )/\_+  x/\/\\``
+K|                 ahh   aaaam  gaaaaaaa
+C|                 /##ooo\  \_+++x |/_
+K|                 ahhhgca  aammmg aaa
+C|                _\##oox)  //++++_//|_
+K|                aahhhbca  aammmmaaaaa
+C|               _(8#ox _`  _\+++_/` |_
+K|               aahhgg aa  aammmaaa aa
+C|              _/8#xx_'`   _\ ++_\  /|
+K|              aahhhgaaa   aa mgaa  aa
+C|             _/\#  _`     /++x+/_  /|_
+K|             aaah  aa     ammmgaa  aaa
+C|           ,-'8## _'      (+ + _\  \(_
+K|           aaahhh aa      am m aa  aaa
+C|          \\##ooxx/       )x++)`    /\
+K|          aaophhgga       apqmaa    aa
+C|          \_o  _,/`       )x++)_
+K|          aao  aaaa       apqpaa
+C|          _/  )_        _/`+++/```'\_
+K|          aa  aa        aaaqqqaaaaaaa
+C|         _'###/-.,__    /___________`
+K|         aaoooaaaaaa    aaaaaaaaaaaaa
+C|         \ -o  ###/\      ``````````
+K|         a oo  oooaa      aaaaaaaaaa
+C|          `''\-----`
+K|          aaaaaaaaaa
+@frame yaw=290 muzzle=34.76,27.99 head=34.93,7.28
+C|
+K|
+C|
+K|
+C|                     _.--/'``'-_
+K|                     aaaaaaaaaaa
+C|                  _,-`  88#8 ox`_
+K|                  aaaa  bbbb ccaa
+C|                _/`8#8### oxx  __-'''\_
+K|                aaabbbbbb ccc  aaaaaaaa
+C|                (88####oxo1++_-_`88%#o ,
+K|                abbbbbbccccddaaaaeeeee a
+C|              _/`##x   +  o#/\''8###oxx)
+K|              aaabbb   d  cbaaaaeeeeeffa
+C|              /_>o++++  88#o#xx###oxo x)\
+K|              aabccddd  hhhgccjieeeef faa
+C|               '  ++o8 8 #<x++;x+xx   _/
+K|               a  ddcb h hggmdmjjff   aa
+C|                /\-_# 8##xox++++x++++/`
+K|                aaaab hhhggmdcmmgdmmfaa
+C|                _/`##8#     +xxx   +/(
+K|                aaabbhh     dccc   maa
+C|                /,##8#o   __+++__+++x(
+K|                aabbhhh   aanndaammmga
+C|                 /x+xxo+ox/+++_`/ +xx)
+K|                 acmggggggannnaaa mgga
+C|                /(##?ox+++x/+;|__++_/`
+K|                aabbccgmmggannaaamgaaa
+C|                 (##oox   +   |\ +_`
+K|                 ahhhhg   m   aa maa
+C|                _(#8#ox+x+++_\x_o_`
+K|                aahhhggggmmmaalalaa
+C|                _\##ooxxxx+xx/\/\'/
+K|                aahhggggmmmllaaaaaa
+C|                )###xxx__++ ##x|_/_
+K|                abbbcggaamm hhgaaaa
+C|               _(## x+_\\_x;x+///\\_
+K|               aabb cgaaaammggaaaaaa
+C|               )##ooox/  \_  +\o|(/_
+K|               ahhcccga  aa  malaaaa
+C|               )##ox+_\   '_+x o|//\
+K|               ahhhggaa   aamm laaaa
+C|               /##o o(     `_+oo|x)_
+K|               ahhh ca     aamghacaa
+C|              _\# #ox)      |+ox\+_\
+K|              aah hbca      amggacaa
+C|             _'oo  _)`      )++o/|`
+K|             aahh  aaa      ammgaaa
+C|            _(##ox_`        |++xx/_
+K|            aahhggaa        ammggaa
+C|          __'#8ox_`        _(+;+ \_
+K|          aaahhggaa        aammm aa
+C|        )'``   x_`         /_+  x/\_
+K|        aaaa   gaa         aam  gaaa
+C|        |#oxoox_`           (++ /`__
+K|        aooggggaa           amm aaaa
+C|        )#ox)--`            | ; ( ``
+K|        aoopaaaa            a q a aa
+C|        )  x|             _/`+++`\---_
+K|        a  pa             aaaqqqaaaaaa
+C|       )` #8/\-_          /_+++xoo##o_/
+K|       aa ooaaaa          aaqqqppooooaa
+C|       /.___ #o)/          `'''''''\/`
+K|       aaaaa ooaa          aaaaaaaaaaa
+C|         ```'\/`
+K|         aaaaaaa
+@frame yaw=310 muzzle=31.05,28.27 head=30.91,7.56
+C|
+K|
+C|
+K|
+C|                     ---/' '\._
+K|                     aaaaa aaaa
+C|                  _/\   #### o`_
+K|                  aaa   bbbb caa
+C|                 _(###ooo oxx  \._
+K|                 aabbbbbb ccc  aaa
+C|               _/`###oxo+++x888##`\_
+K|               aaabbbcccdddceeeeeaaa
+C|               _`-#xo   ## x#88#8oox\_
+K|               tttttt   tt ttttttttttt
+C|              /_ox+#88   xx####xoxxx\
+K|              aaccdhhh   cgeeeeeffffa
+C|               `\_x8##   x+xoooxxxx /
+K|               aaachhh   cmgfffffff a
+C|                _/8#o x++++++x+++xx_\
+K|                aahhh gmddmmmffrrfgaa
+C|               )`##ox++     +++x   )
+K|               aahhhgmd     gcdd   a
+C|               (## x+;+__ _ ++++++x)
+K|               ahh ggddaa a dddgmmga
+C|               '_xxxxx++o#o+++x8# +)
+K|               aagggggdnaaldddchh ga
+C|                )#oxxxox\##__/8#x_,`
+K|                abggggggaaaaaahhgaaa
+C|                | ##x+x  \o/ |xx_'`
+K|                a hhggg  ala aggaaa
+C|                (###ox+x>xx|\|_/`
+K|                ahhhggggsllaaaaaa
+C|              _/\ ooxx_/#/\|\o__
+K|              aaa ghggaaaaaaalaa
+C|              //#oxoo_//(#o|_o/`_
+K|              aabbcggaaaahhaaaaaa
+C|              )`##+ x)\ ',\xxoxx(
+K|              aabbc gaa aaaalalga
+C|              (#oxxx_(   //# |o_/_
+K|              ahbccmaa   aaa aaaaa
+C|              (+#xxo)\    /_o//\x)_
+K|              ahhgggaa    aalaaagaa
+C|             _`8-##_`      /|o=++x`_
+K|             aahhbbaa      aagggdcaa
+C|             /### %_\       //o*++x(
+K|             ahhb caa       aahgdcca
+C|            )`#ox ,'        /_oox;/\
+K|            aahgg aa        aahgcdaa
+C|           _`#o+_/`          |ooxo(
+K|           aahhgaaa          ahggga
+C|        _./`8ox_/\          _/_o //
+K|        aaaahhgaaa          aaah aa
+C|       \`##    )\           )_o xx(
+K|       aaoh    aa           aaa gga
+C|       )_oo+x_,`            /(o_+)\
+K|       aaogggaaa            aaaagaa
+C|       \_ox)'``              (/ x(
+K|       aaopaaaa              aa pa
+C|       )\  )_              _/`#oo\,__
+K|       aa  aa              aaaoopaaaa
+C|       |8 8/\_             /_##8##%@`)_
+K|       ao oaaa             aaoooooooaaa
+C|       /\.___\              `\---..,,/\
+K|       aaaaaaa              aaaaaaaaaaa
+C|          ```
+K|          aaa
+@frame yaw=330 muzzle=26.43,28.43 head=26.00,7.71
+C|
+K|
+C|
+K|
+C|                  _.-- '''--(_
+K|                  aaaa aaaaaaa
+C|                  /888@#####/\
+K|                  abbbbbbbbbaa
+C|                 _\########_=|
+K|                 aabbbbbbbbcca
+C|               _/`oo    88##/`_
+K|               aaabc    eeeeeaa
+C|               )    #x#@8#8#ox\--_
+K|               a    bceeeeeeefaaaa
+C|               /   o o####oxxxxx /(
+K|               a   h ceeeeeffffg aa
+C|              )\## x+x#ooooxxx++;x|
+K|              aahh ggcfeefffffmmgga
+C|            _)` o  +xxxxox+++  +x)\
+K|            aaa g  mccgfffrff  mgaa
+C|           _/`#ox+;+#xxxx +++xx+_(
+K|           aaahggmddcccgg dddmmmaa
+C|           )##oxx-+__o\x++x++++ _\
+K|           ahhgggadaaaacddcdmmm aa
+C|           /\__ooox\##o++++x+;;x)
+K|           aaaaghhgaaalddddcgmmga
+C|              `\_ooo\#o_x+o8#x _(
+K|              aaaghhaaaaddhhhg aa
+C|               _\xxoo\oxo_  x\/`
+K|               aaggghallaa  gaaa
+C|               _\ ++_xo/o_xxo \
+K|               aa mmalaaaaggg a
+C|             \/'o8x+#/\/ \+++x/_
+K|             aaachgmaaaa ammmgaa
+C|             /_8xoox #oo/o++++x/(
+K|             aabchgg hhlalmmmggaa
+C|             _\#oxox_-\#)/_+++xx)
+K|             aabcgggaaaaaaammmgga
+C|             \_o+++x)\/# 8|++++o)_
+K|             aaggmggaaaa aammmggaa
+C|             _\#ox _` /_____+;+ /(
+K|             aahhg aa aaaaaammm aa
+C|             /####x)   `/_ )_+++ /,
+K|             ahbbcca   aaa aammd aa
+C|            _(    _(    |_  (  ++x|
+K|            aa    aa    aa  a  dcca
+C|            /#ox+_(     //  ) +x+_`
+K|            ahggdaa     aa  a mddaa
+C|           ,\o  _(      /|  )_x++)\
+K|           aah  aa      aa  aagmmaa
+C|        _/'`   _/       //_ )\ +x)_
+K|        aaaa   aa       aaa aa mgaa
+C|        )###oxx_\        |_ | # x//
+K|        aohhhggaa        aa a h gaa
+C|        )_o __)`         \| )_xx )\
+K|        aap aaaa         aa aagg aa
+C|        )_#x)            /\\ (#xx(
+K|        aaopa            aaa apppa
+C|        )08o)_              _(#o/(
+K|        aoopaa              aaooaa
+C|        )8#o)\              (##88`'\,
+K|        aoopaa              aooooaaaa
+C|        /\./`               `-.___x_/
+K|        aaaaa               aaaaaapaa
+C|                                ````
+K|                                aaaa
+@frame yaw=350 muzzle=21.45,28.45 head=20.78,7.71
+C|
+K|
+C|
+K|
+C|                 _---'''---._
+K|                 aaaaaaaaaaaa
+C|                 / 88888##o/(
+K|                 a bbbbbbbbaa
+C|                /(#o####oo x)_
+K|                aabbbbbbbc caa
+C|                )`8#8    +xxx`\
+K|                aaeee    dcccaa
+C|            __--/   ###ox#xxxx//
+K|            aaaaa   eeeffbccccaa
+C|           _/`8#   # o +x+ o##/,
+K|           aaahh   e e ffd ghhaa
+C|           ,\#oooo ooxxx+_xxxox|
+K|           aahhgfe efffffdmmggga
+C|         _/`ox  +  xx*+++++++ \_
+K|         aaahg  m  ffrffmdmmm aa
+C|         /\  +__oox#x++++ +++x+\
+K|         aa  maabbccgmmmd mmggda
+C|         (o oo'\\#o+ ++++++++_+|
+K|         ah hgaaaaac ddddmmmgada
+C|         /\._  /\##/+;++++++x)'`
+K|         aaaa  aaaaaddddmmmggaaa
+C|            `(_##\#_++x#oxxxx/
+K|            aaahhaaaddchggggga
+C|              `.__o#xx88x+  +x(
+K|              aaaaaalghhgg  mga
+C|              __\_#o+xoo; +++ )
+K|              aaaaallgggm mmg a
+C|             _``o#\/o+,'_;+oo0/_
+K|             aaagaaaamaaammgggaa
+C|             /_oo#_o /` \++xxxx`_
+K|             aabghal aa ammggggaa
+C|             _/#xo|o#\  /_ +++/+(
+K|             aabggaaaa  aa mmggga
+C|              (x1o/o#/_  \;+++xx
+K|              agggaaaaa  ammmmgg
+C|              (##o/ __(  /_++oo/_
+K|              ahhga aaa  aamgggaa
+C|             \\##ox//     \+x##x\
+K|             aabbccaa     amgbbca
+C|             )    _/|     /_o  o)
+K|             a    aaa     aac  ca
+C|            _(ox+ )\/_    /(  xx)
+K|            aahgd aaaa    aa  cca
+C|            _\   _\ |_     |+++x
+K|            aa   aa aa     ammmg
+C|           /`  x+|  |_     |+  x|
+K|           aa  gga  aa     am  ga
+C|           (ooxx_(  /|     (  x )_
+K|           ahgggaa  aa     a  g aa
+C|           (ox+-'   /`_    \_oxx)
+K|           aogmaa   aaa    aaggga
+C|           (#ox     /\     /(+xx(
+K|           aopp     aa     aaqppa
+C|         ,/\oox)_           (+xx(
+K|         aaaoppaa           aqppa
+C|         (ox__.'           \`o8#\_
+K|         appaaaa           aapooaa
+C|         `''`              /\__#o)
+K|         aaaa              aaaaopa
+C|                             ``\/`
+K|                             aaaaa
+@frame yaw=10 muzzle=16.72,28.31 head=15.90,7.55
+C|
+K|
+C|
+K|
+C|                _ /'''---._
+K|                a aaaaaaaaa
+C|               )`888888#oo/\_
+K|               aabbbbbbbbbaaa
+C|             _// ###  #ox x/\_
+K|             aaa bbb  bcc caaa
+C|           _/` 8# ox+x+x+ x++'\_
+K|           aaa ee fcddccd ccdaaa
+C|          _(8$8##ooxxxo++++++xx\
+K|          aaeeeeeeffccbddcdddcca
+C|         _(8####  ox+|x88  x   )
+K|         aaeeeee  ffmdghh  c   a
+C|         _\-oooo+xx+++ ##oxx+_/`
+K|         aaeeefffffmmd hhhggdaaa
+C|        _`ox+xox+     +     \_
+K|        aahggffrr     m     aa
+C|       _`#oo+(__;++++++#xxx++/\_
+K|       aahggmaaaddmmdmghggcddaaa
+C|        \_## )| +++x x#oxxx++x_\
+K|        aahh aa dddd ghgggcddcaa
+C|        `\_  |#_;++ ##xx+x  \'
+K|        ttt  tttttt tttttt  tt
+C|          )_#\o_\x#ooxx+x+  /(
+K|          tttttttttttttttt  tt
+C|            `__#xo#o +x++x+++x)
+K|            aaaalghh mmddddmmga
+C|             `_#+o   ++++;++xx|
+K|             aaalh   mmmmmmmgga
+C|             _/#o++++x_\_+_+xx|
+K|             aaalmmmmmaaammmgga
+C|             / #ox++ +)/_++++ '_
+K|             a algmm maaammmm aa
+C|              \_o_o  _(//+++++x(
+K|              aaaag  aaaammmmmga
+C|              // |oo+)\ (x##oxx(
+K|              aa agggaa aghhggga
+C|              /\o\   (  |88#ox_\
+K|              aaaa   a  ahhhhgaa
+C|              _\|o x_\  )#8##x(
+K|              aaab gaa  ahbbhga
+C|              /(|<+x)\  |1##ox)
+K|              aaaccgaa  abbbbca
+C|              _(|++x(   /_ooxx(
+K|              aaammga   aabccga
+C|              _\ox+_\    (o   (
+K|              aalgmaa    ag   a
+C|              )#ox+//    |oxxx(
+K|              ahagmaa    ahggga
+C|              )_ox+,\    |## x)_
+K|              aaaggaa    ahh gaa
+C|              __#/_`     ( oox_\
+K|              aaaaaa     a hggaa
+C|             __\/x/(     /|xx+|
+K|             aaaapaa     aaggpa
+C|           /``oox  _\     )#ox|
+K|           aaaopp  aa     aoppa
+C|          /\___,.--'      (8#o)
+K|          aaaaaaaaaa      aoopa
+C|            `             |##_/
+K|            a             aooaa
+C|                          `-./
+K|                          aaaa
+@frame yaw=30 muzzle=12.81,28.05 head=11.93,7.26
+C|
+K|
+C|
+K|
+C|               _-'``'\--._
+K|               aaaaaaaaaaa
+C|              _`88#@8#o#o`-._
+K|              aabbbbbbcbbaaaa
+C|         -'''\/_ ###   ox xx`\_
+K|         aaaaaaa bbb   cc ccaaa
+C|       )`888  `_-_++++x+x xoox(
+K|       aaeee  aaaaddcdccc cbcca
+C|      _`88###1x`'/\ox+++++ooox \
+K|      aaeeeeeffaaaaccdddddcbcc a
+C|      /_##o_oxx+  x88##x+  x   _\
+K|      aaeeeefffk  chhhhgd  c   aa
+C|       \_>xxox+ ++##oo xox++++)`
+K|       aafffffj mdhhhh gccddddaa
+C|        )(x++++++ #   +    \-/`
+K|        aafmddmmm h   g    aaaa
+C|         #oox_+++##oxxxxx++/\_
+K|         hhggadddhhhggcccddaaa
+C|        /\_8\ __x8#o + x++++o)
+K|        aaaha aachhg c cdddcca
+C|          \__ \)8#ox ;+++;+ +\
+K|          aaa aahhhg dddcdm da
+C|          /\/x/`oxx++;+++++  /,
+K|          aaalaaggggddddddd  aa
+C|           -,+#ox+++ ++++++++x)
+K|           aalhhgmmd dddddmmgga
+C|            || *+-    +++++;ox(
+K|            aa gma    mmmmmggga
+C|           _||+__+++;+/;+++\x_\
+K|           aaamaammmmmmmmmmggaa
+C|           /|_,\\+++ +++++xxo|
+K|           aaaaaammm mmmmmggga
+C|           _`\\)._+  %xo####x)_
+K|           aaaaaaam  mgghhhhgaa
+C|           _\\_ /_x+++o888#ox)\
+K|           aaaa aagmmmghhhhggaa
+C|           /\/\ _\o   #  8ox_/
+K|           aaaa aag   h  hhgaa
+C|            _/  (# ++x# 8#o_`
+K|            aa  ab dmgh bhgaa
+C|            \/  /,x+  8##ox_\
+K|            aa  aacd  bbbcgaa
+C|            \/   )x++ #ooxx)
+K|            aa   agmm bbccga
+C|            \\   //x+$xxxx )
+K|            aa   aagmggcgg a
+C|            |/    \xoxx#ooo)_
+K|            aa    agggghhggaa
+C|            __   /\_x$x##oo/(
+K|            aa   aaaggghhhgaa
+C|            (/     |++x    x(
+K|            aa     aqqp    ga
+C|             `  __..`#x+xxxx_\
+K|             t  tttttttttttttt
+C|              /`#   ox x#o#_/
+K|              aao   pp poopaa
+C|              '...-----)\#o/\
+K|              aaaaaaaaaaaopaa
+C|                     _(oo+x_/
+K|                     aaooppaa
+C|                      \..-'`
+K|                      aaaaaa
+@frame yaw=50 muzzle=10.19,27.69 head=9.35,6.88
+C|
+K|
+C|                 ____
+K|                 aaaa
+C|               ,'````'-_
+K|               aaaaaaaaa
+C|       ____   )\  8#o##/'-._
+K|       aaaa   aa  bbcbbaaaaa
+C|     _/`  `\_ )_#ooooo1xx#o/ ._
+K|     aaa  aaa aabbccbbccccca aa
+C|    _`888#o/-/`/_/xox  x+o#oo )
+K|    aaeeeeeaaaaaaaccc  ccbbbc a
+C|    |####o    /'`o \++x o#oooo`(
+K|    aeeeee    aaag addc cbbbccaa
+C|    \#oooxx ++o#88   ox++xxxx x_\
+K|    aeeefff kkchhh   bcdccccc caa
+C|    /\_____++;o##ooxxx+ x++++_)`
+K|    aaaaaaakkmhhhhgggcc cddddaaa
+C|      ````)  +##ox+x+ ;xx )--/`
+K|      aaaaa  mhhggggm ccc aaaaa
+C|          )_+x\ooxx+++++ox)_
+K|          aanchhgggdddddbcaa
+C|          /_x##ox+++++_ xxx`(
+K|          aalhhgggddddd cccaa
+C|           \\# +__++++   x++/,
+K|           aah gaadddd   ccdaa
+C|          |`#xx_/`\x+;+++++x+ _
+K|          aagggaaaadddddddddg a
+C|          ||ox+)\ )_ ++;+xo x_/
+K|          aagmmaa aa ddddgg gaa
+C|         || +_   /++++x###ox)\
+K|         tt tt   ttttttttttttt
+C|        //|++/  _\     ##ox_`
+K|        tttttt  tt     tttttt
+C|         _\+\/\  )   o88   _/
+K|         aanaaa  a   ghh   aa
+C|         \#+|    '-_+88# xx)\
+K|         aala    aaamhhh hgaa
+C|         |_+|      (\88#1xx_\
+K|         aala      aghhhhggaa
+C|         `\|`     )`88##ox_/
+K|         aaaa     aahhhhggaa
+C|          _|      |  8#0x)`
+K|          aa      a  hhhgaa
+C|          \\      )\##oxx\
+K|          aa      aabbhgga
+C|          |\      )_oxxxx/_
+K|          aa      aabcgggaa
+C|          |\      /\xo oxx\,
+K|          aa      aagg gggaa
+C|         _\\       /_  x x //
+K|         aaa       aa  g g aa
+C|         )\_       _\ o#oxx_\
+K|         aaa       aa hggggaa
+C|         /\\       /_#oo   __
+K|         aaa       aahhg   aa
+C|                  _,)/ xxx  ',
+K|                  aaaa gpp  aa
+C|                  |`##oo+x+x+)
+K|                  aaooopppqqpa
+C|                  _\-8 xxx(-/`
+K|                  aaao oppaaaa
+C|                 )`##xxx _/
+K|                 aaopppp aa
+C|                 /-.--/''`
+K|                 aaaaaaaaa
+@frame yaw=70 muzzle=9.17,27.27 head=8.49,6.44
+C|
+K|
+C|                ____ _
+K|                aaaa a
+C|               ,'`o```\_
+K|               aaabaaaaa
+C|     _----    )`8 o8##x/). _
+K|     aaaaa    aab bbbbbaaa a
+C|    /`    )_  )_ x##ooo#ooo/'._
+K|    aa    aa  aa cbbbbbbbbbaaaa
+C|   )\#    /'-/`ox,_           |
+K|   aae    aaaaabcaa           a
+C| |   o         ``+x     # xo`_
+K| t   t         tttt     t tttt
+C| /_# x+++ 88##ox   +xx  oo  _\
+K| ttt tttt tttttt   ttt  tt  tt
+C|    `-/'--- #oo   +oooo + x  _'
+K|    aaaaaaa hhg   dbbbc c c  aa
+C|           /  x++++oo    \,,/`
+K|           a  gmmmmcb    aaaaa
+C|          _\  x+   xo##ox/\
+K|          aa  gm   cbbbccaa
+C|         _/  xx++ xoxo#  x/-(
+K|         aa  ggdd ccbbb  gaaa
+C|           /_o    __+x      + /,
+K|           ttt    tttt      t tt
+C|           __x+xx_``\_x+xx++ + (
+K|           ttttttttttttttttt t t
+C|           _|  x)`   )_ ####   (
+K|           tt  ttt   tt tttt   t
+C|         ___  /\    (#8##o   \
+K|         aaa  aa    ahhhhh   a
+C|         |\_ +)     /    ox_`
+K|         aaa ma     a    ggaa
+C|        _(-+_/`    )\ 8    (
+K|        aaanaaa    aa h    a
+C|      _ ++|     _`88o   x
+K|      t ttt     ttttt   t
+C|      /\,_\    _/8##oo  +(
+K|      ttttt    ttttttt  tt
+C|          |\     )\8#oxx++x(
+K|          aa     aahhgggggga
+C|          |\    /`    +xx; )_
+K|          aa    aa    gggg aa
+C|         _|     \#   x__x++ \
+K|         aa     ab   gaagmg a
+C|         _/    )_xoxx_`\_x  /,
+K|         aa    aacgggaaaag  aa
+C|         |\     `_oox///\x+xx`.__
+K|         aa     aahggaaaaggggaaaa
+C|        _|\      (#o  ( /(     /\
+K|        aaa      ahh  a aa     aa
+C|        __\      (#0  )  '_ x   |
+K|        aaa      ahh  a  aa g   a
+C|        '\       ( xox_\  `'\   |
+K|        aa       a hggaa  aaa   a
+C|                 /\x  ) ..--(  x',
+K|                 aag  a aaaaa  paa
+C|                  )#ox)`  o ##oo  /
+K|                  aoopaa  o oooo  a
+C|             _,.- '   /\------.../\
+K|             aaaa a   aaaaaaaaaaaaa
+C|             )\ooxxx  x_\
+K|             aaopppp  paa
+C|             /\--/''''``
+K|             aaaaaaaaaaa
+@frame yaw=90 muzzle=9.88,26.85 head=9.43,6.00
+C|
+K|
+C|                __,.____
+K|                aaaaaaaa
+C|       ____    ,'`  ``x`\_
+K|       aaaa    aaa  aabaaa
+C|     _/````\_ )`##8##   #`-._
+K|     aaaaaaaa aabbbbb   caaaa
+C|           /_ /_ ##  /###|#o`\_
+K|           aa aa bb  bbbbbbbaaa
+C|    |#8    o`''`x1o # o##  ##+_/
+K|    aee    iaaaaccb b bbb  bbcaa
+C|    )#ox+|o       xx          /\_
+K|    aeefkji       cc          aaa
+C|    /\____       8          oxx \
+K|    aaaaaa       b          ccc a
+C|      `` `/ xx   ####        _/`
+K|      aa aa gg   bbbb        aaa
+C|         _\     o  ###o++  \/`
+K|         aa     g  bbbcdd  aaa
+C|          #ox++o        +++,\
+K|          hggmcc        mmmaa
+C|      _`ox+ _ #xo###xxxx/\(
+K|      ttttt t ttttttttttttt
+C|      /_oxxxo/  xox+\++oox/,
+K|      tttttttt  tttttttttttt
+C|       `\  x//__._         (
+K|       tt  ttttttt         t
+C|            __++x\_/ )_ ###oxx)\
+K|            tttttttt tt tttttttt
+C|            \_(+ \\\ )\8 #ox x)
+K|            tttt ttt ttt ttt tt
+C|            |)/_ _( _`8##oxo  /_
+K|            tttt tt tttttttt  tt
+C|         _`|\_\`  ( 8#<xxx+x/_
+K|         aaaaaaa  a hhggggmgaa
+C|         |o\ _\ _/8        x (
+K|         aaa aa aah        g a
+C|         `///\  /@###o_,     (
+K|         aaaaa  ahhhhgaa     a
+C|           _\ _/\    _//o+   \
+K|           aa aaa    aaagm   a
+C|          _|\_'` #o _' (  + x _
+K|          aaaaaa hg aa a  m g a
+C|          _| |##0ox_(  /( +   `_
+K|          aa abhhhgaa  aa m   aa
+C|          _\ \_    )     `_++ x)_
+K|          aa aa    a     aamm gaa
+C|          |\  )_   /_     `,+   )__
+K|          aa  aa   aa     aam   aaa
+C|         _\_  /_# o/       /,   x``'_
+K|         aaa  aah ga       aa   gaaaa
+C|         //   _\##o \       )_   ;+_/
+K|         aa   aahhh a       aa   gqaa
+C|              /_ooxx|        `--/x+_\
+K|              aahggga        aaaaqqaa
+C|               `(oox       __,,,\  /,
+K|               aappp       aaaaaa  aa
+C|                (> x(      |`      +/(
+K|                ao pa      aa      qaa
+C|          _-/''``##o/\_    `-..._____
+K|          aaaaaaaoopaaa    aaaaaaaaaa
+C|          )_   x   __,\            `
+K|          aa   p   aaaa            a
+C|           ``````````
+K|           aaaaaaaaaa
+@frame yaw=110 muzzle=12.24,26.48 head=12.07,5.62
+C|
+K|
+C|                 _,--.___
+K|                 aaaaaaaa
+C|         _.--__,'` ###```\_
+K|         aaaaaaaaa bbbaaaaa
+C|       _/`8##/)`##8##o ooo`(_
+K|       aaaeeeaaabbbbbb bbbaaa
+C|       /8#    \\#####o######`,
+K|       aee    aabbbbbbbbbbbbaa
+C|     _(  +#o#ooo-##88### #o>/\_
+K|     tt  ttttttttttttttt tttttt
+C|       \o+#88#o##oo#88  ##    +)_
+K|       afkhhhhggbbcbbb  bb    caa
+C|       /\ ##oo #8##o####o oxxxx_\
+K|       aa hhhg bbbbcbbbbc bccccaa
+C|         /_ x+o###@#o xx+    x,`
+K|         aa gmghbbbbb ccd    caa
+C|         )_     #  _#x;+    +(_
+K|         aa     b  bbcdd    daa
+C|         )\o+x1#         +x++_\
+K|         aagggbb         mgddaa
+C|         (ooox\_8##oxxoooxx)/_
+K|         ahggmaabbbccghggggaaa
+C|         '_x++/\,ox+++o8#oxxx\_
+K|         aagmmaaaccdmmghbccccaa
+C|          /\_++/\___o      xx)
+K|          aaammaaaaab      gga
+C|            _(++x/`\!###oxxx+)
+K|            aammgaaahhhhhgggga
+C|            '//_+ o###ox|xxxx/_
+K|            aaaam hhhhhggggggaa
+C|            _\\\__###oxxx+++xx(
+K|            aaaaaahhhhgggmmmgga
+C|           _\_\o/`8#oox__++;+x\_
+K|           aaaaaaahhgggaammmggaa
+C|           \_/|/8### +_(\  ++  (
+K|           aaaaahhhh gaaa  mg  a
+C|            ``/###oox_` /_  +xx(
+K|            aaahhhhggaa aa  mgga
+C|             _\#    ,`   |+ ++x(
+K|             aah    aa   am mgga
+C|            /`8 ox+/`    (++++x/_
+K|            aah ggmaa    ammmmgaa
+C|           _\##oox)\     `_++;++\_
+K|           aahhhggaa     aammmggaa
+C|            \ooo  (       /\_+;+x\_
+K|            ahhg  a       aaammggaa
+C|            _/##ox|         )_; xx\_
+K|            aahhgga         aam ggaa
+C|           _`(8#ox|          '_+oo `'\_
+K|           aaahhhga          aamgh aaaa
+C|           /\|###o/_          )_ oxxox|
+K|           aaahhhgaa          aa gggopa
+C|             \_oxx)\           \._,oxo(
+K|             aagggaa           aaaapppa
+C|              )#ox)             __|8ox(
+K|              aoopa             aaaoopa
+C|          __ _)##x)_           /```#@#)_
+K|          aa aaoopaa           aaaaoooaa
+C|         /````#####`/          \___#oo_(
+K|         aaaaaoooooaa          aaaaoopaa
+C|         \_________,\            ```'''
+K|         aaaaaaaaaaaa            aaaaaa
+C|                ```
+K|                aaa
+@frame yaw=130 muzzle=15.95,26.20 head=16.09,5.33
+C|
+K|
+C|                 __.---.__
+K|                 aaaaaaaaa
+C|            _,/''`88###8#``,
+K|            aaaaaabbbbbbbaaa
+C|           _'   ##|8#######`,
+K|           aa   bbbbbbbbbbbaa
+C|           (#ox ######8####8)_
+K|           aefj bbbbbbbbbbbbaa
+C|           ( o#oo##888#o#####`\_
+K|           a ghccbbbbbbbbbbbbaaa
+C|          )`8#oo8#8 #88#oxx +xo)_
+K|          aahhhgbbb bbbbccc cccaa
+C|          |oo x#-8#### #oo#ooox_\
+K|          ahh gbbbbbbb bbccccccaa
+C|          /_x+x#88#oxx       +)(
+K|          aagmghbbbbcc       caa
+C|           ,xoo###o#xx++x++++ x)
+K|           aggcbbbbbccddddddc ca
+C|           (#xx#8#x x   ++  +  /
+K|           agggbbbc c   mm  d  a
+C|           ( x+o#  +##      |-/\
+K|           a gmcb  mhh      aaaa
+C|           /\_+x  ++o#  #o  x/_
+K|           aaamg  dmhb  bb  caa
+C|             /\_xxo####8#xxx+ (
+K|             aaaggbbbhbbcgggg a
+C|               `_o#####xxxx+xx|
+K|               aaghhhhhggggggga
+C|                _\##oo>xxx+++ /_
+K|                aahhhggggggmm aa
+C|                /##oox+_,++++xo_\
+K|                ahhhgggaammmmggaa
+C|               /8#ooo+_()_+++x /_
+K|               ahhhgggaaaammmg aa
+C|              _\# xxx_'  \+++ +x)
+K|              aah gggaa  ammm gga
+C|             _`## x+_`   /_+++ x)
+K|             aahh gmaa   aammm ga
+C|            _(#oxx+,`     \++xxx)
+K|            aahgggmaa     ammggga
+C|           _`##ox+)`      /_ o#x/,
+K|           aahhggmaa      aa hggaa
+C|           ) #oo _`       /\_ ooo\_
+K|           a hhg aa       aaa hggaa
+C|           /\#oox)          \_o#oo\
+K|           aahhgga          aahhhga
+C|            )##ox)           )_#?o/(
+K|            ahhhga           aahhhaa
+C|            _\##o/_           \_###/\.
+K|            aahhgaa           aahhhaaa
+C|            )  #o/(            \#o#o##//
+K|            a  hgaa            ahhhhooaa
+C|            /,o# \\            /(_  #x_\
+K|            aagg aa            aaa  opaa
+C|             )#ox)               ``/#o_/
+K|             aoopa               aaaopaa
+C|         _.--/o o)_              _/\##/_
+K|         aaaaao oaa              aaaooaa
+C|        \_#_####8#//             )_###o|
+K|        aaooooooooaa             aaooopa
+C|         `----.,, /\               \.,.`
+K|         aaaaaaaa aa               aaaaa
+C|
+K|
+@frame yaw=150 muzzle=20.57,26.04 head=21.00,5.18
+C|
+K|
+C|                  __.---- __
+K|                  aaaaaaa aa
+C|                 )`8888888``(
+K|                 aabbbbbbbaaa
+C|                _`\8########)
+K|                aabbbbbbbbbba
+C|                 o88888888##/_
+K|                 bbbbbbbbbbcaa
+C|            _/''`#88#88##o#oo`\_
+K|            aaaaabbbbbbbbbbccaaa
+C|            /8###8@ 8#+xxxx ooo`_
+K|            ahhhhbb bbccccc ccbaa
+C|            )_o 8##### #####oxxx)_
+K|            aag bbbbbb bbbbbbccgaa
+C|            /\xx##xxoo       x+++`_
+K|            aaggbbcccc       cdmgaa
+C|             /_o###x1+++;+_++ +   /(
+K|             aahbbbcddddddddc d   aa
+C|              (##xxoo+++;++++; ;+x_`
+K|              abbcccgmmmmmmmdd cmmaa
+C|              \_xx+###  x   x;+_-'`
+K|              aacdmhhh  g   mddaaaa
+C|               '\_x###  ##  xx/`
+K|               aaacbbb  bb  ccaa
+C|                 )88###   x   |
+K|                 ahhhbb   g   a
+C|                _(#   oxxx  xx/_
+K|                aah   gggg  ggaa
+C|                )\#ooxo+++++x /\_
+K|                aahggggmmmmmm aaa
+C|               _`#o+x+x__<+xoxxx`/
+K|               aahhggmgaammgggggaa
+C|              )`#oox+x_x\,+ooo  \\
+K|              aahhggmgaaaamghg  aa
+C|              (#   ++)__\)_oooox/_
+K|              ah   mgaaaaaahhgggaa
+C|             _\#o +;)\ ` /(ooo x_/
+K|             aahg mgaa a aahhg gaa
+C|            _/#x+++)\_|   /_xoox/_
+K|            aahgmmmaaaa   aahhggaa
+C|            )##oo+_` _\    ( #oox\
+K|            ahhggmaa aa    a hhgga
+C|            )_oo x| _|\    )_ #oo)_
+K|            aahg ga aaa    aa hhgaa
+C|            /_#oo_( _|      \_####(
+K|            aahhgaa aa      aahhhga
+C|            _(##o_( _|       \_##o/_
+K|            aahhgaa aa       aahhhaa
+C|            _\##ox(_\\       /\###o'_
+K|            aahhhgaaaa       aahhhhaa
+C|            /_ #ox| ``        /_###8`\_
+K|            aa hgga aa        aahhhoaaa
+C|            /\o# )`            \_o #ox(
+K|            aaoo aa            aag oppa
+C|             )##+)              `\(#o_(
+K|             aoopa              aaaopaa
+C|          _'''# #/_               (#o_(
+K|          aaaao oaa               aooaa
+C|          \_##o#oo)              _\@#x(
+K|          aaooooopa              aaoopa
+C|           ``'\---`              /(_x_`
+K|           aaaaaaaa              aaapaa
+C|                                  /```
+K|                                  aaaa
+@frame yaw=170 muzzle=25.55,26.02 head=26.22,5.19
+C|
+K|
+C|                    _,-----__
+K|                    aaaaaaaaa
+C|                  _'`888888#`\
+K|                  aaabbbbbbbaa
+C|                  |888#8888#o/,
+K|                  abbbbbbbbbcaa
+C|                 _ 8@8888#o#xx)
+K|                 a bbbbbbbbbcca
+C|                /``888888oooox/''\_
+K|                aaabbbbbbbcbbcaaaaa
+C|               |88@#oo#oox$o##+   )_
+K|               abbbbccccccbbbcd   aa
+C|               '_  \#o# ###xox   1/
+K|               aa  bbbb bbbcbc   ma
+C|                \_x\xxxxoxx++xx++; /(
+K|                aacccccccccdcccmmm aa
+C|               )'` x+ +++++  ++(,+++/\
+K|               aaa dd ddddd  ddaammmaa
+C|               (#+xx+*++       /` +++_\
+K|               abdcggmmm       aa mmgaa
+C|               |_)_#####oox+x +++;_,/`
+K|               aaaahhhhhhggmm ddmmaaaa
+C|               /`/`88#####oo++  _/`
+K|               aaaabbbbbbbbccd  aaa
+C|                _\8## ##o   o+_/`
+K|                aahbh hhh   ccaaa
+C|                ) #oooo   xxox)_
+K|                a hhhgg   ggggaa
+C|                (o xxx+;++    /__
+K|                ah gggmmmm    aaa
+C|               _\ox ;+_'(o # x ``_
+K|               aahg mmaaag h g aaa
+C|              _`#ox +_/ // #ooxx_/
+K|              aahgg maa aa hhgggaa
+C|              )      )\ /.##oooo\_
+K|              a      aa aahhhgghaa
+C|              )_+x++_`   /_#ooxo)
+K|              aaggmmaa   aahhhgga
+C|              /o++ x/     _  oox)
+K|              aggm ga     a  hgga
+C|              (   +_(    _|_o#oo/_
+K|              a   maa    aaahhhgaa
+C|              (#oxx)\    _|(##/o/(
+K|              ahhggaa    aaahhhhaa
+C|              |##ox|     _/`_###o(
+K|              ahhgga     aaaahhhga
+C|              |8#  |     |_ \###o)_
+K|              ahh  a     aa ahhhhaa
+C|              (##ox|    __\ /_###/(
+K|              ahhhga    aaa aahhhaa
+C|             /_#o$ )    /`\  |888#'_
+K|             aahhg a    aaa  ahhhoaa
+C|              )#ox)`         )_##  )
+K|              aoopaa         aaho  a
+C|              )#o )          /\. ox)
+K|              aoo a          aaa opa
+C|             /`88#)_           )#ox)_
+K|             aaoooaa           aoopaa
+C|             \__#o_\           )8oo``\
+K|             aaaopaa           aoopaaa
+C|               `'/`           /_ooo__/
+K|               aaaa           aaoppaaa
+C|                               `--/``
+K|                               aaaaaa
+@frame yaw=190 muzzle=30.28,26.16 head=31.10,5.34
+C|
+K|
+C|                    ___,----__
+K|                    aaaaaaaaaa
+C|                   _'``@8888#`''\\_
+K|                   aaaabbbbbbaaaaaa
+C|                  _(8@8888*#oxxxoo`_
+K|                  aabbbbbbbbcccfeeaa
+C|                 _/88888o#ooxxxxx+x)_
+K|                 aabbbbbcbbccccjjffaa
+C|               _/`88888oo#ooxx+x++ \_
+K|               aaabbbbbcbbbbcckddk aa
+C|               /88 ooooo8#8ox++   #/\
+K|               abb bbbcbbbbbcdd   haa
+C|               (   ##<8  #oxx+   o#o/_
+K|               a   bbbb  bbccd   ghhaa
+C|               `\_xxxxxxxxx+++x+++ #o\
+K|               aaacccccccccddcccmm hha
+C|                ,\ ++ ++;++  +x+;_x##/(
+K|                aa dd ddddd  dcddaghhaa
+C|               \`++xxxx+     x x_)+##o/_
+K|               aacdggggg     c caamhhgaa
+C|               /\__888@##ox+x x_/`++__/
+K|               aaaahhhhhhhgmc caaammaaa
+C|                 /`8*8@###oxx+  ++_,'
+K|                 aabbbbbbbbcgd  mmaaa
+C|                )`### ##o   xx++_,'`
+K|                aahhh hhb   ccmmaaaa
+C|                (8#o#ooooooxxx++/`
+K|                ahhhhgggggggggmnaa
+C|                |ox|x++xxooo   \\_
+K|                aggggmmggghh   aaa
+C|                (ox ++_\_# o x \_\
+K|                agg mmaaah h g caa
+C|               _\o    _\,    x  (
+K|               aag    aaa    g  a
+C|               )      ) \#  o#x |
+K|               a      a ah  hhg a
+C|               /_xxx+x| /_####x,`
+K|               aaggmmga aahhhhgaa
+C|                )x ;+x(  (#  ox)
+K|                ag mmga  ah  gga
+C|                (oxx+x(  )_##ox)_
+K|                ahggmga  aahhhgaa
+C|                )#oo _`  /_###o_
+K|                ahhg aa  aahhhga
+C|                )##ox)    \8###)
+K|                ahhgga    ahhhga
+C|                |   x|    )88oo)
+K|                a   ga    ahhhha
+C|               _`##o )    /_8 o\_
+K|               aahhh a    aah haa
+C|               /,# x /    _\@8#/,
+K|               aah g a    aahhhaa
+C|                |8ox|\    /_ #ox|
+K|                aoppaa    aa oopa
+C|                |   (      \_# _`
+K|                a   a      aao aa
+C|                (8#o)      /_#o__
+K|                aoopa      aaopaa
+C|                \_x_/      _\#o/---,
+K|                aapaa      aaopaaaaa
+C|                 `'`      _` oxxxxx_\
+K|                 aaa      aa opppppaa
+C|                          /\...--''`
+K|                          aaaaaaaaaa
+@frame yaw=210 muzzle=34.19,26.42 head=35.07,5.63
+C|
+K|
+C|                      ___,--._
+K|                      aaaaaaaa
+C|                    _/```88@#`',__--._
+K|                    aaaaabbbbaaaaaaaaa
+C|                  _,`8888 8#+xo/ `#8#/\_
+K|                  aaabbbb bbccca aeeeaaa
+C|                 _(`88#o8#oxxxx.+xo#oox\_
+K|                 aaabbbbbbbccccakjjjfefaa
+C|               _/`888o#8##oxxx+   xox  __
+K|               aaabbbcbbbbccccd   jjj  aa
+C|               /8##oo# 8#ox+++++o@8#o*+)
+K|               abbbbbb bbbccddcmhhhhgkra
+C|              /_##*88#o#oxx+  ox#   x,/`
+K|              aabbbbbbbbcccd  cch   gaaa
+C|               `(xxxxx    +;xxx    #o|
+K|               aaccccc    dddcc    hga
+C|                /\/++  +;;;%+x+++#8##)_
+K|                aaadd  dddddcccdmhhhhaa
+C|                /(xxoxx+++xoox+++#8##/(
+K|                aaccgggmmdcbcccddghhhaa
+C|                 ___#8  oxoxxx _/\ xx_(
+K|                 aaahh  hgcccc aaa ggaa
+C|                 /8888@###x  ++//x +)`
+K|                 abbbbbbbhg  ddaag maa
+C|                ) #######   + ++++__\
+K|                a hhhhbbb   d mmmmaaa
+C|                (#o    oooox+)_ + /`
+K|                ahh    hhhgggaa m aa
+C|                )_ x+xoo##o  |`_+x\_
+K|                aa gggghhhh  aaamnaa
+C|                /(xx+   ##ox '\`_+_/
+K|                aaggm   hhhg aaaasaa
+C|                _(xx++x#8#ooox/_`___
+K|                aaggmmghhhhgbcaaaaaa
+C|                //  ++      xxx,_/_/
+K|                aa  gm      gccaaaaa
+C|                 \_x     ##o _-`/\\
+K|                 aag     hhh aaaaaa
+C|                  `_o+ x###  _\  \/
+K|                  aagm ghhh  aa  aa
+C|                  /(oxx+8##ox/,  \/
+K|                  aagggghhhhgaa  aa
+C|                   (#x>x#   ox)  \/
+K|                   ahgggh   gga  aa
+C|                   ( ox+  ##?,`  //
+K|                   a hgg  hhgaa  aa
+C|                  _\#ox__8$ox(   \/
+K|                  aahhgaahhhga   aa
+C|                  )\##x 8  o_\   \|
+K|                  aahhg h  haa   aa
+C|                  )_   _88#o\_   /\
+K|                  aa   ahhhhaa   aa
+C|                  \_oo_(8#ox_\
+K|                  aaopaaooogaa
+C|                  __#x))#o$_/
+K|                  aaopaaoopaa
+C|                  /## xo#ox)
+K|                  aoo ppoopa
+C|                  \ ___/#o )...,_
+K|                  a aaaaoo aaaaaa
+C|                   ```(##o xxooo)
+K|                   aaaaoop pppppa
+C|                      \,_,,..---`
+K|                      aaaaaaaaaaa
+@frame yaw=230 muzzle=36.81,26.78 head=37.65,6.02
+C|
+K|
+C|                       ____,,__
+K|                       aaaaaaaa
+C|                     _,````8#/',    ___
+K|                     aaaaaabbaaa    aaa
+C|                  _,.'888 #oxoo/( _/````\_
+K|                  aaaabbb bbcbbaa aaaaaaaa
+C|                _/`8###8#ooxx_x_( _/#8##o`_
+K|                aaabbbbbbbcccccaa aaieeefaa
+C|               \(@8##88#oxxx<++`''`+#o  o |
+K|               aabbbbbbbbcccccdaaaakii  f a
+C|               /`8#8@8 #oxx++++xo##xxxx+xx|
+K|               aabbbbb bcccddcgghhhgjjjkffa
+C|               (######oxx+++  o88   x_ __,`
+K|               abbbbbbccccdd  chh   ga aaaa
+C|               /\_xxxx    +o#oo    x)````
+K|               aaacccc    dcbcc    gaaaaa
+C|                 `'\/   +xooxxxo@8#o(
+K|                 aaaa   dcccccgghhhga
+C|                   \ox++o#oxxxxo88#o(
+K|                   aggmdcbbccccchhhga
+C|                  _/\8  oxxx+x   o x(
+K|                  aaah  bcccdc   h ga
+C|                 )\888#oox+  ___x+ /_
+K|                 aabbbbhhgm  aaagm aa
+C|                _`######o   ,'/,x+ ||
+K|                aahhhbbbb   aaaagm aa
+C|                /_o    #ooxx(  )\/_ |
+K|                aah    hhhgga  aaaa a
+C|                 \_x+####ox_(  /(xx\)\
+K|                 aagghhhhhgaa  aanlaaa
+C|                 /\xx#  #oo/\   )/+ /_
+K|                 aagmh  hggaa   aam aa
+C|                  //xo##8oox/_  /\__//
+K|                  aaghhhhhccaa  aaaaaa
+C|                  /_xo#    x/(    |  |
+K|                  aaggh    caa    a  a
+C|                   )_o ##ox_,(    /_/\
+K|                   aag hhggaaa    aaaa
+C|                    /\ #oxx/_      |_
+K|                    aa hgggaa      aa
+C|                     _\#ox  |      \_
+K|                     aahhg  a      aa
+C|                     )\##   |      /|
+K|                     aahh   a      aa
+C|                     )8#  x,`      /|
+K|                     ahh  gaa      aa
+C|                    _(8#o+_\       //_
+K|                    aahhhgaa       aaa
+C|                    _\8 o /_       _//
+K|                    aah g aa       aaa
+C|                   _'8 # x)\       /\\
+K|                   aah h gaa       aaa
+C|                  _`##xox)`
+K|                  aaoopggaa
+C|                  )_oxx++|,,_
+K|                  aaoppmgaaaa
+C|                  \_o xox+xo/(
+K|                  aao ppppppaa
+C|                 _/\ox  x_,_/`
+K|                 aaaop  paaaaa
+C|                 (##x o### `\
+K|                 aooo pooo aa
+C|                 ).,,,,.....`
+K|                 aaaaaaaaaaaa
+@frame yaw=250 muzzle=37.83,27.20 head=38.51,6.46
+C|
+K|
+C|                         _____
+K|                         aaaaa
+C|                       _/```8`',
+K|                       aaaaabaaa
+C|                   _ .(`8#oo## /,   _----_
+K|                   a aaabbbbbb aa   aaaaaa
+C|                _,'`#88# oo##-+_(   \88# `\
+K|                aaaabbbb bbbccdaa   aeee aa
+C|                |##88=#oo  o__+x`\-'`#o#o /(
+K|                abbbbbbcc  caaccaaaaaeeee aa
+C|               _'88  ooxxx+;``xo#o     oxxx|
+K|               aabb  bbcccddaaghhb     ffffa
+C|               /_o##oox+++#88#88# o xxx+  _`
+K|               aabbbbccdddbbbhhhh g jjjk  aa
+C|                '_xx+  +x###  ##o  )---'`-`
+K|                aaccc  dcbbb  hhh  aaaaaaaa
+C|                 /\,,/o>##ooo88#oxx/_
+K|                 aaaaacbbbbchhhhgggaa
+C|                    /x## ooo#88#x__+\
+K|                    agbb cccbhhhgaaga
+C|                  ,-`#ooo  o## ox|x+_/
+K|                  aaahbbc  chh ggalgaa
+C|                 _`8###<+++xo_  +\x_)\
+K|                 aabbhhgmddcca  galaaa
+C|                 )o####o ++_/`(+xxx )_
+K|                 ahbbbbc ddaaaamggl aa
+C|                 )_####8ox_/  /__ |+/_
+K|                 aahhhhhggaa  aaa anaa
+C|                  \_#  oox_\   `_+ _/_
+K|                  aah  hggaa   aan aaa
+C|                   \###   /,   /\/x__|
+K|                   ahhh   aa   aaagaaa
+C|                   )8##ooxx)_   \___`)_
+K|                   ahhhbccgaa   aaaaaaa
+C|                   ) 8#o+x x\_   `|x++_
+K|                   a hhbcc gaa   aalnna
+C|                   )##oo    /\_   \o_/\
+K|                   ahhhg    aaa   alaaa
+C|                   )  oxxxx+x/\_  `\|
+K|                   a  gggggggaaa  aaa
+C|                   )o#oox +    (   /|
+K|                   ahhhgg g    a   aa
+C|                   (@    xoxx _`   //_
+K|                   ah    cggg aa   aaa
+C|                  _\   x_o#o _\     \_
+K|                  aa   gaghg aa     aa
+C|                 _(8   ))##o )      /|
+K|                 aah   aahhg a      aa
+C|                 /8##x_\(#$ox       /|_
+K|                 ahhhgaaahhgg       aaa
+C|              __/\8  _`/(oox_/      /__
+K|              aaaah  aaaahggaa      aaa
+C|              /\#oo#x)  (o  /\       /`
+K|              aaophgga  ao  aa       aa
+C|              | ox__)` _(   (____
+K|              a ppaaaa aa   aaaaa
+C|              |#ox|`  _`8#oxx````,
+K|              aoppaa  aaoopppaaaaa
+C|            _,`ooo).___________,/\
+K|            aaaoopaaaaaaaaaaaaaaaa
+C|            \_##oo####``````
+K|            aaooooooooaaaaaa
+C|            /\---....../\
+K|            aaaaaaaaaaaaa
+@frame yaw=270 muzzle=37.12,27.62 head=37.57,6.89
+C|
+K|
+C|                          ____
+K|                          aaaa
+C|                       _-'````\,
+K|                       aaaaaaaaa
+C|                   _.-'`##8##   ,   ____
+K|                   aaaaabbbbb   a   aaaa
+C|                _,'`8##8 ##oxxx_( _/`8#`\_
+K|                aaaabbbb bbccccaa aaaeeaaa
+C|               \`##8##o8#  xo\/.`--\88##o`_
+K|               aabbbbbbbb  ccaaaaaaaeeeefaa
+C|               ,`8#  #xox++/'o`'#8     oxx|
+K|               aabb  ccccddaabaaii     fffa
+C|              /_ #oox+++o88888#ox o ooox _(
+K|              aa bbccdddcbbhhhhgc j jfff aa
+C|               `(x+++  8##88  xx;   +____/\
+K|               aacddd  bbbhh  ggd   jaaaaaa
+C|                /\.-/#o###88#xx+xx++// ``
+K|                aaaaabbbbbhhhggdcgdmaa aa
+C|                  _,\#oo 88#o+++xx++x\
+K|                  aaabcb hhhggcdccmmga
+C|                  /\#o+x#  ox\_+\/+++/_
+K|                  aabbcch  ggaalaammgaa
+C|                 )\oo+ +x%xxxx\ +_+;x)\
+K|                 aabcm dcggggga lammgaa
+C|                 )###o++ x++;+x\_\/_)`
+K|                 abbbccd cdmmgganaaaaa
+C|                 /_###oox+_/\_+++| _`
+K|                 aahhhhggcaaaamgna aa
+C|                  (##  xxx+\_|__++//_
+K|                  ahh  ggggaaaaannaaa
+C|                  (###o   xx\ _/\//_/
+K|                  ahhhh   gga aaaaaaa
+C|                 _\#oooxx++1/\)_xo)_|_
+K|                 aahbbcggmmgaaaaggaaaa
+C|                 _\  ox=+x +x/\`\_/|+_
+K|                 aa  bbcmm ggaaaaaaana
+C|                 )##ooo_\_    /(//x/x|
+K|                 ahhbccaaa    aaaalala
+C|                 ) #  x)/\_+++x/\/\\``
+K|                 a h  gaaaammmgaaaaaaa
+C|                 /8#ooo\  \_   x+|/_
+K|                 ahhhgca  aa   gcaaa
+C|                _\##oo )  //++;+_//|_
+K|                aahhhb a  aammmmaaaaa
+C|               _(8#oxx_`  _\+;+_/` |_
+K|               aahhggcaa  aammmaaa aa
+C|              _/8#ox_'`   _\ + _\  /|
+K|              aahhhgaaa   aa m aa  aa
+C|             _/\   _`     /+++ /_  /|_
+K|             aaa   aa     ammm aa  aaa
+C|           ,-'@## _'      ( +;x_\  \(_
+K|           aaahhh aa      a mmgaa  aaa
+C|          \\ #ooox/       ) ++)`    /\
+K|          aa phhgga       a qmaa    aa
+C|          \_ox__,/`       )  +)_
+K|          aaopaaaaa       a  paa
+C|          _/ox)_        _/`+++/```'\_
+K|          aaopaa        aaaqqqaaaaaaa
+C|         _'###/-.,__    /___________`
+K|         aaoooaaaaaa    aaaaaaaaaaaaa
+C|         \_x#?####/\      ``````````
+K|         aaoooooooaa      aaaaaaaaaa
+C|          `''\-----`
+K|          aaaaaaaaaa
+@frame yaw=290 muzzle=34.76,27.99 head=34.93,7.28
+C|
+K|
+C|
+K|
+C|                     _.--/ ``'-_
+K|                     aaaaa aaaaa
+C|                  _,-`8#8+##  x`_
+K|                  aaaabbbbbb  caa
+C|                _/`  #o## #xx  __-'''\_
+K|                aaa  bbbb ccc  aaaaaaaa
+C|                (88##  oxox++_-_`88##o`,
+K|                abbbb  ccccddaaaaeeeeeaa
+C|              _/`##oxoo+++o#/\'' ###   )
+K|              aaabbbcbcdddcbaaaa eee   a
+C|              /_  x+x+#8@8#o xo#|     x)\
+K|              aa  cdddchhhhg cjie     faa
+C|               ',+   8@8#8ox+++xxx xxx_/
+K|               aad   bhhhhggmdmjjf fffaa
+C|                /\-_#o8o#x      +++++/`
+K|                aaaabbhhhg      gdmmfaa
+C|                _/`##8##xx+x+oxx+ ++/(
+K|                aaabbhhhggdddcccd mmaa
+C|                /,# 8#oxx;__;;+__    (
+K|                aab hhhggdaanndaa    a
+C|                 /x+xxx+xx/   _`/x+xx)
+K|                 acmgggggga   aaammgga
+C|                /(##oox+++x/++|__++_/`
+K|                aabbccgmmggannaaamgaaa
+C|                 (   ox%*+++++|\o+_`
+K|                 a   hgmdmmgmnaalmaa
+C|                _(###ox+x+++_\x_o_`
+K|                aahhhggggmmmaalalaa
+C|                _\###ox     x/\/\'/
+K|                aahhggg     laaaaaa
+C|                )8#8 xx__++x##x|_/_
+K|                abbb ggaammghhgaaaa
+C|               _(###x+_\\_++x+///\\_
+K|               aabbbcgaaaammggaaaaaa
+C|               )#ooox+/  \_+++\o|(/_
+K|               ahhcccga  aammmalaaaa
+C|               ) ##x+ \   '_;+xo|//\
+K|               a hhgg a   aammglaaaa
+C|               /## oo(     `_ #o| )_
+K|               ahh bca     aa gha aa
+C|              _\###ox)      |++x\x_\
+K|              aahhhbca      amggacaa
+C|             _'# ox_)`      ) +x/|`
+K|             aah ggaaa      a mgaaa
+C|             (##ox_`        |!  x/_
+K|             ahhggaa        am  gaa
+C|          __ ##ox_`        _(+++ \_
+K|          aa hhggaa        aammm aa
+C|        )'``  ox_`         /_ ox!/\_
+K|        aaaa  hgaa         aa gggaaa
+C|        |#oooox_`           (+x+/`__
+K|        aooggggaa           ammmaaaa
+C|        )oox)--`            |;+ ( ``
+K|        aoopaaaa            aqq a aa
+C|        )#ox|             _/`+  `\---_
+K|        aoopa             aaaq  aaaaaa
+C|       )`#88/\-_          /_+++xoo###_/
+K|       aaoooaaaa          aaqqqppooooaa
+C|       /.___   )/          `'''''''\/`
+K|       aaaaa   aa          aaaaaaaaaaa
+C|         ```'\/`
+K|         aaaaaaa
+@frame yaw=310 muzzle=31.05,28.27 head=30.91,7.56
+C|
+K|
+C|
+K|
+C|                    ,---/'''\._
+K|                    aaaaaaaaaaa
+C|                  _/\888####  `_
+K|                  aaabbbbbbb  aa
+C|                 _(  #xoo oxo /\._
+K|                 aa  bbbb ccc aaaa
+C|               _/`###  ox++x888##`\_
+K|               aaabbb  cdddceeeeeaaa
+C|              _`##xxxx+x#+x888#8  x\_
+K|              aabbcbccdbbdceeeee  faa
+C|              /_  +#88#ooxx#o/#oo   \
+K|              aa  dhhhhgccgeeeeef   a
+C|               `\_  ##o++x;xoooxox x/
+K|               aaa  hhggmcmgffffff ga
+C|                _/8#xxx+++      +xx_\
+K|                aahhhggmdd      rfgaa
+C|               )`88ox++++++++++x|+x)
+K|               aahhhgmdddcdmgcddmmga
+C|               (##o +;+__o_x+++x   )
+K|               ahhg gddaaladdddg   a
+C|               '_x?xx=++o#o   x8#ox)
+K|               aagggggdnaal   chhgga
+C|                )#oxxxox\#o__/8#o_,`
+K|                abggggggaaaaaahhgaaa
+C|                |    +xxo\o/o|xx_'`
+K|                a    ggggalaaaggaaa
+C|                (##oox+x+xx|\|_/`
+K|                ahhhggggsllaaaaaa
+C|              _/\ o#ox_/ /\|\o__
+K|              aaa ghggaa aaaalaa
+C|              //#oxo _//(oo|_o/`_
+K|              aabbcg aaaahhaaaaaa
+C|              ) ##xxx)\ ',\oxo 0(
+K|              a bbcggaa aaaala ga
+C|              ( #x?+_(   //#x|#_/_
+K|              a bccmaa   aaalaaaaa
+C|              (  <ox)\     _o//\x)_
+K|              a  gggaa     alaaagaa
+C|             _`### _`      /| ox+ `_
+K|             aahhb aa      aa ggd aa
+C|             /##*oo_\       //ox ;x(
+K|             ahhbccaa       aahg cca
+C|            )`#o + '        /_o#x+/\
+K|            aahg c a        aahgcdaa
+C|           _`#xx_/`          |o xx(
+K|           aahhgaaa          ah gga
+C|        _./`##x_/\           /_o //
+K|        aaaahhgaaa           aah aa
+C|       \`# # ox)\           )_ooxx(
+K|       aao h ggaa           aaahgga
+C|       )_ooxx_,`            /(o_+)\
+K|       aaogggaaa            aaaagaa
+C|       \_oo) ``              (/  (
+K|       aaopa aa              aa  a
+C|       )\  )_              _/`   \,__
+K|       aa  aa              aaa   aaaa
+C|       |  8/\_             /_o#8##  `)_
+K|       a  oaaa             aaooooo  aaa
+C|       /\.___\              `\---..,,/\
+K|       aaaaaaa              aaaaaaaaaaa
+C|          ```
+K|          aaa
+@frame yaw=330 muzzle=26.43,28.43 head=26.00,7.71
+C|
+K|
+C|
+K|
+C|                  _.---'''--(_
+K|                  aaaaaaaaaaaa
+C|                  /8888 ####/\
+K|                  abbbb bbbbaa
+C|                 _\o###### ox|
+K|                 aabbbbbbb cca
+C|               _/`  o+x888##o`_
+K|               aaa  bdceeeeeeaa
+C|               )# #=#x88####ox\--_
+K|               ab bcbceeeeeeefaaaa
+C|               /88#o o8###ooxxxx\/(
+K|               ahhhh ceeeeeffffggaa
+C|              )\##oxxxx ooxxxx+++x|
+K|              aahhgggcf efffffmmgga
+C|            _)`#ox+++xxxxx+  +++x)\
+K|            aaahgggmccgfffr  rmmgaa
+C|           _/` ox++   xxx  +++++_(
+K|           aaa ggmd   cgg  ddmmmaa
+C|           )# oxo ;__o\x++x;+++ _\
+K|           ah ggg daaaacddcdmmm aa
+C|           /\__o-ox\# o++++xx++ )
+K|           aaaaghhgaa lddddcgmm a
+C|              `\_ooo\#o_    #x;_(
+K|              aaaghhaaaa    hgmaa
+C|               _\xxoo\oxo_#ox\/`
+K|               aaggghallaahhgaaa
+C|               _\x1+_+#/ _xx x\
+K|               aagmmalaa agg ga
+C|             \/'o#x+#/\/o\++!x/_
+K|             aaachgmaaaaaammmgaa
+C|             /_#xooxo#oo/o+x++x/(
+K|             aabchggghhlalmmmggaa
+C|             _\#oxo+_-\#)/_+++xx)
+K|             aabcgggaaaaaaammmgga
+C|             \_o!+xx)\/#;o|+;+  )_
+K|             aaggmggaaaalaammm  aa
+C|             _\#oxx_` /____ +   /(
+K|             aahhggaa aaaaa m   aa
+C|             /###ox)   `/_ )_++++/,
+K|             ahbbcca   aaa aammdcaa
+C|            _(#oxx_(    |_  (+>++x|
+K|            aahbccaa    aa  amddcca
+C|            /# + _(     //  ) +*+_`
+K|            ah g aa     aa  a mddaa
+C|           ,\oxx_(      /|  )_+++)\
+K|           aahggaa      aa  aagmmaa
+C|        _/'`#ox_/       //_ )\  x)_
+K|        aaaahggaa       aaa aa  gaa
+C|        )###o+x_\        |_ | #xx//
+K|        aohhhggaa        aa a hggaa
+C|        )_ox_ )`         \| )_oxx)\
+K|        aapga aa         aa aagggaa
+C|        )_ox)            /\\ (oxx(
+K|        aaopa            aaa apppa
+C|        )8#o)_              _(#o/(
+K|        aoopaa              aaooaa
+C|        )   )\              (##  `'\,
+K|        a   aa              aoo  aaaa
+C|        /\./`               `-.___x_/
+K|        aaaaa               aaaaaapaa
+C|                                ````
+K|                                aaaa
+@frame yaw=350 muzzle=21.45,28.45 head=20.78,7.71
+C|
+K|
+C|
+K|
+C|                 _---'''---._
+K|                 aaaaaaaaaaaa
+C|                 /88888 ##o/(
+K|                 abbbbb bbbaa
+C|                /( #####oo x)_
+K|                aa bbbbbbc caa
+C|                )` 88o#o++xxx`\
+K|                aa eeeefddcccaa
+C|            __--/ 88###ox#xxxx//
+K|            aaaaa eeeeeffbccccaa
+C|           _/`8##### oox ++o##/,
+K|           aaahheeee eff dmghhaa
+C|           ,\#o>xooooxx x+++xox|
+K|           aahhgfeeefff fdmmggga
+C|         _/`ox++;ooxxx+;+++  +\_
+K|         aaahggmmcfffrffmdm  gaa
+C|         /\#x __oox   +++  0+++\
+K|         aahg aabbc   mmd  mggda
+C|         (ooo '\\#o+x+++++++x_+|
+K|         ahhh aaaaaccddddmmmgada
+C|         /\._#%/\##/  ++++;+x)'`
+K|         aaaahhaaaaa  ddmmmggaaa
+C|            `(_##\#_++x#    x/_
+K|            aaahhaaaddch    gaa
+C|              `.__o#xx##x++++x(
+K|              aaaaaalghhggmdmga
+C|              __\_#oxxox +++ x)
+K|              aaaaallggg mmm ga
+C|             _``o#\/x+,'_++oox/_
+K|             aaagaaaamaaammgggaa
+C|             / oo#_o#/` \++xxxx`_
+K|             a bghalaaa ammggggaa
+C|             _/oxo|o#\  /_++++x+(
+K|             aabggaaaa  aammmggga
+C|              (xxo/o /_  \++x+
+K|              agggaa aa  ammmm
+C|              (##o/o__(  /_+xo /_
+K|              ahhgaaaaa  aamgg aa
+C|             \\##ox//     \+xo#o\
+K|             aabbccaa     amgbbca
+C|             )oxxx_/|     /_o##o)
+K|             ahcccaaa     aacbbca
+C|            _( +  )\/_    /(  xx)
+K|            aa g  aaaa    aa  cca
+C|            _\#o+_\ |_     | ++x|
+K|            aaggmaa aa     a mmga
+C|           /`#oo+|  |_     |++  |
+K|           aahggga  aa     amm  a
+C|           (oxox_(  /|     (o xx)_
+K|           ahgggaa  aa     ag ggaa
+C|           (ox+-'   /`_    \_oxx)
+K|           aogmaa   aaa    aaggga
+C|           (# x_    /\\    /(+x_(
+K|           ao pa    aaa    aaqppa
+C|         ,/\ xx)_           (+xx(
+K|         aaa ppaa           aqppa
+C|         (  __.'           \`x8 \_
+K|         a  aaaa           aapo aa
+C|         `''`              /\__8o)
+K|         aaaa              aaaaopa
+C|                             ``\/`
+K|                             aaaaa
+@frame yaw=10 muzzle=16.72,28.31 head=15.90,7.55
+C|
+K|
+C|
+K|
+C|                _-/''' --._
+K|                aaaaaa aaaa
+C|               )`88$888#oo/\_
+K|               aabbbbbbbbbaaa
+C|             _//####  #xxxx/\_
+K|             aaabbbb  bccccaaa
+C|           _/`88#   x++x++ ++'\_
+K|           aaaeee   ddccdc cdaaa
+C|          _(88#### xxxo++++++xo\
+K|          aaeeeeee fccbddcdddcca
+C|         _(#####oox ;++8##ox+;x)
+K|         aaeeeeeeff mdghhhhcddca
+C|         _\  oo#xxx+ +;##oxx+_/`
+K|         aa  efffffm dmhhhggdaaa
+C|        _`xx+ x+;;;++++ooxx \_
+K|        aahgg frrrmmmdmhggg aa
+C|       _`oox (__+++++x oxxx  /\_
+K|       aahgg aaaddmmdm hggc  aaa
+C|        \_#o#)|x+++++xo  xx++  \
+K|        aahhhaaadddddgh  gcdd  a
+C|         `\_##|#_+++o##xx+x +\'
+K|         aaahhaaadddhhhggdc daa
+C|           )_#\o_\ #o  x+x;++/(
+K|           aahaaaa hh  gdddddaa
+C|            `__#$o#oxx+x;++   )
+K|            aaaalghhgmmdddd   a
+C|             `_#1#xx++ +++++xo|
+K|             aaalhggmm mmmmmgga
+C|             _/8  ;++ _\_xx+xx|
+K|             aaa  mmm aaammmgga
+C|             /_#    x+)/_+++++'_
+K|             aaa    mmaaammmmmaa
+C|              \_o_#x+_(//   ++x(
+K|              aaaaggmaaaa   mmga
+C|              // |   )\  o#ooxx(
+K|              aa a   aa  ghhggga
+C|              /\o\xxx(  |88#o _\
+K|              aaaaggga  ahhhh aa
+C|              _\| x _\  )88#  (
+K|              aaa c aa  ahbb  a
+C|              /(|xxx)\   8##ox)
+K|              aaaccgaa   bbbbca
+C|              _(|+xx(   /_ooxx(
+K|              aaammga   aabccga
+C|              _\oxx_\    (o xx(
+K|              aalgmaa    ag gga
+C|              )#  +//    |  xx(
+K|              ah  maa    a  gga
+C|              )_ox+,\    |##ox)_
+K|              aaaggaa    ahhggaa
+C|              __#/_`     (#o# _\
+K|              aaaaaa     ahhg aa
+C|             __\/+/(     /|xxo|
+K|             aaaapaa     aaggpa
+C|           /``ooxxx_\     )#ox|
+K|           aaaoppppaa     aoppa
+C|          /\___,.--'      (##o)
+K|          aaaaaaaaaa      aoopa
+C|            `             |o#_/
+K|            a             aooaa
+C|                          `- /
+K|                          aa a
+@frame yaw=30 muzzle=12.81,28.05 head=11.93,7.26
+C|
+K|
+C|
+K|
+C|               _-'``'\--._
+K|               aaaaaaaaaaa
+C|              _ 88888#o#o`-._
+K|              a bbbbbbcbbaaaa
+C|        _-'''\/_#8##   oxxxx`\_
+K|        aaaaaaaabbbb   cccccaaa
+C|       )`888##`_-_  x+x+xx oox(
+K|       aaeeeeeaaaa  cdcccc bcca
+C|      _ 8_###ox`'/\ox+++;+ooox/\
+K|      a eeeeeffaaaaccdddddcbccaa
+C|      /_###oo x++ox 8##xx++xxxx_\
+K|      aaeeeef fkkcc hhhgdddccccaa
+C|       \_*   x++;x#oooxxxx++++)`
+K|       aaf   fjmmdhhhhggccddddaa
+C|        )(o++ +++x##oxxxxo+\-/`
+K|        aafmd mmmghhggggccdaaaa
+C|        )#xoo_+ +##oxx xx++/\_
+K|        ahhggad dhhhgg ccddaaa
+C|        /\_8\+__o8#ox+x  +xxx)
+K|        aaahanaachhggcc  ddcca
+C|          \__x\)8#oxx++x+++ +\
+K|          aaalaahhhggdddcdm da
+C|          /\/x/`ox     ++++++/,
+K|          aaalaagg     ddddddaa
+C|           -,+#ox++++++++++   )
+K|           aalhhgmmdddddddm   a
+C|            ||ox;-++++ +++++x+(
+K|            aaggmammmm mmmmggga
+C|           _|| __ +++  + +++x_\
+K|           aaa aa mmm  m mmggaa
+C|           /|_ \\   ++;++++x<|
+K|           aaa aa   mmmmmmggga
+C|           _`\\)._+;++xo#   +)_
+K|           aaaaaaammmmggh   gaa
+C|           _\\_ /_   +##8##ox)\
+K|           aaaa aa   mghhhhggaa
+C|           /\/\ _\o+;+#88#ox_/
+K|           aaaa aagmmghhhhhgaa
+C|            _/  ( +    8## _`
+K|            aa  a c    bbh aa
+C|            \/  /,x+ x###xx_\
+K|            aa  aacd gbbbcgaa
+C|            \/   )x++x#x xx)
+K|            aa   agmmgbb cga
+C|            \\   //x+   xxx)
+K|            aa   aagm   ggga
+C|            |/   _\xxxx#oo )_
+K|            aa   aagggghhg aa
+C|            __   /\_x+x#8oo/(
+K|            aa   aaaggghhhgaa
+C|            (/     |+ x###xx(
+K|            aa     aq phhhgga
+C|            `` __..`#xx   x_\
+K|            aa aaaaaopp   gaa
+C|              /`#ooooxox#oo_
+K|              aaooopppppoopa
+C|              '...-----)\oo/\
+K|              aaaaaaaaaaaopaa
+C|                     _( *xx_/
+K|                     aa oppaa
+C|                      \..-'`
+K|                      aaaaaa
+@frame yaw=50 muzzle=10.19,27.69 head=9.35,6.88
+C|
+K|
+C|                 ____
+K|                 aaaa
+C|               , ````'-_
+K|               a aaaaaaa
+C|       ____   )\ 88#o##/'-._
+K|       aaaa   aa bbbcbbaaaaa
+C|     _/`8#`\_ )_#ooxoo  xoo/'._
+K|     aaaeeaaa aabbccbb  cccaaaa
+C|    _`888#o/-/`/_/xxxo xxo#oox)
+K|    aaeeeeeaaaaaaacccc ccbbbcca
+C|    |o#8#oox++/'`o'\x;xx #xooo`(
+K|    aeeeeeffkkaaagaaddcc bbbccaa
+C|    \#oooxx  +o#8  ooox+ xxxxxx_\
+K|    aeeefff  kchh  gbbcd ccccccaa
+C|    /\_____   o##o xxxxox++++_)`
+K|    aaaaaaa   hhhh ggccccddddaaa
+C|      ``` )  +##oxxx+++xxx)--/`
+K|      aaa a  mhhggggmcccccaaaaa
+C|          )_+x#ox  +++++ox)_
+K|          aanchhg  dddddbcaa
+C|          /_+##ox+x++;+ox  `(
+K|          aalhhgggdddddcc  aa
+C|           \\#ox__  +++++x  /,
+K|           aahhgaa  ddddmc  aa
+C|          |`oxx_/`\  + ++   +)_
+K|          aagggaaaa  d dd   gaa
+C|          ||o++)\ )_ +;xx oxx_/
+K|          aagmmaa aa dddd gggaa
+C|          ||x _`  /++++x###oo)\
+K|          aag aa  ammmmghhhggaa
+C|         //|++/  _ x++o88#xx_`
+K|         aaamma  a mmmghhhggaa
+C|          \+\/\    ++x88##o_/
+K|          anaaa    mgghhhhgaa
+C|         \  |    '-_+88##o )\
+K|         a  a    aaamhhhhh aa
+C|         |_+|      (x88#   _\
+K|         aala      aghhh   aa
+C|         `\|`     )`#8  xx_/
+K|         aaaa     aahh  ggaa
+C|          _|      |o88#ox)`
+K|          aa      abbhhhgaa
+C|          \\      )\##oox\
+K|          aa      aabbhgga
+C|          |\      )_oxxxx/_
+K|          aa      aabcgggaa
+C|          |\      /\xoooxx\,
+K|          aa      aaggggggaa
+C|         _\\       /_ooxxxx//
+K|         aaa       aahgggggaa
+C|         )\_       _\#ooxxx_\
+K|         aaa       aahhggggaa
+C|         /\\       /_#ooxxx__
+K|         aaa       aahhgggqaa
+C|                  _,)/x+x ++',
+K|                  aaaaggp qpaa
+C|                  |`###o    +)
+K|                  aaooop    pa
+C|                  _\-%#oxx(-/`
+K|                  aaaoooppaaaa
+C|                 )`#oxxxx_/
+K|                 aaopppppaa
+C|                 /-.--/''`
+K|                 aaaaaaaaa
+@frame yaw=70 muzzle=9.17,27.27 head=8.49,6.44
+C|
+K|
+C|                ______
+K|                aaaaaa
+C|               ,'`#```\_
+K|               aaabaaaaa
+C|     _----_   )` #o8##o/).-_
+K|     aaaaaa   aa bbbbbbaaaaa
+C|    /`88#o)_  )_xx##oo oox#/'._
+K|    aaeeeeaa  aaccbbbb bbbbaaaa
+C|   )\8###o/'-/`oo,_ooo ###xoo=|
+K|   aaeeeefaaaaabcaacbb bbbbccba
+C|   |#8?oo++x#8#ox``+xox# #8ooo`_
+K|   aeeeefkkjbbhhgaadccbb bbbccaa
+C|   /_oxx++;  8##o  ox+xx oooxx_\
+K|   aafffkkk  hhhg  bcccc cccccaa
+C|    `-/'---\#ooxxx oo#ox+xxx+_'
+K|    aaaaaaaahhgggg bbbccccccdaa
+C|           / x+++++xoooox\,,/`
+K|           a ggmmmmcbbbbcaaaaa
+C|          _\oxx++  xx##xx/\
+K|          aahggmd  cbbbccaa
+C|         _/o#xx++xxoooo#o /-(
+K|         aahgggddcccbbbbc aaa
+C|         /_ooxx+__  ++xx++  /,
+K|         aahgggmaa  cdccmm  aa
+C|         __x+xx_``\_ + %;   x(
+K|         aagmggaaaaa d cd   ga
+C|         _|x++)`   )_oo#o xxx(
+K|         aagmgaa   aacbhh hgga
+C|         ___+ /\    (#8o#oxx)\
+K|         aaam aa    ahhhhhggaa
+C|         |\_++)     /88oxox_`
+K|         aaamma     ahhhhggaa
+C|        _(-+_/`    )\88ooxx(
+K|        aaanaaa    aahhhggga
+C|        _   |     _`88##xx (
+K|        a   a     aahhhhgg a
+C|        /\,_\    _/8##oo   (
+K|        aaaaa    aahhhhg   a
+C|          |\     )\8#o  ++x(
+K|          aa     aahhg  ggga
+C|          |\    /`##ox+ x+x)_
+K|          aa    aahhhgg gggaa
+C|         _|    )\###|x__x++/\
+K|         aa    aabhhggaagmgaa
+C|         _/    )_  xx_`\_xxx/,
+K|         aa    aa  ggaaaagggaa
+C|         |\     `_oox///\oxxx`.__
+K|         aa     aahggaaaaggggaaaa
+C|        _|\      (#  x( /(xxxxx/\
+K|        aaa      ah  ga aagggggaa
+C|        __\      (8#o )  '_xoxx+|
+K|        aaa      ahhh a  aaggggpa
+C|         \       (#ooo_\  `'\++x|
+K|         a       ahhggaa  aaaqqpa
+C|                 /\xox)_..--(oxx',
+K|                 aagppaaaaaaapppaa
+C|                  )#ox)`    #oooo//
+K|                  aoopaa    oooopaa
+C|             _,.--'_#o/\------ ../\
+K|             aaaaaaoopaaaaaaaa aaaa
+C|             )\ooxxxxxx_\
+K|             aaopppppppaa
+C|             /\--/''''``
+K|             aaaaaaaaaaa
+@frame yaw=90 muzzle=9.88,26.85 head=9.43,6.00
+C|
+K|
+C|                __,.____
+K|                aaaaaaaa
+C|       ____    ,'`##``o`\_
+K|       aaaa    aaabbaabaaa
+C|     _/````\_ )`##8###oo#`-._
+K|     aaaaaaaa aabbbbbbbccaaaa
+C|    _`88##x/_ /_o ###o###8#o`\_
+K|    aaeeeefaa aab bbbbbbbbbbaaa
+C|    |o##_+ #`''` xo#oo### o   _/
+K|    aeeeek iaaaa cbbbbbbb b   aa
+C|    )#ox++    oxo  xx####     /\_
+K|    aeefkj    ggh  cbbbbb     aaa
+C|    /\____##8oox###oxooo#oooo+x,\
+K|    aaaaaahhhhggbbbcccbbbbcccccaa
+C|      ````/ox+x+o###ooxxxxx+x_/`
+K|      aaaaaggggmcbbbbccccccdcaaa
+C|         _\ ++++o=##   ++x+\/`
+K|         aa gmmmgbbb   ddddaaa
+C|         )#o+++   ###o+++++,\
+K|         ahggmc   bbbcddmmmaa
+C|        _`o+x+_ ooo##\xo  /\(
+K|        aahggma bbbbbbcg  aaa
+C|        /_oxxxx/oooxx     ox/,
+K|        aagggglabcccc     ccaa
+C|         `\x x//__._xxxoooo+x(
+K|         aam gaaaaaaccccbhggga
+C|          __++x\_/ )_    o x)\
+K|          aammgaaa aa    h gaa
+C|          \_(x+\\\ )\8#8oxxx)
+K|          aaamgaaa aahhhgggga
+C|          |)/_ _( _`8##oxxxx/_
+K|          aaaa aa aahhhgggggaa
+C|         _`|\_\` _(888oxxx x/_
+K|         aaaaaaa aahhhgggg gaa
+C|         |o\x_\ _/8## x+x++  (
+K|         aaalaa aahhh gggmm  a
+C|         `///\  /  #oo_,    x(
+K|         aaaaa  a  hhgaa    ga
+C|           _\ _/\#o o_//o++;x\
+K|           aa aaahh gaaagmmgga
+C|          _|\_'`8o#x_' (  +; /_
+K|          aaaaaahhggaa a  mm aa
+C|          _| |###xx_(  /(_+   `_
+K|          aa abhhhgaa  aaam   aa
+C|          _\ \_   x)\    `_    )_
+K|          aa aa   gaa    aa    aa
+C|          |\  )_oo+/_     `,;;xx)__
+K|          aa  aahhgaa     aammggaaa
+C|         _\_  /_ ox/_      /,+   ``'_
+K|         aaa  aa hgaa      aam   aaaa
+C|         //   _\#*ox\       )_+++; _/
+K|         aa   aahhhga       aammgg aa
+C|              /_#oxx|        `--/++_\
+K|              aahggga        aaaaqqaa
+C|               `(oox(      __,,,\+ /,
+K|               aapppa      aaaaaaq aa
+C|                (#o?       |`o+%++;+/(
+K|                aopp       aapqqqqqqaa
+C|          _-/''``###/\_    `-..._____(
+K|          aaaaaaaoopaaa    aaaaaaaaaaa
+C|          )_ooxxxxx__,\            `
+K|          aapppppppaaaa            a
+C|           ``````````
+K|           aaaaaaaaaa
+@frame yaw=110 muzzle=12.24,26.48 head=12.07,5.62
+C|
+K|
+C|                 _,--.___
+K|                 aaaaaaaa
+C|         _.--__,'`8###```\_
+K|         aaaaaaaaabbbbaaaaa
+C|       _/`8 #/)`#8%###oooo`(_
+K|       aaae eaaabbbbbbbbbbaaa
+C|       /88#xxo\\# #8##o####o`,
+K|       aeeefjjaab bbbbbbbbbbaa
+C|      _(%# o##o  o##88#####  /\_
+K|      aaef iibc  bbbbbbbbbb  aaa
+C|       \o+    oo#  #88###      )_
+K|       afk    ggb  bbbbbb      aa
+C|       /\,8#ooxo8##o-###o#oxxxx_\
+K|       aaahhhggbbbbcbbbbcbbccccaa
+C|         /_xx+xo#88#oxxx+xx_xx,`
+K|         aaggmghbbbbbcccdcccccaa
+C|         )_ ++o8####   +++xx+(_
+K|         aa mmgbbbbb   dddccdaa
+C|         )\++x# # #oxxxx++xx+_\
+K|         aagggb b bbccggmmgddaa
+C|         (oox+\_###oxxoo  x)/_
+K|         ahggmaabbbccghg  gaaa
+C|          _x*+/\,ox++     oxx\_
+K|          agmmaaaccdm     cccaa
+C|          /\_++/\___x###% xxx)
+K|          aaammaaaaabbbbb ggga
+C|            _(++x/`\     x xx)
+K|            aammgaaa     g gga
+C|            '//_+oo8##oxx+xx /_
+K|            aaaamghhhhhggggg aa
+C|            _\\\__8##oxxx*+++x(
+K|            aaaaaahhhhgggmmmgga
+C|           _\_\o/`8o#x+_   >xx\_
+K|           aaaaaaahhggga   mggaa
+C|           \_/|/####x _(\++  xx(
+K|           aaaaahhhhg aaamm  gga
+C|            ``/#   o=_` /_     (
+K|            aaah   ggaa aa     a
+C|             _\#oox ,    |x+++x(
+K|             aahhgg a    ammmgga
+C|            /`##ox+/`    (++ +x/_
+K|            aahhggmaa    amm mgaa
+C|           _\#ooxx)\     `_   ++\_
+K|           aahhhggaa     aa   ggaa
+C|            \xo   (       /\_  + \_
+K|            ahh   a       aaa  g aa
+C|            _/ #ox|         )_;+ x\_
+K|            aa hgga         aamm gaa
+C|           _`(   x|          '_    `'\_
+K|           aaa   ga          aa    aaaa
+C|           /\|###o/_          )_xo xox|
+K|           aaahhhgaa          aagg gopa
+C|             \_ xx)\           \._,oox(
+K|             aa ggaa           aaaapppa
+C|              )#ox)             _ |#  (
+K|              aoopa             a ao  a
+C|          ____)8ox)_           /```#8o)_
+K|          aaaaaoopaa           aaaaoooaa
+C|         /````##o#8`/          \___   _(
+K|         aaaaaoooooaa          aaaa   aa
+C|         \_________,\            ```'''
+K|         aaaaaaaaaaaa            aaaaaa
+C|                ```
+K|                aaa
+@frame yaw=130 muzzle=15.95,26.20 head=16.09,5.33
+C|
+K|
+C|                 __.---.___
+K|                 aaaaaaaaaa
+C|            _,/''`8    ##``,
+K|            aaaaaab    bbaaa
+C|           _' # ##88#####  `,
+K|           aa e bbbbbbbbb  aa
+C|           (#oxo###88##o####)_
+K|           aefjibbbbbbbbbbbbaa
+C|           (#ooxo###88#######`\_
+K|           aeghccbbbbbbbbbbbbaaa
+C|          )`8#o#8#@8##8#o+xxxxx)_
+K|          aahhhgbbbbbbbbcccccccaa
+C|          | oox#8   ### o ooooo_\
+K|          a hggbb   bbb b cccccaa
+C|          /_o+x##8$o+xxxx++   )(
+K|          aagmghbbbbccccccc   aa
+C|           ,xx #####xx+++++ ++x)
+K|           agg bbbbbccddddd cdca
+C|           (xxxo8#xx+o        +/
+K|           agggbbbcccg        da
+C|           (ox+o#o++o###<++x|-/\
+K|           aggmcbccmhhhgggggaaaa
+C|           /\_+xox   ##8#oxx /_
+K|           aaamgcc   bbbbbcc aa
+C|             /\_xxo  ###oxxxxx(
+K|             aaaggb  hbbcggggga
+C|               `_x##?##oxxx+xx|
+K|               aaghhhhhggggggga
+C|                _\##ooxxx ++++/_
+K|                aahhhgggg gmmgaa
+C|               _/##oo++_,+;++x _\
+K|               aahhhgggaammmmg aa
+C|               /8#oox+_()_++   /_
+K|               ahhhgggaaaamm   aa
+C|              _\##xx;_'  \+++-xx)
+K|              aahhgggaa  ammmggga
+C|             _`    +_`   /_+  xx)
+K|             aa    maa   aam  gga
+C|            _(#ox +,`     \++xxx)
+K|            aahgg maa     ammggga
+C|           _`  ox )`      /_oo  /,
+K|           aa  gg aa      aagh  aa
+C|           )_#oo _`       /\_oooo\_
+K|           aahhg aa       aaahhggaa
+C|           /\#oox)         /\_+#  \
+K|           aahhgga         aaahh  a
+C|            )##  )           )_## /(
+K|            ahh  a           aahh aa
+C|            _\88 /_           \_###/\._
+K|            aahh aa           aahhhaaaa
+C|            )8##o/(            \# #   //
+K|            ahhhgaa            ah h   aa
+C|            /,oox\\             (_+x# _\
+K|            aaggpaa             aagpo aa
+C|             )#o+)               ``/#o_/
+K|             aoopa               aaaopaa
+C|         _.--/###)_              _/ ##/_
+K|         aaaaaoooaa              aa ooaa
+C|        \_########//             )_###o|
+K|        aaooooooooaa             aaooopa
+C|         `----.,,_/\              `\.,.`
+K|         aaaaaaaaaaa              aaaaaa
+C|
+K|
+@frame yaw=150 muzzle=20.57,26.04 head=21.00,5.18
+C|
+K|
+C|                  __. ---.__
+K|                  aaa aaaaaa
+C|                 )`8  88#8 `(
+K|                 aab  bbbb aa
+C|                _`88#####   )
+K|                aabbbbbbb   a
+C|                (o8888@8$8#x/_
+K|                abbbbbbbbbbcaa
+C|            _/''`#888  ###8oo`\_
+K|            aaaaabbbb  bbbbccaaa
+C|            /8###8888#x+x+xxoo#`_
+K|            ahhhhbbbbbccccccccbaa
+C|            )_oo#   ### # ##oxxx)_
+K|            aaggb   bbb b bbbccgaa
+C|            /\xx##oxxxx+;++     +`_
+K|            aaggbbccccccccc     gaa
+C|             /_o###x+++++++ +++x++/(
+K|             aahbbbcddddddd cddmmmaa
+C|              (##x+oo+        ++x _`
+K|              abbcccgm        dcm aa
+C|              \_x++####oxx+++++_-'`
+K|              aacdmhhhhgggggmddaaaa
+C|               '\_   #####oo  /`
+K|               aaa   bbbbbbc  aa
+C|                 )8  ###xxxxx+|
+K|                 ah  bbhhggggga
+C|                _(###ooxxxxxxx/_
+K|                aahhhhggggggggaa
+C|                )\##xxxx+ +++x/\_
+K|                aahggggmm mmmgaaa
+C|               _`#oox++__++xox  `/
+K|               aahhggmgaammggg  aa
+C|               `8oox;x_o\,+o o  \\
+K|               ahhggmgaaaamg g  aa
+C|              (##x+++)__\)_oooxx/_
+K|              ahhggmgaaaaaahhgggaa
+C|             _\    +)\\` /(oo ox_/
+K|             aa    gaaaa aahh ggaa
+C|            _/#x+ +)\_|   /_ooox/_
+K|            aahgm maaaa   aahhggaa
+C|            )  ox _` _\    (oo  x\
+K|            a  gg aa aa    ahh  ga
+C|             _oo x| _|\    )_##oo)_
+K|             ahg ga aaa    aahhhgaa
+C|            /_#oo_  _|      \_##  (
+K|            aahhga  aa      aahh  a
+C|            _(# __( _|       \_## /_
+K|            aah gaa aa       aahh aa
+C|            _\#8 x(_\\       /\###8'_
+K|            aahh gaaaa       aahhhhaa
+C|            /_#0ox| ``        /_# # `\_
+K|            aahhgga aa        aah h aaa
+C|            /\oox)`            \_o0#o (
+K|            aaoopaa            aagoop a
+C|             )#ox)              `\(oo_(
+K|             aoopa              aaaopaa
+C|          _'' ###/_               (#o_(
+K|          aaa oooaa               aooaa
+C|          \_8####o)              _\8#x(
+K|          aaooooopa              aaoopa
+C|           ``'\---`              /(_o_`
+K|           aaaaaaaa              aaapaa
+C|                                  /```
+K|                                  aaaa
+@frame yaw=170 muzzle=25.55,26.02 head=26.22,5.19
+C|
+K|
+C|                    _,-----__
+K|                    aaaaaaaaa
+C|                  _'`888 8@8`\
+K|                  aaabbb bbbaa
+C|                  |8@88@888#o/,
+K|                  abbbbbbbbbcaa
+C|                 _( 88888   x?)
+K|                 aa bbbbb   cca
+C|               _/``*   88x    /''\_
+K|               aaaab   bbb    aaaaa
+C|               |@0@#oo    #o#ox   )_
+K|               abbbbcc    bbbcd   aa
+C|               '_# ##8o###  #xx+++/(
+K|               aab bbbbbbb  bccmmmaa
+C|                \_x oxxxxxx  xx++++/(
+K|                aac ccccccc  ccmmmmaa
+C|               )'`x+++;;++++\; (,+ +/\
+K|               aaacddddddddddd aam maa
+C|               (#+%o+x+;+++++;+/`+++x_\
+K|               abdcggmmmmmmddddaammmgaa
+C|               |_)_#####o x; +++++_,/`
+K|               aaaahhhhhh gm dddmmaaaa
+C|               /`/`888#>## ox<++_/`
+K|               aaaabbbbbbb ccdmmaaa
+C|                _\8#####ooxox _/`
+K|                aahbhhhhhgccc aaa
+C|                )# #ooooxxxxxx)_
+K|                ah hhgggggggggaa
+C|                (o  xx++++   x/__
+K|                ah  ggmmmm   gaaa
+C|               _\#  ++_'(   oxx``_
+K|               aah  mmaaa   hggaaa
+C|              _`#o   _/ //##oxxx_/
+K|              aahg   aa aahhhgggaa
+C|              )#xxx  )\ /.##ooo \_
+K|              ahggg  aa aahhhgg aa
+C|              )_    _`   /_#ooo )
+K|              aa    aa   aahhhg a
+C|              /o    /     _#  ox)
+K|              ag    a     ah  gga
+C|              (#xx _(    _|_##o>/
+K|              ahgg aa    aaahhhga
+C|              (#o  )\    _|(#  o/(
+K|              ahh  aa    aaah  haa
+C|              |##ox|     _/`_###o(
+K|              ahhgga     aaaahhhga
+C|              |##ox|     |_ \    )_
+K|              ahhgga     aa a    aa
+C|              (##ox|    __\ /_o##/(
+K|              ahhhga    aaa aahhhaa
+C|             /_##ox)    /`\  |888#'_
+K|             aahhgga    aaa  ahhhoaa
+C|              )#ox)`         )_###o)
+K|              aoopaa         aahoopa
+C|              )#ox)          /\.#ox)
+K|              aoopa          aaaoopa
+C|             /`8 #)_           )#o+)_
+K|             aao oaa           aoopaa
+C|             \__#o_\           )8#o``\
+K|             aaaopaa           aoopaaa
+C|               `'/`           /_oox__/
+K|               aaaa           aaoppaaa
+C|                               `--/``
+K|                               aaaaaa
+@frame yaw=190 muzzle=30.28,26.16 head=31.10,5.34
+C|
+K|
+C|                    ___,----__
+K|                    aaaaaaaaaa
+C|                   _'``@ 888#`''\\_
+K|                   aaaab bbbbaaaaaa
+C|                  _(#888888#oxxx x`_
+K|                  aabbbbbbbbcccf eaa
+C|                 _/ 8888o   xxxxo +)_
+K|                 aa bbbbc   cccjj faa
+C|               _/`@@8 #oo#oox ++++x\_
+K|               aaabbb bcbbbbc kddkgaa
+C|               /88oo$o#o#88ox;+++o#/\
+K|               abbbbbbcbbbbbcddmmhhaa
+C|               ( # ##88#o   x+x++o# /_
+K|               a b bbbbbb   cdcdmgh aa
+C|               `\_     x+xo    +++##o\
+K|               aaa     cccc    cmmhhha
+C|                ,\+;=++          _ ##/(
+K|                aaddddd          a hhaa
+C|               \`x+xxxx+x+;1++xx_)+##o/_
+K|               aacdgggggmmdddcccaamhhgaa
+C|               /\__8888## x+ xx_/`++__/
+K|               aaaahhhhhh gm ccaaammaaa
+C|                 /`8888### xx+++++_,'
+K|                 aabbbbbbb cgddmmmaaa
+C|                )`######xooxx + _,'
+K|                aahhhhhhbcccc m aaa
+C|                (# oooooxooxxx++/`
+K|                ah hhgggggggggmnaa
+C|                |   x++xxoo    \\_
+K|                a   gmmgggh    aaa
+C|                (o  ++_\_#  #xoo_\
+K|                ag  mmaaah  ggccaa
+C|               _\o    _\,##ooxo+(
+K|               aag    aaahhhggcca
+C|               )oxo   ) \#o#o#x |
+K|               ahgg   a ahhhhhg a
+C|               /_    x| /_####x,`
+K|               aa    ga aahhhhgaa
+C|                )    x(  (o#  x)
+K|                a    ga  ahh  ga
+C|                (o x+x(  )_##ox)_
+K|                ah gmga  aahhhgaa
+C|                )    _`  /_##  _\
+K|                a    aa  aahh  aa
+C|                )##ox)    \8o#o)
+K|                ahhgga    ahhhga
+C|                 ###x|    )    )
+K|                 hhgga    a    a
+C|               _`8#ox)    /_8#o\_
+K|               aahhhga    aahhhaa
+C|               /,#ox /    _\88#/,
+K|               aahgg a    aahhhaa
+C|                 |#*x|\    /_-# x|
+K|                 tttttt    tttt tt
+C|                 |#o+(      \_8o_`
+K|                 ttttt      tttttt
+C|                (8#x)      /_#o__
+K|                aoopa      aaopaa
+C|                \_x_/      _\#o/---,
+K|                aapaa      aaopaaaaa
+C|                 `'`      _`#ox x+x_\
+K|                 aaa      aaoop pppaa
+C|                          /\...--''`
+K|                          aaaaaaaaaa
+@frame yaw=210 muzzle=34.19,26.42 head=35.07,5.63
+C|
+K|
+C|                      ___,--._
+K|                      aaaaaaaa
+C|                    _/```888#`',__--._
+K|                    aaaaabbbbaaaaaaaaa
+C|                  _,`888@8 #xxx/(`#  /\_
+K|                  aaabbbbb bcccaaae  aaa
+C|                 _(`88#o@oox+xx.+xoooox\_
+K|                 aaabbbbbbbccccakjjjfefaa
+C|               _/`888o#8##ox       xo+x__
+K|               aaabbbcbbbbcc       jjffaa
+C|               /8##oo#8#ooox+++;o88#o++)
+K|               abbbbbbbbbbccddcmhhhhgkra
+C|              /_###88##8xxx++x  ##88x,/`
+K|              aabbbbbbbbcccddd  hhhhgaaa
+C|               `(xxxxxxxx++++ x+####o|
+K|               aaccccccccdddd cchhhhga
+C|                /\/+         x++x#  #)_
+K|                aaad         ccdmh  haa
+C|                /(x o         +++    /(
+K|                aac g         cdd    aa
+C|                 ___  @   o x  _/\#x _(
+K|                 aaa  h   c c  aaagg aa
+C|                 /888# ###xx+++// x+)`
+K|                 abbbb bbhggdddaa gmaa
+C|                )`#######oox;_;+  __\
+K|                aahhhhbbbbccdamm  aaa
+C|                (#ooo oooo   )_+++/`
+K|                ahhhh hhhh   aammnaa
+C|                )_xx+ oo8#oox|`_+x\_
+K|                aaggg ghhhhggaaamnaa
+C|                /(xx+ x##    '\`_ _/
+K|                aaggm ghh    aaaa aa
+C|                _(   +x###o   /_`___
+K|                aa   mghhhh   aaaaaa
+C|                //ox+++#####xxx,_/_/
+K|                aagggmmhhhhhgccaaaaa
+C|                 \_x     ##ox_-`/\\
+K|                 aag     hhhgaaaaaa
+C|                  `_  +x#  xx_\  \/
+K|                  aa  mgh  ggaa  aa
+C|                  /(oxxx#1_0x/,  \/
+K|                  aagggghhhhgaa  aa
+C|                   (#oxx### o )  \/
+K|                   ahggghhh g a  aa
+C|                   (#ooo#8#   `  //
+K|                   ahhgghhh   a  aa
+C|                  _\#oo__8#x+(   \/
+K|                  aahhgaahhhga   aa
+C|                  )\##ox88#o_\   \|
+K|                  aahhgghhhhaa   aa
+C|                  )_ox _88#o\_   /\
+K|                  aagg ahhhhaa   aa
+C|                  \_ox_(8#ox_\
+K|                  aaopaaooogaa
+C|                   _ox))#ox_/
+K|                   aopaaoopaa
+C|                  /8 oxo   )
+K|                  ao ppp   a
+C|                  \_ __/#o )...,_
+K|                  aa aaaoo aaaaaa
+C|                   ```(##oxoxoox)
+K|                   aaaaoopppppppa
+C|                      \,_,,..---`
+K|                      aaaaaaaaaaa
+@frame yaw=230 muzzle=36.81,26.78 head=37.65,6.02
+C|
+K|
+C|                       ____,,__
+K|                       aaaaaaaa
+C|                     _,````8#/',    ____
+K|                     aaaaaabbaaa    aaaa
+C|                  _,.'888@ oxoo/( _/````\_
+K|                  aaaabbbb bcbbaa aaaaaaaa
+C|                _/`88##8#-oxxxx_( _/####o`_
+K|                aaabbbbbbbcccccaa aaieeefaa
+C|               \(88##88#x+xx   `''`+8oooox|
+K|               aabbbbbbbbccc   aaaakiifeffa
+C|               /`##88/_#o x++++xo #oxx\ xx|
+K|               aabbbbbbbc cddcggh hgjjj ffa
+C|               (##o###oxx+++o# 8#o#ox____,`
+K|               abbbbbbccccddbb hhhhggaaaaaa
+C|               /\_xxxxx++;+o#oo#8##x)````
+K|               aaacccccddddcbcchhhhgaaaaa
+C|                 `'\/  ;   oxxxo88##(
+K|                 aaaa  d   cccgghhhga
+C|                   \oxx #o  xxxo8> o(
+K|                   aggm cb  cccchh ga
+C|                 __/\ #   x +   #oo+(
+K|                 aaaa h   c d   hhgga
+C|                 )\88    x ++_ _   /_
+K|                 aabb    g dda a   aa
+C|                _`###8##0 x ,'/,   ||
+K|                aahhhbbbb c aaaa   aa
+C|                 _%oo ##oo  (  )\/_;|
+K|                 ahhh hhhh  a  aaaana
+C|                 \_xx ##8ox_(  /(+x\)\
+K|                 aagg hhhhgaa  aanlaaa
+C|                 /\x+ ##o  /\   )/;x/_
+K|                 aagm hhh  aa   aamgaa
+C|                  // o##0oo /_  /\__//
+K|                  aa hhhhhc aa  aaaaaa
+C|                  /_xo###oox/(    |+;|
+K|                  aagghhhhccaa    alna
+C|                   )_    xx_,(    /_/\
+K|                   aa    ggaaa    aaaa
+C|                    /\##o  /_      |_
+K|                    aahhg  aa      aa
+C|                     _\#ooxx|      \_
+K|                     aahhggga      aa
+C|                     )\##o+ |      /|
+K|                     aahhhg a      aa
+C|                     )8##ox,`      /|
+K|                     ahhhggaa      aa
+C|                    _(8#ox_\       //_
+K|                    aahhhgaa       aaa
+C|                    _\8#xx/_       _//
+K|                    aahhggaa       aaa
+C|                   _'8##xx)\       /\\
+K|                   aahhhggaa       aaa
+C|                  _`##xox)`
+K|                  aaoopggaa
+C|                  )_oxx+x|,,_
+K|                  aaoppmgaaaa
+C|                  \_ x+o    /(
+K|                  aa ppp    aa
+C|                 _/\#x xx_,_/`
+K|                 aaaop ppaaaaa
+C|                 (##ooo####`\
+K|                 aoooppooooaa
+C|                 ).,,,,.....`
+K|                 aaaaaaaaaaaa

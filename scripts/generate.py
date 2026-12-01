@@ -7,8 +7,9 @@
 If GITHUB_TOKEN is set (the workflow sets it), the pinned repos are read from
 GitHub. Otherwise the FALLBACK_PINNED list below is used. Standard library only.
 
-The spinning character comes from a frames file (see scripts/bake3d.py, which
-bakes the 3D model into one).
+The spinning character is scripts/spinbot_frames.txt: frames of the 3D model
+(scripts/soldier3d.py) baked into character art by scripts/bake3d.py. Re-bake
+only when the model or its look changes; this script just lays the frames out.
 """
 from __future__ import annotations
 
@@ -44,8 +45,6 @@ C = {
     "bg": "#0b0f14",
     "bg2": "#131a22",
     "frame": "#2a3440",
-    "edge": "#e8edf2",
-    "fill": "#4a5768",
     "ct": "#8cb8ff",
     "t": "#f0c75e",
     "hud": "#e9e3cc",
@@ -62,9 +61,8 @@ NOSCOPE = "\u2298"  # no-scope
 HEADSHOT = "\u2620"  # headshot
 
 SPIN_FRAME_MS = None  # None = use the frames file's own timing
-FIRST_KILL = 1.0      # seconds into the loop
-KILL_GAP = 1.5        # with a 3D model both snap to whole turns, so every shot
-                      # leaves the barrel as it swings past the kill feed
+FIRST_KILL = 1.0      # seconds into the loop; this and KILL_GAP snap to whole turns,
+KILL_GAP = 1.5        # so every shot is fired from the same pose, side-on to the feed
 SHOT_FRAMES = 3       # how many frames the tracer stays on
 BANNER_AFTER = 1.1
 BANNER_LEN = 3.2
@@ -100,13 +98,12 @@ def pinned_repos() -> list[dict]:
 
 
 def load_art(path: Path) -> dict:
-    """Read a frames file.
+    """Read a frames file written by bake3d.py.
 
-    v2 (bake3d.py): `@meta` (`turn` = frames per turn; the file may hold several
-    turns), `@palette`, then per frame `@frame key=value ...`
-    followed by a `C|` row of characters and a `K|` row of palette keys for
-    every row of the grid (or one `I|` line holding the frame as a data: URI).
-    v1 (gif2ascii.py): `@frame <ms>` followed by `E|` outline / `F|` fill rows.
+    `@meta` holds the grid (`turn` = frames per turn; the file may hold several
+    turns), `@palette` the colours. Each `@frame key=value ...` is followed by
+    a `C|` row of characters and a `K|` row of palette keys for every row of
+    the grid, or by one `I|` line holding the frame as a data: URI.
     """
     meta, palette, frames, cur = {}, {}, [], None
     for line in path.read_text(encoding="utf-8").split("\n"):
@@ -116,35 +113,19 @@ def load_art(path: Path) -> dict:
         elif line.startswith("@palette"):
             palette.update(kv.split("=", 1) for kv in line.split()[1:])
         elif line.startswith("@frame"):
-            cur = {"C": [], "K": [], "E": [], "F": [], "img": None}
-            for kv in line.split()[1:]:
-                if "=" in kv:
-                    k, val = kv.split("=", 1)
-                    cur[k] = val
-                else:
-                    cur["ms"] = kv
+            cur = {"C": [], "K": [], "img": None}
+            cur.update(kv.split("=", 1) for kv in line.split()[1:])
+            cur["muzzle"] = tuple(float(x) for x in cur["muzzle"].split(","))
             frames.append(cur)
-        elif cur is not None and tag in ("C|", "K|", "E|", "F|"):
+        elif cur is not None and tag in ("C|", "K|"):
             cur[tag[0]].append(line[2:])
         elif cur is not None and tag == "I|":
             cur["img"] = line[2:]
-    if not frames:
+    if not frames or "cols" not in meta:
         sys.exit(f"no frames in {path}; run scripts/bake3d.py first")
-    if frames[0]["E"]:  # v1: merge the outline and fill layers into one coloured grid
-        palette = {"a": C["edge"], "b": C["fill"]}
-        for fr in frames:
-            for e, f in zip(fr["E"], fr["F"]):
-                fr["C"].append("".join(ec if ec != " " else fc for ec, fc in zip(e, f)))
-                fr["K"].append("".join("a" if ec != " " else ("b" if fc != " " else " ") for ec, fc in zip(e, f)))
-        rows, cols = len(frames[0]["C"]), len(frames[0]["C"][0])
-        meta = {"cols": cols, "rows": rows, "font": 12.5, "lh": 13.2, "base": 13.2, "cw": 7.5,
-                "ms": frames[0]["ms"], "ground": rows, "flat": 1}
     art = {k: float(meta[k]) for k in ("font", "lh", "base", "cw", "ms", "ground")}
-    art.update(cols=int(meta["cols"]), rows=int(meta["rows"]), flat="flat" in meta, palette=palette, frames=frames,
+    art.update(cols=int(meta["cols"]), rows=int(meta["rows"]), palette=palette, frames=frames,
                turn=int(meta.get("turn", len(frames))))
-    for fr in frames:
-        for k in ("muzzle", "head"):
-            fr[k] = tuple(float(x) for x in fr[k].split(",")) if k in fr else None
     return art
 
 
@@ -227,19 +208,14 @@ def build_svg(repos: list[dict], frames_file: Path = FRAMES_FILE) -> str:
     turn = art["turn"]                             # frames per turn
     spin = turn * frame_ms / 1000                  # seconds per turn
     cycle = n_frames * frame_ms / 1000             # seconds until the frames repeat
-    tracked = frames[0]["muzzle"] is not None      # a 3D bake knows where the muzzle is
 
-    if tracked:
-        first = spin * max(1, round(FIRST_KILL / spin))
-        gap = spin * max(1, math.floor(KILL_GAP / spin))
-    else:
-        first, gap = FIRST_KILL, KILL_GAP
+    first = spin * max(1, round(FIRST_KILL / spin))
+    gap = spin * max(1, math.floor(KILL_GAP / spin))
     kills = [first + i * gap for i in range(len(repos))]
     banner_on = kills[-1] + BANNER_AFTER
     banner_off = banner_on + BANNER_LEN
-    total = banner_off + END_PAD
-    if tracked:  # a whole number of frame cycles, so the model is in the same pose at every shot
-        total = math.ceil(total / cycle - 1e-9) * cycle
+    # a whole number of frame cycles, so the loop restarts without a jump
+    total = math.ceil((banner_off + END_PAD) / cycle - 1e-9) * cycle
 
     css: list[str] = []
     body: list[str] = []
@@ -250,29 +226,26 @@ def build_svg(repos: list[dict], frames_file: Path = FRAMES_FILE) -> str:
     art_w = cols * cw
     cx = 290
     art_x = cx - art_w / 2
-    feet_y = 412.8 if art["flat"] else 403.0
+    feet_y = 403.0
     art_y = feet_y - art["ground"] * lh
     top_row = min((r for fr in frames for r, row in enumerate(fr["C"]) if row.strip()), default=1)
-    head_y = art_y + (10 if art["flat"] else top_row * lh)
+    head_y = art_y + top_row * lh
 
     def at(cell: tuple[float, float]) -> tuple[float, float]:
         return art_x + cell[0] * cw, art_y + cell[1] * lh
 
     # ground: shadow + spin ring
-    shadow_rx = art_w * 0.55 if art["flat"] else 96
-    body.append(f'<ellipse cx="{cx:.1f}" cy="{feet_y - (6 if art["flat"] else 1):.1f}" rx="{shadow_rx:.1f}" '
-                f'ry="{9 if art["flat"] else 13}" fill="#000" opacity=".55"/>')
+    body.append(f'<ellipse cx="{cx:.1f}" cy="{feet_y - 1:.1f}" rx="96" ry="13" fill="#000" opacity=".55"/>')
     ring = "~-._.-~'~-._.-~'~-._.-~"
-    ring_y = feet_y + (4 if art["flat"] else 14)
     for i in range(4):
         r = ring[i * 2:] + ring[:i * 2]
-        body.append(text(cx, ring_y, r[:21], cls=f"ring rg{i}", size=11, fill=C["dim"], anchor="middle"))
+        body.append(text(cx, feet_y + 14, r[:21], cls=f"ring rg{i}", size=11, fill=C["dim"], anchor="middle"))
     css.append("@keyframes rg{0%,24.99%{opacity:1}25%,100%{opacity:0}}")
     css.append(f".ring{{opacity:0;animation:rg {spin:.3f}s linear infinite}}")
     for i in range(4):
         css.append(f".rg{i}{{animation-delay:-{(4 - i) % 4 * spin / 4:.3f}s}}")
 
-    # frames: each one is visible for 1/n of the spin
+    # frames: each one is visible for exactly its slot of the cycle
     css.extend(f".k{k}{{fill:{col}}}" for k, col in art["palette"].items())
     css.append(f"@keyframes fr{{0%{{opacity:1}}{100 / n_frames:.4f}%,100%{{opacity:0}}}}")
     css.append(f".f{{opacity:0;animation:fr {cycle:.4f}s step-end infinite}}")
@@ -308,12 +281,9 @@ def build_svg(repos: list[dict], frames_file: Path = FRAMES_FILE) -> str:
         tw = sum(len(s) for s, _ in parts) * fs * CW
         feed.append((parts, tw, feed_right - tw - 20, feed_top + k * feed_h))
 
-    # the tracer leaves the muzzle; a 3D bake follows it from frame to frame
-    if tracked:
-        shots = [(j * frame_ms / 1000, (j + 1) * frame_ms / 1000, at(frames[j % n_frames]["muzzle"]))
-                 for j in range(SHOT_FRAMES)]
-    else:
-        shots = [(0.0, 0.14, (cx + 18, art_y + 118))]
+    # the tracer leaves the muzzle and follows it from frame to frame
+    shots = [(j * frame_ms / 1000, (j + 1) * frame_ms / 1000, at(frames[j % n_frames]["muzzle"]))
+             for j in range(SHOT_FRAMES)]
     for k, t in enumerate(kills):
         _, _, fx, fy = feed[k]
         for j, (on, off, muzzle) in enumerate(shots):
