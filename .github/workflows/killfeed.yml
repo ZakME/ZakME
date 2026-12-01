@@ -1,0 +1,41 @@
+name: refresh kill feed
+
+# Rebuilds assets/spinbot.svg and the README table from the profile's pinned repos.
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/killfeed.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: killfeed
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build widget
+        run: python3 scripts/generate.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit if anything changed
+        run: |
+          if git diff --quiet; then
+            echo "kill feed already up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "refresh kill feed"
+          git push
