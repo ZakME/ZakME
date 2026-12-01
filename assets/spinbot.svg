@@ -121,7 +121,7 @@ text{font-family:ui-monospace,'SFMono-Regular','JetBrains Mono','Cascadia Mono',
 <g class="kf2"><rect x="550.0" y="112.0" width="332.0" height="22" rx="3" fill="#000000" fill-opacity=".62" stroke="#e5484d" stroke-width="1.5"/><text x="560.0" y="127.5" font-size="13" textLength="312.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#8cb8ff">ZakME</tspan><tspan fill="#e9e3cc">  </tspan><tspan fill="#e9e3cc">▄▬▬═╦═══─</tspan><tspan fill="#e9e3cc"> </tspan><tspan fill="#e9e3cc">⊘</tspan><tspan fill="#e9e3cc"> </tspan><tspan fill="#e9e3cc">☠</tspan><tspan fill="#e9e3cc">  </tspan><tspan fill="#f0c75e">Easy-Wheel-Replace</tspan></text></g>
 <g class="bn"><rect x="460" y="250" width="400" height="92" rx="4" fill="#000" fill-opacity=".72" stroke="#8cb8ff" stroke-width="1.5"/><rect x="460" y="250" width="400" height="3" fill="#8cb8ff"/><text x="660.0" y="284.0" font-size="20" fill="#8cb8ff" text-anchor="middle" textLength="264.0" lengthAdjust="spacingAndGlyphs" font-weight="800" letter-spacing="1">COUNTER-TERRORISTS WIN</text><text x="660.0" y="310.0" font-size="13" fill="#e9e3cc" text-anchor="middle" textLength="140.4" lengthAdjust="spacingAndGlyphs" font-weight="700">★ ROUND MVP: ZakME</text><text x="660.0" y="329.0" font-size="12" fill="#7d8794" text-anchor="middle" textLength="172.8" lengthAdjust="spacingAndGlyphs">ZakME killed 3 opponents</text></g>
 <rect x="14" y="16" width="293.2" height="22" rx="3" fill="#000" fill-opacity=".55"/><rect x="14" y="16" width="293.2" height="2" fill="#8cb8ff"/>
-<text x="22.0" y="31.0" font-size="11" fill="#e9e3cc" textLength="178.2" lengthAdjust="spacingAndGlyphs">zakme.cc │ brutality │ yaw </text>
+<text x="22.0" y="31.0" font-size="11" fill="#e9e3cc" textLength="211.2" lengthAdjust="spacingAndGlyphs">zakme.cc │ tapbaimers.cfg │ yaw </text>
 <g class="f f0"><text x="200.2" y="31.0" font-size="11" fill="#e9e3cc" textLength="26.4" lengthAdjust="spacingAndGlyphs">000°</text></g>
 <g class="f f1"><text x="200.2" y="31.0" font-size="11" fill="#e9e3cc" textLength="26.4" lengthAdjust="spacingAndGlyphs">040°</text></g>
 <g class="f f2"><text x="200.2" y="31.0" font-size="11" fill="#e9e3cc" textLength="26.4" lengthAdjust="spacingAndGlyphs">080°</text></g>
@@ -131,7 +131,7 @@ text{font-family:ui-monospace,'SFMono-Regular','JetBrains Mono','Cascadia Mono',
 <g class="f f6"><text x="200.2" y="31.0" font-size="11" fill="#e9e3cc" textLength="26.4" lengthAdjust="spacingAndGlyphs">240°</text></g>
 <g class="f f7"><text x="200.2" y="31.0" font-size="11" fill="#e9e3cc" textLength="26.4" lengthAdjust="spacingAndGlyphs">280°</text></g>
 <g class="f f8"><text x="200.2" y="31.0" font-size="11" fill="#e9e3cc" textLength="26.4" lengthAdjust="spacingAndGlyphs">320°</text></g>
-<text x="233.2" y="31.0" font-size="11" fill="#7d8794" textLength="59.4" lengthAdjust="spacingAndGlyphs">│ 999 fps</text>
+<text x="266.2" y="31.0" font-size="11" fill="#7d8794" textLength="59.4" lengthAdjust="spacingAndGlyphs">│ 999 fps</text>
 <text x="22.0" y="58.0" font-size="11" fill="#e9e3cc" textLength="145.2" lengthAdjust="spacingAndGlyphs">[x] anti aim    (rage)</text>
 <text x="22.0" y="73.0" font-size="11" fill="#e9e3cc" textLength="92.4" lengthAdjust="spacingAndGlyphs">[x] silent aim</text>
 <text x="22.0" y="88.0" font-size="11" fill="#e9e3cc" textLength="92.4" lengthAdjust="spacingAndGlyphs">[x] bone: head</text>
